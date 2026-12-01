@@ -1,18 +1,18 @@
 # NR Crew Reconciliation: LIVE
-Updated 2026-11-29 19:27 UTC | Weeks entered: 11
+Updated 2026-12-01 00:12 UTC | Weeks entered: 11
 
 | Team | Weekly Total | Calculated | DST Pts Allowed | DST Games | Check |
 |---|---|---|---|---|---|
-| MARZ | 1603.38 | 1619.48 | -16 | 11 | PENDING |
-| FREEMAN | 1627.16 | 1685.98 | -59 | 11 | PENDING |
-| DREXELLO | 1631.56 | 1667.62 | -36 | 11 | PENDING |
-| FIG | 1655.22 | 1694.56 | -39 | 12 | PENDING |
-| KEV | 1559.30 | 1573.70 | -14 | 12 | PENDING |
-| KARDIAN | 1583.00 | 1633.44 | -50 | 11 | PENDING |
-| MCFADDEN | 1708.24 | 1705.54 | 3 | 11 | PENDING |
-| MEANY | 1549.50 | 1566.40 | -17 | 11 | PENDING |
-| GENTILE | 1839.88 | 1925.98 | -86 | 11 | PENDING |
-| RUSSO | 1769.94 | 1771.44 | -2 | 12 | PENDING |
+| MARZ | 1603.38 | 1743.84 | -140 | 12 | PENDING |
+| FREEMAN | 1627.16 | 1752.58 | -125 | 12 | PENDING |
+| DREXELLO | 1631.56 | 1730.32 | -99 | 12 | PENDING |
+| FIG | 1655.22 | 1777.78 | -123 | 12 | PENDING |
+| KEV | 1559.30 | 1739.34 | -180 | 12 | PENDING |
+| KARDIAN | 1583.00 | 1730.36 | -147 | 12 | PENDING |
+| MCFADDEN | 1708.24 | 1770.90 | -63 | 12 | PENDING |
+| MEANY | 1549.50 | 1656.10 | -107 | 12 | PENDING |
+| GENTILE | 1839.88 | 1977.90 | -138 | 12 | PENDING |
+| RUSSO | 1769.94 | 1868.14 | -98 | 12 | PENDING |
 
 ## Flags
 - Game log shows 12 games but Weekly Scores has 11 weeks. Week in progress; reconciliation will settle once scores are entered.
