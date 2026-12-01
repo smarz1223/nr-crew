@@ -1,18 +1,18 @@
-# NR Crew Reconciliation: LIVE
-Updated 2026-12-01 00:12 UTC | Weeks entered: 11
+# NR Crew Reconciliation: PASS
+Updated 2026-12-01 15:54 UTC | Weeks entered: 12
 
 | Team | Weekly Total | Calculated | DST Pts Allowed | DST Games | Check |
 |---|---|---|---|---|---|
-| MARZ | 1603.38 | 1743.84 | -140 | 12 | PENDING |
-| FREEMAN | 1627.16 | 1752.58 | -125 | 12 | PENDING |
-| DREXELLO | 1631.56 | 1730.32 | -99 | 12 | PENDING |
-| FIG | 1655.22 | 1777.78 | -123 | 12 | PENDING |
-| KEV | 1559.30 | 1739.34 | -180 | 12 | PENDING |
-| KARDIAN | 1583.00 | 1730.36 | -147 | 12 | PENDING |
-| MCFADDEN | 1708.24 | 1770.90 | -63 | 12 | PENDING |
-| MEANY | 1549.50 | 1656.10 | -107 | 12 | PENDING |
-| GENTILE | 1839.88 | 1977.90 | -138 | 12 | PENDING |
-| RUSSO | 1769.94 | 1868.14 | -98 | 12 | PENDING |
+| MARZ | 1760.84 | 1743.84 | 17 | 12 | PASS |
+| FREEMAN | 1784.74 | 1772.74 | 12 | 12 | PASS |
+| DREXELLO | 1828.32 | 1774.32 | 54 | 12 | PASS |
+| FIG | 1813.78 | 1777.78 | 36 | 12 | PASS |
+| KEV | 1748.34 | 1739.34 | 9 | 12 | PASS |
+| KARDIAN | 1737.36 | 1730.36 | 7 | 12 | PASS |
+| MCFADDEN | 1846.10 | 1799.10 | 47 | 12 | PASS |
+| MEANY | 1733.50 | 1699.50 | 34 | 12 | PASS |
+| GENTILE | 1999.90 | 1977.90 | 22 | 12 | PASS |
+| RUSSO | 1923.06 | 1885.06 | 38 | 12 | PASS |
 
 ## Flags
-- Game log shows 12 games but Weekly Scores has 11 weeks. Week in progress; reconciliation will settle once scores are entered.
+- None
