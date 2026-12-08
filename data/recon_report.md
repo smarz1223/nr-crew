@@ -1,5 +1,5 @@
 # NR Crew Reconciliation: PASS
-Updated 2026-12-08 15:39 UTC | Weeks entered: 13
+Updated 2026-12-08 22:31 UTC | Weeks entered: 13
 
 | Team | Weekly Total | Calculated | DST Pts Allowed | DST Games | Check |
 |---|---|---|---|---|---|
