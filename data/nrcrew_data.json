@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "updated": "2026-12-08 22:31 UTC",
+ "updated": "2026-12-10 01:38 UTC",
  "weeks_entered": 13,
  "reg_season_weeks": 14,
  "playoff_weeks": [
@@ -6990,7 +6990,7 @@
   },
   {
    "owner": "MARZ",
-   "player": "Jacksonville",
+   "player": "Jaguars",
    "nfl": "JAX",
    "pos": "DEF",
    "gp": 3,
@@ -7834,7 +7834,7 @@
   },
   {
    "owner": "MARZ",
-   "player": "Houston",
+   "player": "Texans",
    "nfl": "HOU",
    "pos": "DEF",
    "gp": 3,
@@ -8335,7 +8335,7 @@
   },
   {
    "owner": "MARZ",
-   "player": "Pittsburgh",
+   "player": "Steelers",
    "nfl": "PIT",
    "pos": "DEF",
    "gp": 2,
@@ -9288,7 +9288,7 @@
   },
   {
    "owner": "MARZ",
-   "player": "Tampa Bay",
+   "player": "Buccaneers",
    "nfl": "TB",
    "pos": "DEF",
    "gp": 2,
@@ -9804,7 +9804,7 @@
   },
   {
    "owner": "MARZ",
-   "player": "Cleveland",
+   "player": "Browns",
    "nfl": "CLE",
    "pos": "DEF",
    "gp": 1,
@@ -10101,7 +10101,7 @@
   },
   {
    "owner": "MARZ",
-   "player": "Las Vegas",
+   "player": "Raiders",
    "nfl": "LV",
    "pos": "DEF",
    "gp": 1,
@@ -10223,7 +10223,7 @@
   },
   {
    "owner": "MARZ",
-   "player": "Green Bay",
+   "player": "Packers",
    "nfl": "GB",
    "pos": "DEF",
    "gp": 1,
@@ -16649,8 +16649,8 @@
      "MCFADDEN"
     ],
     "kept": true,
-    "points_rank": 131,
-    "value": -114,
+    "points_rank": 132,
+    "value": -115,
     "pos_points_rank": 35,
     "pos_draft_rank": 8,
     "pos_value": -27
@@ -16849,8 +16849,8 @@
      "MARZ"
     ],
     "kept": true,
-    "points_rank": 140,
-    "value": -113,
+    "points_rank": 141,
+    "value": -114,
     "pos_points_rank": 45,
     "pos_draft_rank": 8,
     "pos_value": -37
@@ -17249,8 +17249,8 @@
      "MARZ"
     ],
     "kept": true,
-    "points_rank": 126,
-    "value": -79,
+    "points_rank": 127,
+    "value": -80,
     "pos_points_rank": 26,
     "pos_draft_rank": 14,
     "pos_value": -12
@@ -17429,8 +17429,8 @@
      "RUSSO"
     ],
     "kept": true,
-    "points_rank": 121,
-    "value": -65,
+    "points_rank": 122,
+    "value": -66,
     "pos_points_rank": 32,
     "pos_draft_rank": 16,
     "pos_value": -16
@@ -17449,8 +17449,8 @@
      "MCFADDEN"
     ],
     "kept": true,
-    "points_rank": 106,
-    "value": -49,
+    "points_rank": 107,
+    "value": -50,
     "pos_points_rank": 28,
     "pos_draft_rank": 17,
     "pos_value": -11
@@ -17589,8 +17589,8 @@
      "MCFADDEN"
     ],
     "kept": true,
-    "points_rank": 112,
-    "value": -48,
+    "points_rank": 113,
+    "value": -49,
     "pos_points_rank": 36,
     "pos_draft_rank": 24,
     "pos_value": -12
@@ -17669,8 +17669,8 @@
      "KEV"
     ],
     "kept": true,
-    "points_rank": 105,
-    "value": -37,
+    "points_rank": 106,
+    "value": -38,
     "pos_points_rank": 27,
     "pos_draft_rank": 21,
     "pos_value": -6
@@ -17952,8 +17952,8 @@
      "MEANY"
     ],
     "kept": true,
-    "points_rank": 125,
-    "value": -43,
+    "points_rank": 126,
+    "value": -44,
     "pos_points_rank": 41,
     "pos_draft_rank": 30,
     "pos_value": -11
@@ -17972,11 +17972,11 @@
      "FIG"
     ],
     "kept": true,
-    "points_rank": 108,
-    "value": -25,
-    "pos_points_rank": 3,
+    "points_rank": 109,
+    "value": -26,
+    "pos_points_rank": 4,
     "pos_draft_rank": 1,
-    "pos_value": -2
+    "pos_value": -3
    },
    {
     "round": 9,
@@ -18092,8 +18092,8 @@
      "DREXELLO"
     ],
     "kept": true,
-    "points_rank": 143,
-    "value": -54,
+    "points_rank": 144,
+    "value": -55,
     "pos_points_rank": 38,
     "pos_draft_rank": 29,
     "pos_value": -9
@@ -18170,8 +18170,8 @@
      "KEV"
     ],
     "kept": true,
-    "points_rank": 129,
-    "value": -36,
+    "points_rank": 130,
+    "value": -37,
     "pos_points_rank": 42,
     "pos_draft_rank": 36,
     "pos_value": -6
@@ -18270,8 +18270,8 @@
      "FIG"
     ],
     "kept": true,
-    "points_rank": 133,
-    "value": -35,
+    "points_rank": 134,
+    "value": -36,
     "pos_points_rank": 15,
     "pos_draft_rank": 10,
     "pos_value": -5
@@ -18510,8 +18510,8 @@
      "FREEMAN"
     ],
     "kept": true,
-    "points_rank": 115,
-    "value": -5,
+    "points_rank": 117,
+    "value": -7,
     "pos_points_rank": 37,
     "pos_draft_rank": 41,
     "pos_value": 4
@@ -18530,8 +18530,8 @@
      "FREEMAN"
     ],
     "kept": true,
-    "points_rank": 114,
-    "value": -3,
+    "points_rank": 115,
+    "value": -4,
     "pos_points_rank": 30,
     "pos_draft_rank": 34,
     "pos_value": 4
@@ -18609,8 +18609,8 @@
      "KARDIAN"
     ],
     "kept": true,
-    "points_rank": 127,
-    "value": -12,
+    "points_rank": 128,
+    "value": -13,
     "pos_points_rank": 27,
     "pos_draft_rank": 24,
     "pos_value": -3
@@ -18629,11 +18629,11 @@
      "RUSSO"
     ],
     "kept": true,
-    "points_rank": 137,
-    "value": -21,
-    "pos_points_rank": 7,
+    "points_rank": 138,
+    "value": -22,
+    "pos_points_rank": 8,
     "pos_draft_rank": 2,
-    "pos_value": -5
+    "pos_value": -6
    },
    {
     "round": 12,
@@ -18706,8 +18706,8 @@
      "MCFADDEN"
     ],
     "kept": true,
-    "points_rank": 128,
-    "value": -8,
+    "points_rank": 129,
+    "value": -9,
     "pos_points_rank": 28,
     "pos_draft_rank": 25,
     "pos_value": -3
@@ -18744,8 +18744,8 @@
      "MEANY"
     ],
     "kept": true,
-    "points_rank": 136,
-    "value": -14,
+    "points_rank": 137,
+    "value": -15,
     "pos_points_rank": 36,
     "pos_draft_rank": 37,
     "pos_value": 1
@@ -18778,18 +18778,19 @@
     "pos": "DEF",
     "owner": "MCFADDEN",
     "overall": 124,
-    "points": 39.0,
+    "points": 59.0,
     "gp": 7.0,
     "rostered_by": [
      "KEV",
+     "MARZ",
      "MCFADDEN"
     ],
     "kept": true,
-    "points_rank": 116,
-    "value": 8,
-    "pos_points_rank": 4,
+    "points_rank": 104,
+    "value": 20,
+    "pos_points_rank": 2,
     "pos_draft_rank": 3,
-    "pos_value": -1
+    "pos_value": 1
    },
    {
     "round": 13,
@@ -18805,11 +18806,11 @@
      "RUSSO"
     ],
     "kept": true,
-    "points_rank": 107,
-    "value": 18,
-    "pos_points_rank": 2,
+    "points_rank": 108,
+    "value": 17,
+    "pos_points_rank": 3,
     "pos_draft_rank": 4,
-    "pos_value": 2
+    "pos_value": 1
    },
    {
     "round": 13,
@@ -18862,11 +18863,11 @@
      "KEV"
     ],
     "kept": true,
-    "points_rank": 135,
-    "value": -7,
-    "pos_points_rank": 6,
+    "points_rank": 136,
+    "value": -8,
+    "pos_points_rank": 7,
     "pos_draft_rank": 5,
-    "pos_value": -1
+    "pos_value": -2
    },
    {
     "round": 13,
@@ -18903,8 +18904,8 @@
      "KEV"
     ],
     "kept": true,
-    "points_rank": 119,
-    "value": 11,
+    "points_rank": 120,
+    "value": 10,
     "pos_points_rank": 38,
     "pos_draft_rank": 46,
     "pos_value": 8
@@ -18923,8 +18924,8 @@
      "FREEMAN"
     ],
     "kept": true,
-    "points_rank": 104,
-    "value": 27,
+    "points_rank": 105,
+    "value": 26,
     "pos_points_rank": 25,
     "pos_draft_rank": 26,
     "pos_value": 1
@@ -18984,8 +18985,8 @@
      "MARZ"
     ],
     "kept": true,
-    "points_rank": 141,
-    "value": -7,
+    "points_rank": 142,
+    "value": -8,
     "pos_points_rank": 16,
     "pos_draft_rank": 15,
     "pos_value": -1
@@ -19044,8 +19045,8 @@
      "FREEMAN"
     ],
     "kept": false,
-    "points_rank": 144,
-    "value": -7,
+    "points_rank": 145,
+    "value": -8,
     "pos_points_rank": 39,
     "pos_draft_rank": 41,
     "pos_value": 2
@@ -19121,8 +19122,8 @@
      "KEV"
     ],
     "kept": false,
-    "points_rank": 132,
-    "value": 9,
+    "points_rank": 133,
+    "value": 8,
     "pos_points_rank": 43,
     "pos_draft_rank": 51,
     "pos_value": 8
@@ -19199,8 +19200,8 @@
      "RUSSO"
     ],
     "kept": true,
-    "points_rank": 113,
-    "value": 32,
+    "points_rank": 114,
+    "value": 31,
     "pos_points_rank": 29,
     "pos_draft_rank": 43,
     "pos_value": 14
@@ -19220,8 +19221,8 @@
      "KARDIAN"
     ],
     "kept": true,
-    "points_rank": 110,
-    "value": 36,
+    "points_rank": 111,
+    "value": 35,
     "pos_points_rank": 13,
     "pos_draft_rank": 17,
     "pos_value": 4
@@ -19278,8 +19279,8 @@
      "DREXELLO"
     ],
     "kept": true,
-    "points_rank": 138,
-    "value": 11,
+    "points_rank": 139,
+    "value": 10,
     "pos_points_rank": 37,
     "pos_draft_rank": 44,
     "pos_value": 7
@@ -19298,8 +19299,8 @@
      "FREEMAN"
     ],
     "kept": true,
-    "points_rank": 118,
-    "value": 32,
+    "points_rank": 119,
+    "value": 31,
     "pos_points_rank": 14,
     "pos_draft_rank": 18,
     "pos_value": 4
@@ -19318,8 +19319,8 @@
      "FREEMAN"
     ],
     "kept": true,
-    "points_rank": 111,
-    "value": 40,
+    "points_rank": 112,
+    "value": 39,
     "pos_points_rank": 35,
     "pos_draft_rank": 55,
     "pos_value": 20
@@ -19340,11 +19341,11 @@
      "MCFADDEN"
     ],
     "kept": true,
-    "points_rank": 116,
-    "value": 36,
-    "pos_points_rank": 4,
+    "points_rank": 118,
+    "value": 34,
+    "pos_points_rank": 6,
     "pos_draft_rank": 6,
-    "pos_value": 2
+    "pos_value": 0
    },
    {
     "round": 16,
@@ -19372,17 +19373,18 @@
     "pos": "DEF",
     "owner": "MARZ",
     "overall": 154,
-    "points": 13.0,
+    "points": 45.0,
     "gp": 6.0,
     "rostered_by": [
-     "KARDIAN"
+     "KARDIAN",
+     "MARZ"
     ],
-    "kept": false,
-    "points_rank": 146,
-    "value": 8,
-    "pos_points_rank": 10,
+    "kept": true,
+    "points_rank": 116,
+    "value": 38,
+    "pos_points_rank": 5,
     "pos_draft_rank": 7,
-    "pos_value": -3
+    "pos_value": 2
    },
    {
     "round": 16,
@@ -19438,8 +19440,8 @@
      "MCFADDEN"
     ],
     "kept": true,
-    "points_rank": 144,
-    "value": 13,
+    "points_rank": 145,
+    "value": 12,
     "pos_points_rank": 8,
     "pos_draft_rank": 3,
     "pos_value": -5
@@ -19480,8 +19482,8 @@
      "GENTILE"
     ],
     "kept": false,
-    "points_rank": 120,
-    "value": 39,
+    "points_rank": 121,
+    "value": 38,
     "pos_points_rank": 31,
     "pos_draft_rank": 45,
     "pos_value": 14
@@ -19500,8 +19502,8 @@
      "FIG"
     ],
     "kept": false,
-    "points_rank": 123,
-    "value": 37,
+    "points_rank": 124,
+    "value": 36,
     "pos_points_rank": 39,
     "pos_draft_rank": 58,
     "pos_value": 19
@@ -19520,11 +19522,11 @@
      "GENTILE"
     ],
     "kept": true,
-    "points_rank": 142,
-    "value": 19,
-    "pos_points_rank": 9,
+    "points_rank": 143,
+    "value": 18,
+    "pos_points_rank": 10,
     "pos_draft_rank": 9,
-    "pos_value": 0
+    "pos_value": -1
    },
    {
     "round": 17,
@@ -19540,8 +19542,8 @@
      "MEANY"
     ],
     "kept": true,
-    "points_rank": 124,
-    "value": 38,
+    "points_rank": 125,
+    "value": 37,
     "pos_points_rank": 40,
     "pos_draft_rank": 59,
     "pos_value": 19
@@ -19634,8 +19636,8 @@
      "MARZ"
     ],
     "kept": true,
-    "points_rank": 134,
-    "value": 33,
+    "points_rank": 135,
+    "value": 32,
     "pos_points_rank": 44,
     "pos_draft_rank": 61,
     "pos_value": 17
@@ -19693,11 +19695,11 @@
      "GENTILE"
     ],
     "kept": true,
-    "points_rank": 139,
-    "value": 31,
-    "pos_points_rank": 8,
+    "points_rank": 140,
+    "value": 30,
+    "pos_points_rank": 9,
     "pos_draft_rank": 10,
-    "pos_value": 2
+    "pos_value": 1
    },
    {
     "round": 18,
@@ -19714,8 +19716,8 @@
      "FREEMAN"
     ],
     "kept": true,
-    "points_rank": 108,
-    "value": 63,
+    "points_rank": 109,
+    "value": 62,
     "pos_points_rank": 7,
     "pos_draft_rank": 7,
     "pos_value": 0
@@ -19754,8 +19756,8 @@
      "KEV"
     ],
     "kept": true,
-    "points_rank": 130,
-    "value": 43,
+    "points_rank": 131,
+    "value": 42,
     "pos_points_rank": 34,
     "pos_draft_rank": 47,
     "pos_value": 13
@@ -19813,8 +19815,8 @@
      "FIG"
     ],
     "kept": false,
-    "points_rank": 122,
-    "value": 54,
+    "points_rank": 123,
+    "value": 53,
     "pos_points_rank": 33,
     "pos_draft_rank": 48,
     "pos_value": 15
@@ -19908,7 +19910,7 @@
     "hits": 9,
     "misses": 8,
     "still_rostered": 18,
-    "avg_value": 11.3
+    "avg_value": 11.1
    },
    {
     "team": "GENTILE",
@@ -19919,7 +19921,7 @@
     "hits": 8,
     "misses": 8,
     "still_rostered": 12,
-    "avg_value": -2.7
+    "avg_value": -2.9
    },
    {
     "team": "FIG",
@@ -19930,7 +19932,7 @@
     "hits": 8,
     "misses": 10,
     "still_rostered": 14,
-    "avg_value": 0.1
+    "avg_value": -0.1
    },
    {
     "team": "RUSSO",
@@ -19941,7 +19943,7 @@
     "hits": 11,
     "misses": 7,
     "still_rostered": 15,
-    "avg_value": 1.4
+    "avg_value": 1.1
    },
    {
     "team": "FREEMAN",
@@ -19952,7 +19954,7 @@
     "hits": 9,
     "misses": 9,
     "still_rostered": 17,
-    "avg_value": 3.3
+    "avg_value": 2.8
    },
    {
     "team": "MEANY",
@@ -19963,7 +19965,7 @@
     "hits": 9,
     "misses": 9,
     "still_rostered": 16,
-    "avg_value": 3.3
+    "avg_value": 3.1
    },
    {
     "team": "KARDIAN",
@@ -19974,7 +19976,18 @@
     "hits": 4,
     "misses": 12,
     "still_rostered": 14,
-    "avg_value": -2.4
+    "avg_value": -2.5
+   },
+   {
+    "team": "MARZ",
+    "picks": 18,
+    "draft_points": 1584.82,
+    "points_from_own_picks": 1583.82,
+    "points_from_adds": 292.62,
+    "hits": 7,
+    "misses": 10,
+    "still_rostered": 14,
+    "avg_value": -9.0
    },
    {
     "team": "KEV",
@@ -19985,29 +19998,18 @@
     "hits": 6,
     "misses": 12,
     "still_rostered": 16,
-    "avg_value": -4.2
-   },
-   {
-    "team": "MARZ",
-    "picks": 18,
-    "draft_points": 1552.82,
-    "points_from_own_picks": 1538.82,
-    "points_from_adds": 337.62,
-    "hits": 7,
-    "misses": 10,
-    "still_rostered": 13,
-    "avg_value": -10.4
+    "avg_value": -4.4
    },
    {
     "team": "MCFADDEN",
     "picks": 18,
-    "draft_points": 1511.88,
-    "points_from_own_picks": 1485.98,
-    "points_from_adds": 428.7,
+    "draft_points": 1531.88,
+    "points_from_own_picks": 1505.98,
+    "points_from_adds": 408.7,
     "hits": 7,
     "misses": 11,
     "still_rostered": 13,
-    "avg_value": -9.8
+    "avg_value": -9.4
    }
   ],
   "pos_counts": {
