@@ -1,5 +1,5 @@
 # NR Crew Reconciliation: STALE
-Updated 2026-12-15 20:09 UTC | Weeks entered: 14
+Updated 2026-12-15 20:10 UTC | Weeks entered: 14
 
 | Team | Weekly Total | Calculated | DST Pts Allowed | DST Games | Check |
 |---|---|---|---|---|---|
