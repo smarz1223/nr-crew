@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "updated": "2026-12-20 16:16 UTC",
+ "updated": "2026-12-21 20:22 UTC",
  "weeks_entered": 14,
  "reg_season_weeks": 14,
  "playoff_weeks": [
@@ -25,94 +25,95 @@
   {
    "team": "MARZ",
    "weekly_total": 2023.26,
-   "calculated": 2040.96,
-   "dst_pts_allowed": -18,
-   "dst_games": 14,
+   "calculated": 2107.06,
+   "dst_pts_allowed": -84,
+   "dst_games": 15,
    "check": "FAIL"
   },
   {
    "team": "FREEMAN",
    "weekly_total": 2117.04,
-   "calculated": 2137.54,
-   "dst_pts_allowed": -20,
-   "dst_games": 14,
+   "calculated": 2217.72,
+   "dst_pts_allowed": -101,
+   "dst_games": 15,
    "check": "FAIL"
   },
   {
    "team": "DREXELLO",
    "weekly_total": 2100.6,
-   "calculated": 2091.0,
-   "dst_pts_allowed": 10,
+   "calculated": 2193.34,
+   "dst_pts_allowed": -93,
    "dst_games": 15,
    "check": "FAIL"
   },
   {
    "team": "FIG",
    "weekly_total": 2109.46,
-   "calculated": 2102.76,
-   "dst_pts_allowed": 7,
-   "dst_games": 14,
+   "calculated": 2222.5,
+   "dst_pts_allowed": -113,
+   "dst_games": 15,
    "check": "FAIL"
   },
   {
    "team": "KEV",
    "weekly_total": 1968.68,
-   "calculated": 1959.68,
-   "dst_pts_allowed": 9,
+   "calculated": 2096.06,
+   "dst_pts_allowed": -127,
    "dst_games": 15,
-   "check": "PASS"
+   "check": "FAIL"
   },
   {
    "team": "KARDIAN",
    "weekly_total": 2105.32,
-   "calculated": 2142.06,
-   "dst_pts_allowed": -37,
-   "dst_games": 14,
+   "calculated": 2282.02,
+   "dst_pts_allowed": -177,
+   "dst_games": 15,
    "check": "FAIL"
   },
   {
    "team": "MCFADDEN",
    "weekly_total": 2085.7,
-   "calculated": 2076.08,
-   "dst_pts_allowed": 10,
-   "dst_games": 14,
+   "calculated": 2186.92,
+   "dst_pts_allowed": -101,
+   "dst_games": 15,
    "check": "FAIL"
   },
   {
    "team": "MEANY",
    "weekly_total": 2034.56,
-   "calculated": 2027.5,
-   "dst_pts_allowed": 7,
-   "dst_games": 14,
+   "calculated": 2104.7,
+   "dst_pts_allowed": -70,
+   "dst_games": 15,
    "check": "FAIL"
   },
   {
    "team": "GENTILE",
    "weekly_total": 2249.8,
-   "calculated": 2270.34,
-   "dst_pts_allowed": -21,
+   "calculated": 2353.84,
+   "dst_pts_allowed": -104,
    "dst_games": 14,
    "check": "FAIL"
   },
   {
    "team": "RUSSO",
    "weekly_total": 2250.76,
-   "calculated": 2286.6,
-   "dst_pts_allowed": -36,
+   "calculated": 2350.58,
+   "dst_pts_allowed": -100,
    "dst_games": 15,
    "check": "FAIL"
   }
  ],
  "flags": [
-  "MARZ: residual -17.70 is not a valid DST points-allowed total for 14 DST games",
-  "FREEMAN: residual -20.50 is not a valid DST points-allowed total for 14 DST games",
-  "DREXELLO: residual 9.60 is not a valid DST points-allowed total for 15 DST games",
-  "FIG: residual 6.70 is not a valid DST points-allowed total for 14 DST games",
-  "KARDIAN: residual -36.74 is not a valid DST points-allowed total for 14 DST games",
-  "MCFADDEN: residual 9.62 is not a valid DST points-allowed total for 14 DST games",
-  "MEANY: residual 7.06 is not a valid DST points-allowed total for 14 DST games",
-  "GENTILE: residual -20.54 is not a valid DST points-allowed total for 14 DST games",
-  "RUSSO: residual -35.84 is not a valid DST points-allowed total for 15 DST games"
+  "MARZ: residual -83.80 is not a valid DST points-allowed total for 15 DST games",
+  "FREEMAN: residual -100.68 is not a valid DST points-allowed total for 15 DST games",
+  "DREXELLO: residual -92.74 is not a valid DST points-allowed total for 15 DST games",
+  "FIG: residual -113.04 is not a valid DST points-allowed total for 15 DST games",
+  "KEV: residual -127.38 is not a valid DST points-allowed total for 15 DST games",
+  "KARDIAN: residual -176.70 is not a valid DST points-allowed total for 15 DST games",
+  "MCFADDEN: residual -101.22 is not a valid DST points-allowed total for 15 DST games",
+  "MEANY: residual -70.14 is not a valid DST points-allowed total for 15 DST games",
+  "GENTILE: residual -104.04 is not a valid DST points-allowed total for 14 DST games",
+  "RUSSO: residual -99.82 is not a valid DST points-allowed total for 15 DST games"
  ],
  "standings": [
   {
@@ -2142,94 +2143,94 @@
   "Passing": {
    "MARZ": {
     "raw": {
-     "Pass Yds": 6769.0,
-     "Pass TD": 49.0,
-     "Pass INT": 17.0
+     "Pass Yds": 7234.0,
+     "Pass TD": 51.0,
+     "Pass INT": 20.0
     },
     "pts": {
-     "Pass Yds": 270.76,
-     "Pass TD": 196.0,
-     "Pass INT": -17.0
+     "Pass Yds": 289.36,
+     "Pass TD": 204.0,
+     "Pass INT": -20.0
     },
-    "total": 449.76
+    "total": 473.36
    },
    "FREEMAN": {
     "raw": {
-     "Pass Yds": 7876.0,
-     "Pass TD": 56.0,
+     "Pass Yds": 8258.0,
+     "Pass TD": 58.0,
      "Pass INT": 14.0
     },
     "pts": {
-     "Pass Yds": 315.04,
-     "Pass TD": 224.0,
+     "Pass Yds": 330.32,
+     "Pass TD": 232.0,
      "Pass INT": -14.0
     },
-    "total": 525.04
+    "total": 548.32
    },
    "DREXELLO": {
     "raw": {
-     "Pass Yds": 4630.0,
-     "Pass TD": 28.0,
-     "Pass INT": 14.0
+     "Pass Yds": 4956.0,
+     "Pass TD": 31.0,
+     "Pass INT": 16.0
     },
     "pts": {
-     "Pass Yds": 185.2,
-     "Pass TD": 112.0,
-     "Pass INT": -14.0
+     "Pass Yds": 198.24,
+     "Pass TD": 124.0,
+     "Pass INT": -16.0
     },
-    "total": 283.2
+    "total": 306.24
    },
    "FIG": {
     "raw": {
-     "Pass Yds": 6544.0,
+     "Pass Yds": 6870.0,
      "Pass TD": 47.0,
      "Pass INT": 23.0
     },
     "pts": {
-     "Pass Yds": 261.76,
+     "Pass Yds": 274.8,
      "Pass TD": 188.0,
      "Pass INT": -23.0
     },
-    "total": 426.76
+    "total": 439.8
    },
    "KEV": {
     "raw": {
-     "Pass Yds": 6157.0,
-     "Pass TD": 42.0,
-     "Pass INT": 10.0
+     "Pass Yds": 6584.0,
+     "Pass TD": 45.0,
+     "Pass INT": 14.0
     },
     "pts": {
-     "Pass Yds": 246.28,
-     "Pass TD": 168.0,
-     "Pass INT": -10.0
+     "Pass Yds": 263.36,
+     "Pass TD": 180.0,
+     "Pass INT": -14.0
     },
-    "total": 404.28
+    "total": 429.36
    },
    "KARDIAN": {
     "raw": {
-     "Pass Yds": 6369.0,
-     "Pass TD": 40.0,
+     "Pass Yds": 6618.0,
+     "Pass TD": 42.0,
      "Pass INT": 22.0
     },
     "pts": {
-     "Pass Yds": 254.76,
-     "Pass TD": 160.0,
+     "Pass Yds": 264.72,
+     "Pass TD": 168.0,
      "Pass INT": -22.0
     },
-    "total": 392.76
+    "total": 410.72
    },
    "MCFADDEN": {
     "raw": {
-     "Pass Yds": 7072.0,
-     "Pass TD": 58.0,
-     "Pass INT": 20.0
+     "Pass Yds": 7313.0,
+     "Pass TD": 59.0,
+     "Pass INT": 21.0
     },
     "pts": {
-     "Pass Yds": 282.88,
-     "Pass TD": 232.0,
-     "Pass INT": -20.0
+     "Pass Yds": 292.52,
+     "Pass TD": 236.0,
+     "Pass INT": -21.0
     },
-    "total": 494.88
+    "total": 507.52
    },
    "MEANY": {
     "raw": {
@@ -2259,260 +2260,260 @@
    },
    "RUSSO": {
     "raw": {
-     "Pass Yds": 6870.0,
+     "Pass Yds": 7037.0,
      "Pass TD": 39.0,
-     "Pass INT": 24.0
+     "Pass INT": 26.0
     },
     "pts": {
-     "Pass Yds": 274.8,
+     "Pass Yds": 281.48,
      "Pass TD": 156.0,
-     "Pass INT": -24.0
+     "Pass INT": -26.0
     },
-    "total": 406.8
+    "total": 411.48
    }
   },
   "Rushing": {
    "MARZ": {
     "raw": {
-     "Rush Yds": 2867.0,
+     "Rush Yds": 2927.0,
      "Rush TD": 30.0
     },
     "pts": {
-     "Rush Yds": 286.7,
+     "Rush Yds": 292.7,
      "Rush TD": 180.0
     },
-    "total": 466.7
+    "total": 472.7
    },
    "FREEMAN": {
     "raw": {
-     "Rush Yds": 1831.0,
-     "Rush TD": 13.0
+     "Rush Yds": 1949.0,
+     "Rush TD": 14.0
     },
     "pts": {
-     "Rush Yds": 183.1,
-     "Rush TD": 78.0
+     "Rush Yds": 194.9,
+     "Rush TD": 84.0
     },
-    "total": 261.1
+    "total": 278.9
    },
    "DREXELLO": {
     "raw": {
-     "Rush Yds": 3874.0,
-     "Rush TD": 40.0
+     "Rush Yds": 3974.0,
+     "Rush TD": 42.0
     },
     "pts": {
-     "Rush Yds": 387.4,
-     "Rush TD": 240.0
+     "Rush Yds": 397.4,
+     "Rush TD": 252.0
     },
-    "total": 627.4
+    "total": 649.4
    },
    "FIG": {
     "raw": {
-     "Rush Yds": 2317.0,
-     "Rush TD": 23.0
+     "Rush Yds": 2510.0,
+     "Rush TD": 27.0
     },
     "pts": {
-     "Rush Yds": 231.7,
-     "Rush TD": 138.0
+     "Rush Yds": 251.0,
+     "Rush TD": 162.0
     },
-    "total": 369.7
+    "total": 413.0
    },
    "KEV": {
     "raw": {
-     "Rush Yds": 2808.0,
-     "Rush TD": 25.0
-    },
-    "pts": {
-     "Rush Yds": 280.8,
-     "Rush TD": 150.0
-    },
-    "total": 430.8
-   },
-   "KARDIAN": {
-    "raw": {
-     "Rush Yds": 2599.0,
-     "Rush TD": 29.0
-    },
-    "pts": {
-     "Rush Yds": 259.9,
-     "Rush TD": 174.0
-    },
-    "total": 433.9
-   },
-   "MCFADDEN": {
-    "raw": {
-     "Rush Yds": 2892.0,
-     "Rush TD": 17.0
-    },
-    "pts": {
-     "Rush Yds": 289.2,
-     "Rush TD": 102.0
-    },
-    "total": 391.2
-   },
-   "MEANY": {
-    "raw": {
-     "Rush Yds": 3078.0,
+     "Rush Yds": 3005.0,
      "Rush TD": 26.0
     },
     "pts": {
-     "Rush Yds": 307.8,
+     "Rush Yds": 300.5,
      "Rush TD": 156.0
     },
-    "total": 463.8
+    "total": 456.5
+   },
+   "KARDIAN": {
+    "raw": {
+     "Rush Yds": 2796.0,
+     "Rush TD": 30.0
+    },
+    "pts": {
+     "Rush Yds": 279.6,
+     "Rush TD": 180.0
+    },
+    "total": 459.6
+   },
+   "MCFADDEN": {
+    "raw": {
+     "Rush Yds": 2977.0,
+     "Rush TD": 18.0
+    },
+    "pts": {
+     "Rush Yds": 297.7,
+     "Rush TD": 108.0
+    },
+    "total": 405.7
+   },
+   "MEANY": {
+    "raw": {
+     "Rush Yds": 3172.0,
+     "Rush TD": 26.0
+    },
+    "pts": {
+     "Rush Yds": 317.2,
+     "Rush TD": 156.0
+    },
+    "total": 473.2
    },
    "GENTILE": {
     "raw": {
-     "Rush Yds": 3804.0,
-     "Rush TD": 34.0
+     "Rush Yds": 4025.0,
+     "Rush TD": 36.0
     },
     "pts": {
-     "Rush Yds": 380.4,
-     "Rush TD": 204.0
+     "Rush Yds": 402.5,
+     "Rush TD": 216.0
     },
-    "total": 584.4
+    "total": 618.5
    },
    "RUSSO": {
     "raw": {
-     "Rush Yds": 2813.0,
-     "Rush TD": 25.0
+     "Rush Yds": 3028.0,
+     "Rush TD": 26.0
     },
     "pts": {
-     "Rush Yds": 281.3,
-     "Rush TD": 150.0
+     "Rush Yds": 302.8,
+     "Rush TD": 156.0
     },
-    "total": 431.3
+    "total": 458.8
    }
   },
   "Receiving": {
    "MARZ": {
     "raw": {
-     "Receptions": 377.0,
-     "Rec Yds": 4145.0,
-     "Rec TD": 21.0
+     "Receptions": 386.0,
+     "Rec Yds": 4270.0,
+     "Rec TD": 22.0
     },
     "pts": {
-     "Receptions": 377.0,
-     "Rec Yds": 414.5,
-     "Rec TD": 126.0
+     "Receptions": 386.0,
+     "Rec Yds": 427.0,
+     "Rec TD": 132.0
     },
-    "total": 917.5
+    "total": 945.0
    },
    "FREEMAN": {
     "raw": {
-     "Receptions": 416.0,
-     "Rec Yds": 5044.0,
+     "Receptions": 429.0,
+     "Rec Yds": 5145.0,
      "Rec TD": 38.0
     },
     "pts": {
-     "Receptions": 416.0,
-     "Rec Yds": 504.4,
+     "Receptions": 429.0,
+     "Rec Yds": 514.5,
      "Rec TD": 228.0
     },
-    "total": 1148.4
+    "total": 1171.5
    },
    "DREXELLO": {
     "raw": {
-     "Receptions": 371.0,
-     "Rec Yds": 4324.0,
-     "Rec TD": 29.0
+     "Receptions": 391.0,
+     "Rec Yds": 4537.0,
+     "Rec TD": 31.0
     },
     "pts": {
-     "Receptions": 371.0,
-     "Rec Yds": 432.4,
-     "Rec TD": 174.0
+     "Receptions": 391.0,
+     "Rec Yds": 453.7,
+     "Rec TD": 186.0
     },
-    "total": 977.4
+    "total": 1030.7
    },
    "FIG": {
     "raw": {
-     "Receptions": 406.0,
-     "Rec Yds": 4883.0,
-     "Rec TD": 35.0
+     "Receptions": 424.0,
+     "Rec Yds": 5177.0,
+     "Rec TD": 37.0
     },
     "pts": {
-     "Receptions": 406.0,
-     "Rec Yds": 488.3,
-     "Rec TD": 210.0
+     "Receptions": 424.0,
+     "Rec Yds": 517.7,
+     "Rec TD": 222.0
     },
-    "total": 1104.3
+    "total": 1163.7
    },
    "KEV": {
     "raw": {
-     "Receptions": 352.0,
-     "Rec Yds": 4306.0,
-     "Rec TD": 28.0
+     "Receptions": 385.0,
+     "Rec Yds": 4632.0,
+     "Rec TD": 30.0
     },
     "pts": {
-     "Receptions": 352.0,
-     "Rec Yds": 430.6,
-     "Rec TD": 168.0
+     "Receptions": 385.0,
+     "Rec Yds": 463.2,
+     "Rec TD": 180.0
     },
-    "total": 950.6
+    "total": 1028.2
    },
    "KARDIAN": {
     "raw": {
-     "Receptions": 432.0,
-     "Rec Yds": 5294.0,
-     "Rec TD": 25.0
+     "Receptions": 460.0,
+     "Rec Yds": 5597.0,
+     "Rec TD": 28.0
     },
     "pts": {
-     "Receptions": 432.0,
-     "Rec Yds": 529.4,
-     "Rec TD": 150.0
+     "Receptions": 460.0,
+     "Rec Yds": 559.7,
+     "Rec TD": 168.0
     },
-    "total": 1111.4
+    "total": 1187.7
    },
    "MCFADDEN": {
     "raw": {
-     "Receptions": 384.0,
-     "Rec Yds": 4310.0,
-     "Rec TD": 29.0
+     "Receptions": 411.0,
+     "Rec Yds": 4537.0,
+     "Rec TD": 31.0
     },
     "pts": {
-     "Receptions": 384.0,
-     "Rec Yds": 431.0,
-     "Rec TD": 174.0
+     "Receptions": 411.0,
+     "Rec Yds": 453.7,
+     "Rec TD": 186.0
     },
-    "total": 989.0
+    "total": 1050.7
    },
    "MEANY": {
     "raw": {
-     "Receptions": 355.0,
-     "Rec Yds": 4123.0,
-     "Rec TD": 26.0
+     "Receptions": 377.0,
+     "Rec Yds": 4431.0,
+     "Rec TD": 28.0
     },
     "pts": {
-     "Receptions": 355.0,
-     "Rec Yds": 412.3,
-     "Rec TD": 156.0
+     "Receptions": 377.0,
+     "Rec Yds": 443.1,
+     "Rec TD": 168.0
     },
-    "total": 923.3
+    "total": 988.1
    },
    "GENTILE": {
     "raw": {
-     "Receptions": 392.0,
-     "Rec Yds": 4477.0,
-     "Rec TD": 33.0
+     "Receptions": 410.0,
+     "Rec Yds": 4661.0,
+     "Rec TD": 34.0
     },
     "pts": {
-     "Receptions": 392.0,
-     "Rec Yds": 447.7,
-     "Rec TD": 198.0
+     "Receptions": 410.0,
+     "Rec Yds": 466.1,
+     "Rec TD": 204.0
     },
-    "total": 1037.7
+    "total": 1080.1
    },
    "RUSSO": {
     "raw": {
-     "Receptions": 455.0,
-     "Rec Yds": 5235.0,
+     "Receptions": 472.0,
+     "Rec Yds": 5403.0,
      "Rec TD": 42.0
     },
     "pts": {
-     "Receptions": 455.0,
-     "Rec Yds": 523.5,
+     "Receptions": 472.0,
+     "Rec Yds": 540.3,
      "Rec TD": 252.0
     },
-    "total": 1230.5
+    "total": 1264.3
    }
   },
   "Misc Offense": {
@@ -2520,14 +2521,14 @@
     "raw": {
      "Return TD": 0.0,
      "2-Pt Conv": 1.0,
-     "Fumbles Lost": 12.0
+     "Fumbles Lost": 13.0
     },
     "pts": {
      "Return TD": 0.0,
      "2-Pt Conv": 2.0,
-     "Fumbles Lost": -24.0
+     "Fumbles Lost": -26.0
     },
-    "total": -22.0
+    "total": -24.0
    },
    "FREEMAN": {
     "raw": {
@@ -2559,27 +2560,27 @@
     "raw": {
      "Return TD": 0.0,
      "2-Pt Conv": 4.0,
-     "Fumbles Lost": 7.0
+     "Fumbles Lost": 9.0
     },
     "pts": {
      "Return TD": 0.0,
      "2-Pt Conv": 8.0,
-     "Fumbles Lost": -14.0
+     "Fumbles Lost": -18.0
     },
-    "total": -6.0
+    "total": -10.0
    },
    "KEV": {
     "raw": {
      "Return TD": 0.0,
      "2-Pt Conv": 5.0,
-     "Fumbles Lost": 11.0
+     "Fumbles Lost": 12.0
     },
     "pts": {
      "Return TD": 0.0,
      "2-Pt Conv": 10.0,
-     "Fumbles Lost": -22.0
+     "Fumbles Lost": -24.0
     },
-    "total": -12.0
+    "total": -14.0
    },
    "KARDIAN": {
     "raw": {
@@ -2611,14 +2612,14 @@
     "raw": {
      "Return TD": 0.0,
      "2-Pt Conv": 6.0,
-     "Fumbles Lost": 7.0
+     "Fumbles Lost": 9.0
     },
     "pts": {
      "Return TD": 0.0,
      "2-Pt Conv": 12.0,
-     "Fumbles Lost": -14.0
+     "Fumbles Lost": -18.0
     },
-    "total": -2.0
+    "total": -6.0
    },
    "GENTILE": {
     "raw": {
@@ -2637,14 +2638,14 @@
     "raw": {
      "Return TD": 0.0,
      "2-Pt Conv": 4.0,
-     "Fumbles Lost": 9.0
+     "Fumbles Lost": 10.0
     },
     "pts": {
      "Return TD": 0.0,
      "2-Pt Conv": 8.0,
-     "Fumbles Lost": -18.0
+     "Fumbles Lost": -20.0
     },
-    "total": -10.0
+    "total": -12.0
    }
   },
   "Kicking": {
@@ -2654,49 +2655,49 @@
      "FG 20-29": 6.0,
      "FG 30-39": 7.0,
      "FG 40-49": 5.0,
-     "FG 50+": 8.0,
+     "FG 50+": 9.0,
      "FG Miss 0-19": 0.0,
      "FG Miss 20-29": 0.0,
      "FG Miss 30-39": 0.0,
-     "PAT": 40.0
+     "PAT": 41.0
     },
     "pts": {
      "FG 0-19": 0.0,
      "FG 20-29": 18.0,
      "FG 30-39": 21.0,
      "FG 40-49": 20.0,
-     "FG 50+": 40.0,
+     "FG 50+": 45.0,
      "FG Miss 0-19": 0.0,
      "FG Miss 20-29": 0.0,
      "FG Miss 30-39": 0.0,
-     "PAT": 40.0
+     "PAT": 41.0
     },
-    "total": 139.0
+    "total": 145.0
    },
    "FREEMAN": {
     "raw": {
      "FG 0-19": 0.0,
      "FG 20-29": 7.0,
-     "FG 30-39": 6.0,
+     "FG 30-39": 7.0,
      "FG 40-49": 6.0,
-     "FG 50+": 2.0,
+     "FG 50+": 3.0,
      "FG Miss 0-19": 0.0,
      "FG Miss 20-29": 0.0,
      "FG Miss 30-39": 0.0,
-     "PAT": 43.0
+     "PAT": 46.0
     },
     "pts": {
      "FG 0-19": 0.0,
      "FG 20-29": 21.0,
-     "FG 30-39": 18.0,
+     "FG 30-39": 21.0,
      "FG 40-49": 24.0,
-     "FG 50+": 10.0,
+     "FG 50+": 15.0,
      "FG Miss 0-19": 0.0,
      "FG Miss 20-29": 0.0,
      "FG Miss 30-39": 0.0,
-     "PAT": 43.0
+     "PAT": 46.0
     },
-    "total": 116.0
+    "total": 127.0
    },
    "DREXELLO": {
     "raw": {
@@ -2708,7 +2709,7 @@
      "FG Miss 0-19": 0.0,
      "FG Miss 20-29": 0.0,
      "FG Miss 30-39": 1.0,
-     "PAT": 33.0
+     "PAT": 37.0
     },
     "pts": {
      "FG 0-19": 0.0,
@@ -2719,9 +2720,9 @@
      "FG Miss 0-19": 0.0,
      "FG Miss 20-29": 0.0,
      "FG Miss 30-39": -1.0,
-     "PAT": 33.0
+     "PAT": 37.0
     },
-    "total": 113.0
+    "total": 117.0
    },
    "FIG": {
     "raw": {
@@ -2733,7 +2734,7 @@
      "FG Miss 0-19": 0.0,
      "FG Miss 20-29": 0.0,
      "FG Miss 30-39": 1.0,
-     "PAT": 34.0
+     "PAT": 37.0
     },
     "pts": {
      "FG 0-19": 0.0,
@@ -2744,134 +2745,134 @@
      "FG Miss 0-19": 0.0,
      "FG Miss 20-29": 0.0,
      "FG Miss 30-39": -1.0,
-     "PAT": 34.0
+     "PAT": 37.0
     },
-    "total": 143.0
+    "total": 146.0
    },
    "KEV": {
     "raw": {
      "FG 0-19": 0.0,
      "FG 20-29": 3.0,
-     "FG 30-39": 7.0,
+     "FG 30-39": 8.0,
      "FG 40-49": 9.0,
-     "FG 50+": 4.0,
+     "FG 50+": 5.0,
      "FG Miss 0-19": 0.0,
      "FG Miss 20-29": 0.0,
      "FG Miss 30-39": 1.0,
-     "PAT": 29.0
+     "PAT": 31.0
     },
     "pts": {
      "FG 0-19": 0.0,
      "FG 20-29": 9.0,
-     "FG 30-39": 21.0,
+     "FG 30-39": 24.0,
      "FG 40-49": 36.0,
-     "FG 50+": 20.0,
+     "FG 50+": 25.0,
      "FG Miss 0-19": 0.0,
      "FG Miss 20-29": 0.0,
      "FG Miss 30-39": -1.0,
-     "PAT": 29.0
+     "PAT": 31.0
     },
-    "total": 114.0
+    "total": 124.0
    },
    "KARDIAN": {
     "raw": {
      "FG 0-19": 0.0,
-     "FG 20-29": 6.0,
+     "FG 20-29": 7.0,
      "FG 30-39": 10.0,
-     "FG 40-49": 10.0,
+     "FG 40-49": 12.0,
      "FG 50+": 5.0,
      "FG Miss 0-19": 0.0,
      "FG Miss 20-29": 0.0,
      "FG Miss 30-39": 0.0,
-     "PAT": 37.0
+     "PAT": 38.0
     },
     "pts": {
      "FG 0-19": 0.0,
-     "FG 20-29": 18.0,
+     "FG 20-29": 21.0,
      "FG 30-39": 30.0,
-     "FG 40-49": 40.0,
+     "FG 40-49": 48.0,
      "FG 50+": 25.0,
      "FG Miss 0-19": 0.0,
      "FG Miss 20-29": 0.0,
      "FG Miss 30-39": 0.0,
-     "PAT": 37.0
+     "PAT": 38.0
     },
-    "total": 150.0
+    "total": 162.0
    },
    "MCFADDEN": {
     "raw": {
      "FG 0-19": 1.0,
      "FG 20-29": 5.0,
      "FG 30-39": 4.0,
-     "FG 40-49": 8.0,
+     "FG 40-49": 10.0,
      "FG 50+": 7.0,
      "FG Miss 0-19": 0.0,
      "FG Miss 20-29": 0.0,
      "FG Miss 30-39": 0.0,
-     "PAT": 29.0
+     "PAT": 31.0
     },
     "pts": {
      "FG 0-19": 3.0,
      "FG 20-29": 15.0,
      "FG 30-39": 12.0,
-     "FG 40-49": 32.0,
+     "FG 40-49": 40.0,
      "FG 50+": 35.0,
      "FG Miss 0-19": 0.0,
      "FG Miss 20-29": 0.0,
      "FG Miss 30-39": 0.0,
-     "PAT": 29.0
+     "PAT": 31.0
     },
-    "total": 126.0
+    "total": 136.0
    },
    "MEANY": {
     "raw": {
      "FG 0-19": 0.0,
      "FG 20-29": 7.0,
      "FG 30-39": 4.0,
-     "FG 40-49": 6.0,
+     "FG 40-49": 7.0,
      "FG 50+": 7.0,
      "FG Miss 0-19": 0.0,
      "FG Miss 20-29": 0.0,
      "FG Miss 30-39": 0.0,
-     "PAT": 40.0
+     "PAT": 42.0
     },
     "pts": {
      "FG 0-19": 0.0,
      "FG 20-29": 21.0,
      "FG 30-39": 12.0,
-     "FG 40-49": 24.0,
+     "FG 40-49": 28.0,
      "FG 50+": 35.0,
      "FG Miss 0-19": 0.0,
      "FG Miss 20-29": 0.0,
      "FG Miss 30-39": 0.0,
-     "PAT": 40.0
+     "PAT": 42.0
     },
-    "total": 132.0
+    "total": 138.0
    },
    "GENTILE": {
     "raw": {
      "FG 0-19": 0.0,
      "FG 20-29": 6.0,
      "FG 30-39": 5.0,
-     "FG 40-49": 8.0,
+     "FG 40-49": 9.0,
      "FG 50+": 8.0,
      "FG Miss 0-19": 0.0,
      "FG Miss 20-29": 0.0,
      "FG Miss 30-39": 0.0,
-     "PAT": 30.0
+     "PAT": 33.0
     },
     "pts": {
      "FG 0-19": 0.0,
      "FG 20-29": 18.0,
      "FG 30-39": 15.0,
-     "FG 40-49": 32.0,
+     "FG 40-49": 36.0,
      "FG 50+": 40.0,
      "FG Miss 0-19": 0.0,
      "FG Miss 20-29": 0.0,
      "FG Miss 30-39": 0.0,
-     "PAT": 30.0
+     "PAT": 33.0
     },
-    "total": 135.0
+    "total": 142.0
    },
    "RUSSO": {
     "raw": {
@@ -2902,47 +2903,47 @@
   "Defense": {
    "MARZ": {
     "raw": {
-     "Sacks": 30.0,
+     "Sacks": 31.0,
      "Def INT": 14.0,
      "Fum Rec": 6.0,
      "Def TD": 1.0,
      "Safety": 1.0,
-     "Blocked Kick": 3.0,
+     "Blocked Kick": 4.0,
      "Def Return TD": 0.0
     },
     "pts": {
-     "Sacks": 30.0,
+     "Sacks": 31.0,
      "Def INT": 28.0,
      "Fum Rec": 12.0,
      "Def TD": 6.0,
      "Safety": 2.0,
-     "Blocked Kick": 12.0,
+     "Blocked Kick": 16.0,
      "Def Return TD": 0.0,
-     "DST Pts Allowed": -18.0
+     "DST Pts Allowed": -84.0
     },
-    "total": 72.0
+    "total": 11.0
    },
    "FREEMAN": {
     "raw": {
-     "Sacks": 35.0,
+     "Sacks": 36.0,
      "Def INT": 14.0,
-     "Fum Rec": 9.0,
+     "Fum Rec": 11.0,
      "Def TD": 1.0,
      "Safety": 0.0,
      "Blocked Kick": 1.0,
      "Def Return TD": 0.0
     },
     "pts": {
-     "Sacks": 35.0,
+     "Sacks": 36.0,
      "Def INT": 28.0,
-     "Fum Rec": 18.0,
+     "Fum Rec": 22.0,
      "Def TD": 6.0,
      "Safety": 0.0,
      "Blocked Kick": 4.0,
      "Def Return TD": 0.0,
-     "DST Pts Allowed": -20.0
+     "DST Pts Allowed": -101.0
     },
-    "total": 71.0
+    "total": -5.0
    },
    "DREXELLO": {
     "raw": {
@@ -2962,14 +2963,14 @@
      "Safety": 0.0,
      "Blocked Kick": 0.0,
      "Def Return TD": 0.0,
-     "DST Pts Allowed": 10.0
+     "DST Pts Allowed": -93.0
     },
-    "total": 108.0
+    "total": 5.0
    },
    "FIG": {
     "raw": {
-     "Sacks": 27.0,
-     "Def INT": 12.0,
+     "Sacks": 30.0,
+     "Def INT": 13.0,
      "Fum Rec": 7.0,
      "Def TD": 0.0,
      "Safety": 0.0,
@@ -2977,16 +2978,16 @@
      "Def Return TD": 0.0
     },
     "pts": {
-     "Sacks": 27.0,
-     "Def INT": 24.0,
+     "Sacks": 30.0,
+     "Def INT": 26.0,
      "Fum Rec": 14.0,
      "Def TD": 0.0,
      "Safety": 0.0,
      "Blocked Kick": 0.0,
      "Def Return TD": 0.0,
-     "DST Pts Allowed": 7.0
+     "DST Pts Allowed": -113.0
     },
-    "total": 72.0
+    "total": -43.0
    },
    "KEV": {
     "raw": {
@@ -3006,57 +3007,57 @@
      "Safety": 2.0,
      "Blocked Kick": 4.0,
      "Def Return TD": 0.0,
-     "DST Pts Allowed": 9.0
+     "DST Pts Allowed": -127.0
     },
-    "total": 81.0
+    "total": -55.0
    },
    "KARDIAN": {
     "raw": {
-     "Sacks": 28.0,
-     "Def INT": 9.0,
-     "Fum Rec": 5.0,
+     "Sacks": 30.0,
+     "Def INT": 11.0,
+     "Fum Rec": 6.0,
      "Def TD": 1.0,
      "Safety": 0.0,
      "Blocked Kick": 0.0,
      "Def Return TD": 0.0
     },
     "pts": {
-     "Sacks": 28.0,
-     "Def INT": 18.0,
-     "Fum Rec": 10.0,
+     "Sacks": 30.0,
+     "Def INT": 22.0,
+     "Fum Rec": 12.0,
      "Def TD": 6.0,
      "Safety": 0.0,
      "Blocked Kick": 0.0,
      "Def Return TD": 0.0,
-     "DST Pts Allowed": -37.0
+     "DST Pts Allowed": -177.0
     },
-    "total": 25.0
+    "total": -107.0
    },
    "MCFADDEN": {
     "raw": {
-     "Sacks": 39.0,
-     "Def INT": 12.0,
-     "Fum Rec": 8.0,
+     "Sacks": 41.0,
+     "Def INT": 14.0,
+     "Fum Rec": 9.0,
      "Def TD": 0.0,
      "Safety": 0.0,
-     "Blocked Kick": 1.0,
+     "Blocked Kick": 2.0,
      "Def Return TD": 0.0
     },
     "pts": {
-     "Sacks": 39.0,
-     "Def INT": 24.0,
-     "Fum Rec": 16.0,
+     "Sacks": 41.0,
+     "Def INT": 28.0,
+     "Fum Rec": 18.0,
      "Def TD": 0.0,
      "Safety": 0.0,
-     "Blocked Kick": 4.0,
+     "Blocked Kick": 8.0,
      "Def Return TD": 0.0,
-     "DST Pts Allowed": 10.0
+     "DST Pts Allowed": -101.0
     },
-    "total": 93.0
+    "total": -6.0
    },
    "MEANY": {
     "raw": {
-     "Sacks": 47.0,
+     "Sacks": 48.0,
      "Def INT": 16.0,
      "Fum Rec": 8.0,
      "Def TD": 0.0,
@@ -3065,16 +3066,16 @@
      "Def Return TD": 2.0
     },
     "pts": {
-     "Sacks": 47.0,
+     "Sacks": 48.0,
      "Def INT": 32.0,
      "Fum Rec": 16.0,
      "Def TD": 0.0,
      "Safety": 0.0,
      "Blocked Kick": 4.0,
      "Def Return TD": 12.0,
-     "DST Pts Allowed": 7.0
+     "DST Pts Allowed": -70.0
     },
-    "total": 118.0
+    "total": 42.0
    },
    "GENTILE": {
     "raw": {
@@ -3094,9 +3095,9 @@
      "Safety": 2.0,
      "Blocked Kick": 0.0,
      "Def Return TD": 6.0,
-     "DST Pts Allowed": -21.0
+     "DST Pts Allowed": -104.0
     },
-    "total": 65.0
+    "total": -18.0
    },
    "RUSSO": {
     "raw": {
@@ -3116,95 +3117,124 @@
      "Safety": 2.0,
      "Blocked Kick": 4.0,
      "Def Return TD": 0.0,
-     "DST Pts Allowed": -36.0
+     "DST Pts Allowed": -100.0
     },
-    "total": 59.0
+    "total": -5.0
    }
   }
  },
  "positions": {
   "MARZ": {
-   "QB": 523.86,
-   "RB": 746.9,
-   "WR": 428.7,
-   "TE": 112.5,
-   "K": 139.0,
-   "DEF": 72.0
+   "QB": 547.56,
+   "RB": 769.4,
+   "WR": 436.2,
+   "TE": 113.9,
+   "K": 145.0,
+   "DEF": 11.0
   },
   "FREEMAN": {
-   "QB": 563.94,
-   "RB": 343.6,
-   "WR": 908.4,
+   "QB": 597.82,
+   "RB": 358.8,
+   "WR": 923.5,
    "TE": 114.6,
-   "K": 116.0,
-   "DEF": 71.0
+   "K": 127.0,
+   "DEF": -5.0
   },
   "DREXELLO": {
-   "QB": 322.7,
-   "RB": 759.2,
-   "WR": 634.4,
-   "TE": 163.7,
-   "K": 113.0,
-   "DEF": 108.0
+   "QB": 345.74,
+   "RB": 785.2,
+   "WR": 677.4,
+   "TE": 170.0,
+   "K": 117.0,
+   "DEF": 5.0
   },
   "FIG": {
-   "QB": 491.26,
-   "RB": 399.8,
-   "WR": 793.2,
-   "TE": 210.5,
-   "K": 143.0,
-   "DEF": 72.0
+   "QB": 535.7,
+   "RB": 411.0,
+   "WR": 845.3,
+   "TE": 214.5,
+   "K": 146.0,
+   "DEF": -43.0
   },
   "KEV": {
-   "QB": 501.28,
-   "RB": 509.3,
-   "WR": 466.9,
-   "TE": 296.2,
-   "K": 114.0,
-   "DEF": 81.0
+   "QB": 527.96,
+   "RB": 544.6,
+   "WR": 511.3,
+   "TE": 316.2,
+   "K": 124.0,
+   "DEF": -55.0
   },
   "KARDIAN": {
-   "QB": 564.66,
-   "RB": 412.5,
-   "WR": 828.8,
-   "TE": 124.1,
-   "K": 150.0,
-   "DEF": 25.0
+   "QB": 583.42,
+   "RB": 449.8,
+   "WR": 874.3,
+   "TE": 142.5,
+   "K": 162.0,
+   "DEF": -107.0
   },
   "MCFADDEN": {
-   "QB": 581.58,
-   "RB": 464.7,
-   "WR": 565.3,
-   "TE": 255.5,
-   "K": 126.0,
-   "DEF": 93.0
+   "QB": 596.42,
+   "RB": 487.8,
+   "WR": 601.0,
+   "TE": 270.7,
+   "K": 136.0,
+   "DEF": -6.0
   },
   "MEANY": {
    "QB": 461.7,
-   "RB": 546.6,
-   "WR": 647.9,
-   "TE": 128.3,
-   "K": 132.0,
-   "DEF": 118.0
+   "RB": 561.9,
+   "WR": 690.3,
+   "TE": 140.8,
+   "K": 138.0,
+   "DEF": 42.0
   },
   "GENTILE": {
    "QB": 523.94,
-   "RB": 840.8,
-   "WR": 591.2,
-   "TE": 93.4,
-   "K": 135.0,
-   "DEF": 65.0
+   "RB": 882.1,
+   "WR": 621.2,
+   "TE": 98.6,
+   "K": 142.0,
+   "DEF": -18.0
   },
   "RUSSO": {
-   "QB": 453.08,
-   "RB": 499.88,
-   "WR": 883.04,
-   "TE": 222.6,
+   "QB": 458.96,
+   "RB": 531.08,
+   "WR": 896.84,
+   "TE": 235.7,
    "K": 133.0,
-   "DEF": 59.0
+   "DEF": -5.0
   }
  },
  "players": [
+  {
+   "owner": "GENTILE",
+   "player": "Jahmyr Gibbs",
+   "nfl": "DET",
+   "pos": "RB",
+   "gp": 13,
+   "points": 383.1,
+   "stats": {
+    "2-Pt Conv": 0.0,
+    "Pass Yds": 0.0,
+    "Pass TD": 0.0,
+    "Pass INT": 0.0,
+    "Rush Yds": 1470.0,
+    "Rush TD": 19.0,
+    "Receptions": 58.0,
+    "Rec Yds": 561.0,
+    "Rec TD": 2.0,
+    "Return TD": 0.0,
+    "Fumbles Lost": 2.0
+   },
+   "pts_by_cat": {
+    "Rush Yds": 147.0,
+    "Rush TD": 114.0,
+    "Receptions": 58.0,
+    "Rec Yds": 56.1,
+    "Rec TD": 12.0,
+    "Fumbles Lost": -4.0
+   }
+  },
   {
    "owner": "RUSSO",
    "player": "Jaxon Smith-Njigba",
@@ -3231,35 +3261,6 @@
     "Receptions": 100.0,
     "Rec Yds": 161.3,
     "Rec TD": 90.0
-   }
-  },
-  {
-   "owner": "GENTILE",
-   "player": "Jahmyr Gibbs",
-   "nfl": "DET",
-   "pos": "RB",
-   "gp": 12,
-   "points": 352.9,
-   "stats": {
-    "2-Pt Conv": 0.0,
-    "Pass Yds": 0.0,
-    "Pass TD": 0.0,
-    "Pass INT": 0.0,
-    "Rush Yds": 1337.0,
-    "Rush TD": 17.0,
-    "Receptions": 55.0,
-    "Rec Yds": 542.0,
-    "Rec TD": 2.0,
-    "Return TD": 0.0,
-    "Fumbles Lost": 2.0
-   },
-   "pts_by_cat": {
-    "Rush Yds": 133.7,
-    "Rush TD": 102.0,
-    "Receptions": 55.0,
-    "Rec Yds": 54.2,
-    "Rec TD": 12.0,
-    "Fumbles Lost": -4.0
    }
   },
   {
@@ -3296,6 +3297,35 @@
   },
   {
    "owner": "MARZ",
+   "player": "Joe Burrow",
+   "nfl": "CIN",
+   "pos": "QB",
+   "gp": 14,
+   "points": 320.44,
+   "stats": {
+    "2-Pt Conv": 0.0,
+    "Pass Yds": 4016.0,
+    "Pass TD": 32.0,
+    "Pass INT": 8.0,
+    "Rush Yds": 138.0,
+    "Rush TD": 5.0,
+    "Receptions": 0.0,
+    "Rec Yds": 0.0,
+    "Rec TD": 0.0,
+    "Return TD": 0.0,
+    "Fumbles Lost": 2.0
+   },
+   "pts_by_cat": {
+    "Pass Yds": 160.64,
+    "Pass TD": 128.0,
+    "Pass INT": -8.0,
+    "Rush Yds": 13.8,
+    "Rush TD": 30.0,
+    "Fumbles Lost": -4.0
+   }
+  },
+  {
+   "owner": "MARZ",
    "player": "Christian McCaffrey",
    "nfl": "SF",
    "pos": "RB",
@@ -3325,32 +3355,33 @@
    }
   },
   {
-   "owner": "MARZ",
-   "player": "Joe Burrow",
-   "nfl": "CIN",
+   "owner": "FIG",
+   "player": "Dak Prescott",
+   "nfl": "DAL",
    "pos": "QB",
-   "gp": 13,
-   "points": 303.26,
+   "gp": 14,
+   "points": 308.16,
    "stats": {
-    "2-Pt Conv": 0.0,
-    "Pass Yds": 3759.0,
-    "Pass TD": 30.0,
-    "Pass INT": 7.0,
-    "Rush Yds": 139.0,
-    "Rush TD": 5.0,
+    "2-Pt Conv": 3.0,
+    "Pass Yds": 3714.0,
+    "Pass TD": 28.0,
+    "Pass INT": 9.0,
+    "Rush Yds": 206.0,
+    "Rush TD": 6.0,
     "Receptions": 0.0,
     "Rec Yds": 0.0,
     "Rec TD": 0.0,
     "Return TD": 0.0,
-    "Fumbles Lost": 2.0
+    "Fumbles Lost": 3.0
    },
    "pts_by_cat": {
-    "Pass Yds": 150.36,
-    "Pass TD": 120.0,
-    "Pass INT": -7.0,
-    "Rush Yds": 13.9,
-    "Rush TD": 30.0,
-    "Fumbles Lost": -4.0
+    "Pass Yds": 148.56,
+    "Pass TD": 112.0,
+    "Pass INT": -9.0,
+    "Rush Yds": 20.6,
+    "Rush TD": 36.0,
+    "2-Pt Conv": 6.0,
+    "Fumbles Lost": -6.0
    }
   },
   {
@@ -3413,61 +3444,143 @@
    }
   },
   {
-   "owner": "FIG",
-   "player": "Dak Prescott",
-   "nfl": "DAL",
-   "pos": "QB",
-   "gp": 13,
-   "points": 280.12,
-   "stats": {
-    "2-Pt Conv": 3.0,
-    "Pass Yds": 3533.0,
-    "Pass TD": 28.0,
-    "Pass INT": 9.0,
-    "Rush Yds": 158.0,
-    "Rush TD": 3.0,
-    "Receptions": 0.0,
-    "Rec Yds": 0.0,
-    "Rec TD": 0.0,
-    "Return TD": 0.0,
-    "Fumbles Lost": 2.0
-   },
-   "pts_by_cat": {
-    "Pass Yds": 141.32,
-    "Pass TD": 112.0,
-    "Pass INT": -9.0,
-    "Rush Yds": 15.8,
-    "Rush TD": 18.0,
-    "2-Pt Conv": 6.0,
-    "Fumbles Lost": -4.0
-   }
-  },
-  {
    "owner": "DREXELLO",
    "player": "Chuba Hubbard",
    "nfl": "CAR",
    "pos": "RB",
-   "gp": 11,
-   "points": 265.4,
+   "gp": 12,
+   "points": 291.4,
    "stats": {
     "2-Pt Conv": 1.0,
     "Pass Yds": 0.0,
     "Pass TD": 0.0,
     "Pass INT": 0.0,
-    "Rush Yds": 1152.0,
-    "Rush TD": 14.0,
-    "Receptions": 36.0,
-    "Rec Yds": 282.0,
+    "Rush Yds": 1252.0,
+    "Rush TD": 16.0,
+    "Receptions": 39.0,
+    "Rec Yds": 292.0,
     "Rec TD": 0.0,
     "Return TD": 0.0,
     "Fumbles Lost": 0.0
    },
    "pts_by_cat": {
-    "Rush Yds": 115.2,
-    "Rush TD": 84.0,
-    "Receptions": 36.0,
-    "Rec Yds": 28.2,
+    "Rush Yds": 125.2,
+    "Rush TD": 96.0,
+    "Receptions": 39.0,
+    "Rec Yds": 29.2,
     "2-Pt Conv": 2.0
+   }
+  },
+  {
+   "owner": "FREEMAN",
+   "player": "Jordan Love",
+   "nfl": "GB",
+   "pos": "QB",
+   "gp": 13,
+   "points": 284.16,
+   "stats": {
+    "2-Pt Conv": 2.0,
+    "Pass Yds": 3679.0,
+    "Pass TD": 28.0,
+    "Pass INT": 8.0,
+    "Rush Yds": 70.0,
+    "Rush TD": 4.0,
+    "Receptions": 0.0,
+    "Rec Yds": 0.0,
+    "Rec TD": 0.0,
+    "Return TD": 0.0,
+    "Fumbles Lost": 1.0
+   },
+   "pts_by_cat": {
+    "Pass Yds": 147.16,
+    "Pass TD": 112.0,
+    "Pass INT": -8.0,
+    "Rush Yds": 7.0,
+    "Rush TD": 24.0,
+    "2-Pt Conv": 4.0,
+    "Fumbles Lost": -2.0
+   }
+  },
+  {
+   "owner": "FIG",
+   "player": "Ja'Marr Chase",
+   "nfl": "CIN",
+   "pos": "WR",
+   "gp": 14,
+   "points": 275.7,
+   "stats": {
+    "2-Pt Conv": 0.0,
+    "Pass Yds": 0.0,
+    "Pass TD": 0.0,
+    "Pass INT": 0.0,
+    "Rush Yds": 0.0,
+    "Rush TD": 0.0,
+    "Receptions": 98.0,
+    "Rec Yds": 1297.0,
+    "Rec TD": 8.0,
+    "Return TD": 0.0,
+    "Fumbles Lost": 0.0
+   },
+   "pts_by_cat": {
+    "Receptions": 98.0,
+    "Rec Yds": 129.7,
+    "Rec TD": 48.0
+   }
+  },
+  {
+   "owner": "MEANY",
+   "player": "Bijan Robinson",
+   "nfl": "ATL",
+   "pos": "RB",
+   "gp": 14,
+   "points": 265.1,
+   "stats": {
+    "2-Pt Conv": 0.0,
+    "Pass Yds": 0.0,
+    "Pass TD": 0.0,
+    "Pass INT": 0.0,
+    "Rush Yds": 1219.0,
+    "Rush TD": 7.0,
+    "Receptions": 49.0,
+    "Rec Yds": 422.0,
+    "Rec TD": 2.0,
+    "Return TD": 0.0,
+    "Fumbles Lost": 1.0
+   },
+   "pts_by_cat": {
+    "Rush Yds": 121.9,
+    "Rush TD": 42.0,
+    "Receptions": 49.0,
+    "Rec Yds": 42.2,
+    "Rec TD": 12.0,
+    "Fumbles Lost": -2.0
+   }
+  },
+  {
+   "owner": "FREEMAN",
+   "player": "Amon-Ra St. Brown",
+   "nfl": "DET",
+   "pos": "WR",
+   "gp": 14,
+   "points": 263.4,
+   "stats": {
+    "2-Pt Conv": 0.0,
+    "Pass Yds": 0.0,
+    "Pass TD": 0.0,
+    "Pass INT": 0.0,
+    "Rush Yds": 9.0,
+    "Rush TD": 0.0,
+    "Receptions": 96.0,
+    "Rec Yds": 1125.0,
+    "Rec TD": 9.0,
+    "Return TD": 0.0,
+    "Fumbles Lost": 0.0
+   },
+   "pts_by_cat": {
+    "Rush Yds": 0.9,
+    "Receptions": 96.0,
+    "Rec Yds": 112.5,
+    "Rec TD": 54.0
    }
   },
   {
@@ -3501,102 +3614,17 @@
   },
   {
    "owner": "FREEMAN",
-   "player": "Amon-Ra St. Brown",
-   "nfl": "DET",
-   "pos": "WR",
-   "gp": 13,
-   "points": 257.0,
-   "stats": {
-    "2-Pt Conv": 0.0,
-    "Pass Yds": 0.0,
-    "Pass TD": 0.0,
-    "Pass INT": 0.0,
-    "Rush Yds": 9.0,
-    "Rush TD": 0.0,
-    "Receptions": 93.0,
-    "Rec Yds": 1091.0,
-    "Rec TD": 9.0,
-    "Return TD": 0.0,
-    "Fumbles Lost": 0.0
-   },
-   "pts_by_cat": {
-    "Rush Yds": 0.9,
-    "Receptions": 93.0,
-    "Rec Yds": 109.1,
-    "Rec TD": 54.0
-   }
-  },
-  {
-   "owner": "FREEMAN",
-   "player": "Jordan Love",
-   "nfl": "GB",
-   "pos": "QB",
-   "gp": 12,
-   "points": 256.86,
-   "stats": {
-    "2-Pt Conv": 2.0,
-    "Pass Yds": 3464.0,
-    "Pass TD": 26.0,
-    "Pass INT": 8.0,
-    "Rush Yds": 23.0,
-    "Rush TD": 3.0,
-    "Receptions": 0.0,
-    "Rec Yds": 0.0,
-    "Rec TD": 0.0,
-    "Return TD": 0.0,
-    "Fumbles Lost": 1.0
-   },
-   "pts_by_cat": {
-    "Pass Yds": 138.56,
-    "Pass TD": 104.0,
-    "Pass INT": -8.0,
-    "Rush Yds": 2.3,
-    "Rush TD": 18.0,
-    "2-Pt Conv": 4.0,
-    "Fumbles Lost": -2.0
-   }
-  },
-  {
-   "owner": "MEANY",
-   "player": "Bijan Robinson",
-   "nfl": "ATL",
-   "pos": "RB",
-   "gp": 13,
-   "points": 253.6,
-   "stats": {
-    "2-Pt Conv": 0.0,
-    "Pass Yds": 0.0,
-    "Pass TD": 0.0,
-    "Pass INT": 0.0,
-    "Rush Yds": 1151.0,
-    "Rush TD": 7.0,
-    "Receptions": 46.0,
-    "Rec Yds": 385.0,
-    "Rec TD": 2.0,
-    "Return TD": 0.0,
-    "Fumbles Lost": 0.0
-   },
-   "pts_by_cat": {
-    "Rush Yds": 115.1,
-    "Rush TD": 42.0,
-    "Receptions": 46.0,
-    "Rec Yds": 38.5,
-    "Rec TD": 12.0
-   }
-  },
-  {
-   "owner": "FREEMAN",
    "player": "Jared Goff",
    "nfl": "DET",
    "pos": "QB",
-   "gp": 13,
-   "points": 250.12,
+   "gp": 14,
+   "points": 256.7,
    "stats": {
     "2-Pt Conv": 0.0,
-    "Pass Yds": 3573.0,
+    "Pass Yds": 3740.0,
     "Pass TD": 24.0,
     "Pass INT": 5.0,
-    "Rush Yds": 59.0,
+    "Rush Yds": 58.0,
     "Rush TD": 2.0,
     "Receptions": 0.0,
     "Rec Yds": 3.0,
@@ -3605,22 +3633,22 @@
     "Fumbles Lost": 1.0
    },
    "pts_by_cat": {
-    "Pass Yds": 142.92,
+    "Pass Yds": 149.6,
     "Pass TD": 96.0,
     "Pass INT": -5.0,
-    "Rush Yds": 5.9,
+    "Rush Yds": 5.8,
     "Rush TD": 12.0,
     "Rec Yds": 0.3,
     "Fumbles Lost": -2.0
    }
   },
   {
-   "owner": "FIG",
-   "player": "Ja'Marr Chase",
-   "nfl": "CIN",
+   "owner": "GENTILE",
+   "player": "Christian Watson",
+   "nfl": "GB",
    "pos": "WR",
-   "gp": 13,
-   "points": 248.6,
+   "gp": 14,
+   "points": 254.8,
    "stats": {
     "2-Pt Conv": 0.0,
     "Pass Yds": 0.0,
@@ -3628,16 +3656,17 @@
     "Pass INT": 0.0,
     "Rush Yds": 0.0,
     "Rush TD": 0.0,
-    "Receptions": 89.0,
-    "Rec Yds": 1176.0,
-    "Rec TD": 7.0,
+    "Receptions": 72.0,
+    "Rec Yds": 1188.0,
+    "Rec TD": 11.0,
     "Return TD": 0.0,
-    "Fumbles Lost": 0.0
+    "Fumbles Lost": 1.0
    },
    "pts_by_cat": {
-    "Receptions": 89.0,
-    "Rec Yds": 117.6,
-    "Rec TD": 42.0
+    "Receptions": 72.0,
+    "Rec Yds": 118.8,
+    "Rec TD": 66.0,
+    "Fumbles Lost": -2.0
    }
   },
   {
@@ -3671,6 +3700,91 @@
    }
   },
   {
+   "owner": "FIG",
+   "player": "Javonte Williams",
+   "nfl": "DAL",
+   "pos": "RB",
+   "gp": 14,
+   "points": 242.1,
+   "stats": {
+    "2-Pt Conv": 0.0,
+    "Pass Yds": 0.0,
+    "Pass TD": 0.0,
+    "Pass INT": 0.0,
+    "Rush Yds": 957.0,
+    "Rush TD": 12.0,
+    "Receptions": 36.0,
+    "Rec Yds": 204.0,
+    "Rec TD": 3.0,
+    "Return TD": 0.0,
+    "Fumbles Lost": 0.0
+   },
+   "pts_by_cat": {
+    "Rush Yds": 95.7,
+    "Rush TD": 72.0,
+    "Receptions": 36.0,
+    "Rec Yds": 20.4,
+    "Rec TD": 18.0
+   }
+  },
+  {
+   "owner": "KEV",
+   "player": "Jonathan Taylor",
+   "nfl": "IND",
+   "pos": "RB",
+   "gp": 14,
+   "points": 238.6,
+   "stats": {
+    "2-Pt Conv": 0.0,
+    "Pass Yds": 0.0,
+    "Pass TD": 0.0,
+    "Pass INT": 0.0,
+    "Rush Yds": 1016.0,
+    "Rush TD": 10.0,
+    "Receptions": 44.0,
+    "Rec Yds": 350.0,
+    "Rec TD": 1.0,
+    "Return TD": 0.0,
+    "Fumbles Lost": 4.0
+   },
+   "pts_by_cat": {
+    "Rush Yds": 101.6,
+    "Rush TD": 60.0,
+    "Receptions": 44.0,
+    "Rec Yds": 35.0,
+    "Rec TD": 6.0,
+    "Fumbles Lost": -8.0
+   }
+  },
+  {
+   "owner": "MEANY",
+   "player": "Tetairoa McMillan",
+   "nfl": "CAR",
+   "pos": "WR",
+   "gp": 14,
+   "points": 238.4,
+   "stats": {
+    "2-Pt Conv": 1.0,
+    "Pass Yds": 0.0,
+    "Pass TD": 0.0,
+    "Pass INT": 0.0,
+    "Rush Yds": 0.0,
+    "Rush TD": 0.0,
+    "Receptions": 76.0,
+    "Rec Yds": 1144.0,
+    "Rec TD": 8.0,
+    "Return TD": 0.0,
+    "Fumbles Lost": 1.0
+   },
+   "pts_by_cat": {
+    "Receptions": 76.0,
+    "Rec Yds": 114.4,
+    "Rec TD": 48.0,
+    "2-Pt Conv": 2.0,
+    "Fumbles Lost": -2.0
+   }
+  },
+  {
    "owner": "MEANY",
    "player": "Bucky Irving",
    "nfl": "TB",
@@ -3700,12 +3814,12 @@
    }
   },
   {
-   "owner": "GENTILE",
-   "player": "Christian Watson",
-   "nfl": "GB",
+   "owner": "FIG",
+   "player": "Chris Olave",
+   "nfl": "NO",
    "pos": "WR",
-   "gp": 13,
-   "points": 237.2,
+   "gp": 14,
+   "points": 235.4,
    "stats": {
     "2-Pt Conv": 0.0,
     "Pass Yds": 0.0,
@@ -3713,45 +3827,16 @@
     "Pass INT": 0.0,
     "Rush Yds": 0.0,
     "Rush TD": 0.0,
-    "Receptions": 66.0,
-    "Rec Yds": 1132.0,
-    "Rec TD": 10.0,
-    "Return TD": 0.0,
-    "Fumbles Lost": 1.0
-   },
-   "pts_by_cat": {
-    "Receptions": 66.0,
-    "Rec Yds": 113.2,
-    "Rec TD": 60.0,
-    "Fumbles Lost": -2.0
-   }
-  },
-  {
-   "owner": "FIG",
-   "player": "Javonte Williams",
-   "nfl": "DAL",
-   "pos": "RB",
-   "gp": 13,
-   "points": 232.3,
-   "stats": {
-    "2-Pt Conv": 0.0,
-    "Pass Yds": 0.0,
-    "Pass TD": 0.0,
-    "Pass INT": 0.0,
-    "Rush Yds": 892.0,
-    "Rush TD": 12.0,
-    "Receptions": 34.0,
-    "Rec Yds": 191.0,
-    "Rec TD": 3.0,
+    "Receptions": 86.0,
+    "Rec Yds": 1254.0,
+    "Rec TD": 4.0,
     "Return TD": 0.0,
     "Fumbles Lost": 0.0
    },
    "pts_by_cat": {
-    "Rush Yds": 89.2,
-    "Rush TD": 72.0,
-    "Receptions": 34.0,
-    "Rec Yds": 19.1,
-    "Rec TD": 18.0
+    "Receptions": 86.0,
+    "Rec Yds": 125.4,
+    "Rec TD": 24.0
    }
   },
   {
@@ -3784,32 +3869,31 @@
    }
   },
   {
-   "owner": "KEV",
-   "player": "Jonathan Taylor",
-   "nfl": "IND",
-   "pos": "RB",
-   "gp": 13,
-   "points": 229.0,
+   "owner": "RUSSO",
+   "player": "Trey McBride",
+   "nfl": "ARI",
+   "pos": "TE",
+   "gp": 14,
+   "points": 231.5,
    "stats": {
     "2-Pt Conv": 0.0,
     "Pass Yds": 0.0,
     "Pass TD": 0.0,
     "Pass INT": 0.0,
-    "Rush Yds": 1000.0,
-    "Rush TD": 10.0,
-    "Receptions": 39.0,
-    "Rec Yds": 320.0,
-    "Rec TD": 1.0,
+    "Rush Yds": 4.0,
+    "Rush TD": 0.0,
+    "Receptions": 102.0,
+    "Rec Yds": 891.0,
+    "Rec TD": 7.0,
     "Return TD": 0.0,
-    "Fumbles Lost": 4.0
+    "Fumbles Lost": 1.0
    },
    "pts_by_cat": {
-    "Rush Yds": 100.0,
-    "Rush TD": 60.0,
-    "Receptions": 39.0,
-    "Rec Yds": 32.0,
-    "Rec TD": 6.0,
-    "Fumbles Lost": -8.0
+    "Rush Yds": 0.4,
+    "Receptions": 102.0,
+    "Rec Yds": 89.1,
+    "Rec TD": 42.0,
+    "Fumbles Lost": -2.0
    }
   },
   {
@@ -3872,57 +3956,32 @@
    }
   },
   {
-   "owner": "RUSSO",
-   "player": "Trey McBride",
-   "nfl": "ARI",
-   "pos": "TE",
+   "owner": "KARDIAN",
+   "player": "Justin Jefferson",
+   "nfl": "MIN",
+   "pos": "WR",
    "gp": 13,
-   "points": 218.4,
+   "points": 216.3,
    "stats": {
-    "2-Pt Conv": 0.0,
+    "2-Pt Conv": 1.0,
     "Pass Yds": 0.0,
     "Pass TD": 0.0,
     "Pass INT": 0.0,
-    "Rush Yds": 4.0,
+    "Rush Yds": -10.0,
     "Rush TD": 0.0,
-    "Receptions": 96.0,
-    "Rec Yds": 820.0,
-    "Rec TD": 7.0,
+    "Receptions": 83.0,
+    "Rec Yds": 983.0,
+    "Rec TD": 6.0,
     "Return TD": 0.0,
     "Fumbles Lost": 1.0
    },
    "pts_by_cat": {
-    "Rush Yds": 0.4,
-    "Receptions": 96.0,
-    "Rec Yds": 82.0,
-    "Rec TD": 42.0,
+    "Rush Yds": -1.0,
+    "Receptions": 83.0,
+    "Rec Yds": 98.3,
+    "Rec TD": 36.0,
+    "2-Pt Conv": 2.0,
     "Fumbles Lost": -2.0
-   }
-  },
-  {
-   "owner": "FIG",
-   "player": "Chris Olave",
-   "nfl": "NO",
-   "pos": "WR",
-   "gp": 13,
-   "points": 216.0,
-   "stats": {
-    "2-Pt Conv": 0.0,
-    "Pass Yds": 0.0,
-    "Pass TD": 0.0,
-    "Pass INT": 0.0,
-    "Rush Yds": 0.0,
-    "Rush TD": 0.0,
-    "Receptions": 83.0,
-    "Rec Yds": 1150.0,
-    "Rec TD": 3.0,
-    "Return TD": 0.0,
-    "Fumbles Lost": 0.0
-   },
-   "pts_by_cat": {
-    "Receptions": 83.0,
-    "Rec Yds": 115.0,
-    "Rec TD": 18.0
    }
   },
   {
@@ -3959,55 +4018,27 @@
    "player": "Matthew Golden",
    "nfl": "GB",
    "pos": "WR",
-   "gp": 11,
-   "points": 206.5,
+   "gp": 12,
+   "points": 214.9,
    "stats": {
     "2-Pt Conv": 1.0,
     "Pass Yds": 0.0,
     "Pass TD": 0.0,
     "Pass INT": 0.0,
-    "Rush Yds": 6.0,
+    "Rush Yds": 12.0,
     "Rush TD": 0.0,
-    "Receptions": 59.0,
-    "Rec Yds": 969.0,
+    "Receptions": 63.0,
+    "Rec Yds": 1007.0,
     "Rec TD": 8.0,
     "Return TD": 0.0,
     "Fumbles Lost": 0.0
    },
    "pts_by_cat": {
-    "Rush Yds": 0.6,
-    "Receptions": 59.0,
-    "Rec Yds": 96.9,
+    "Rush Yds": 1.2,
+    "Receptions": 63.0,
+    "Rec Yds": 100.7,
     "Rec TD": 48.0,
     "2-Pt Conv": 2.0
-   }
-  },
-  {
-   "owner": "MEANY",
-   "player": "Tetairoa McMillan",
-   "nfl": "CAR",
-   "pos": "WR",
-   "gp": 13,
-   "points": 204.3,
-   "stats": {
-    "2-Pt Conv": 1.0,
-    "Pass Yds": 0.0,
-    "Pass TD": 0.0,
-    "Pass INT": 0.0,
-    "Rush Yds": 0.0,
-    "Rush TD": 0.0,
-    "Receptions": 71.0,
-    "Rec Yds": 973.0,
-    "Rec TD": 6.0,
-    "Return TD": 0.0,
-    "Fumbles Lost": 1.0
-   },
-   "pts_by_cat": {
-    "Receptions": 71.0,
-    "Rec Yds": 97.3,
-    "Rec TD": 36.0,
-    "2-Pt Conv": 2.0,
-    "Fumbles Lost": -2.0
    }
   },
   {
@@ -4015,28 +4046,55 @@
    "player": "C.J. Stroud",
    "nfl": "HOU",
    "pos": "QB",
-   "gp": 10,
-   "points": 203.1,
+   "gp": 11,
+   "points": 214.0,
    "stats": {
     "2-Pt Conv": 1.0,
-    "Pass Yds": 2555.0,
-    "Pass TD": 21.0,
-    "Pass INT": 5.0,
-    "Rush Yds": 139.0,
+    "Pass Yds": 2790.0,
+    "Pass TD": 22.0,
+    "Pass INT": 7.0,
+    "Rush Yds": 154.0,
     "Rush TD": 1.0,
     "Receptions": 0.0,
     "Rec Yds": 0.0,
     "Rec TD": 0.0,
     "Return TD": 0.0,
+    "Fumbles Lost": 1.0
+   },
+   "pts_by_cat": {
+    "Pass Yds": 111.6,
+    "Pass TD": 88.0,
+    "Pass INT": -7.0,
+    "Rush Yds": 15.4,
+    "Rush TD": 6.0,
+    "2-Pt Conv": 2.0,
+    "Fumbles Lost": -2.0
+   }
+  },
+  {
+   "owner": "DREXELLO",
+   "player": "Tee Higgins",
+   "nfl": "CIN",
+   "pos": "WR",
+   "gp": 12,
+   "points": 212.9,
+   "stats": {
+    "2-Pt Conv": 0.0,
+    "Pass Yds": 0.0,
+    "Pass TD": 0.0,
+    "Pass INT": 0.0,
+    "Rush Yds": 0.0,
+    "Rush TD": 0.0,
+    "Receptions": 64.0,
+    "Rec Yds": 1009.0,
+    "Rec TD": 8.0,
+    "Return TD": 0.0,
     "Fumbles Lost": 0.0
    },
    "pts_by_cat": {
-    "Pass Yds": 102.2,
-    "Pass TD": 84.0,
-    "Pass INT": -5.0,
-    "Rush Yds": 13.9,
-    "Rush TD": 6.0,
-    "2-Pt Conv": 2.0
+    "Receptions": 64.0,
+    "Rec Yds": 100.9,
+    "Rec TD": 48.0
    }
   },
   {
@@ -4044,59 +4102,30 @@
    "player": "Derrick Henry",
    "nfl": "BAL",
    "pos": "RB",
-   "gp": 13,
-   "points": 198.58,
+   "gp": 14,
+   "points": 211.98,
    "stats": {
     "2-Pt Conv": 1.0,
     "Pass Yds": -3.0,
     "Pass TD": 0.0,
     "Pass INT": 0.0,
-    "Rush Yds": 902.0,
-    "Rush TD": 12.0,
-    "Receptions": 22.0,
-    "Rec Yds": 105.0,
+    "Rush Yds": 942.0,
+    "Rush TD": 13.0,
+    "Receptions": 25.0,
+    "Rec Yds": 109.0,
     "Rec TD": 1.0,
     "Return TD": 0.0,
     "Fumbles Lost": 2.0
    },
    "pts_by_cat": {
     "Pass Yds": -0.12,
-    "Rush Yds": 90.2,
-    "Rush TD": 72.0,
-    "Receptions": 22.0,
-    "Rec Yds": 10.5,
+    "Rush Yds": 94.2,
+    "Rush TD": 78.0,
+    "Receptions": 25.0,
+    "Rec Yds": 10.9,
     "Rec TD": 6.0,
     "2-Pt Conv": 2.0,
     "Fumbles Lost": -4.0
-   }
-  },
-  {
-   "owner": "KARDIAN",
-   "player": "Justin Jefferson",
-   "nfl": "MIN",
-   "pos": "WR",
-   "gp": 12,
-   "points": 196.9,
-   "stats": {
-    "2-Pt Conv": 1.0,
-    "Pass Yds": 0.0,
-    "Pass TD": 0.0,
-    "Pass INT": 0.0,
-    "Rush Yds": -10.0,
-    "Rush TD": 0.0,
-    "Receptions": 75.0,
-    "Rec Yds": 929.0,
-    "Rec TD": 5.0,
-    "Return TD": 0.0,
-    "Fumbles Lost": 1.0
-   },
-   "pts_by_cat": {
-    "Rush Yds": -1.0,
-    "Receptions": 75.0,
-    "Rec Yds": 92.9,
-    "Rec TD": 30.0,
-    "2-Pt Conv": 2.0,
-    "Fumbles Lost": -2.0
    }
   },
   {
@@ -4104,8 +4133,8 @@
    "player": "Zay Flowers",
    "nfl": "BAL",
    "pos": "WR",
-   "gp": 12,
-   "points": 196.1,
+   "gp": 13,
+   "points": 206.5,
    "stats": {
     "2-Pt Conv": 0.0,
     "Pass Yds": 0.0,
@@ -4113,18 +4142,186 @@
     "Pass INT": 0.0,
     "Rush Yds": 42.0,
     "Rush TD": 0.0,
-    "Receptions": 66.0,
-    "Rec Yds": 999.0,
+    "Receptions": 72.0,
+    "Rec Yds": 1043.0,
     "Rec TD": 5.0,
     "Return TD": 0.0,
     "Fumbles Lost": 2.0
    },
    "pts_by_cat": {
     "Rush Yds": 4.2,
-    "Receptions": 66.0,
-    "Rec Yds": 99.9,
+    "Receptions": 72.0,
+    "Rec Yds": 104.3,
     "Rec TD": 30.0,
     "Fumbles Lost": -4.0
+   }
+  },
+  {
+   "owner": "RUSSO",
+   "player": "Tony Pollard",
+   "nfl": "TEN",
+   "pos": "RB",
+   "gp": 11,
+   "points": 202.8,
+   "stats": {
+    "2-Pt Conv": 0.0,
+    "Pass Yds": 0.0,
+    "Pass TD": 0.0,
+    "Pass INT": 0.0,
+    "Rush Yds": 972.0,
+    "Rush TD": 7.0,
+    "Receptions": 33.0,
+    "Rec Yds": 186.0,
+    "Rec TD": 2.0,
+    "Return TD": 0.0,
+    "Fumbles Lost": 0.0
+   },
+   "pts_by_cat": {
+    "Rush Yds": 97.2,
+    "Rush TD": 42.0,
+    "Receptions": 33.0,
+    "Rec Yds": 18.6,
+    "Rec TD": 12.0
+   }
+  },
+  {
+   "owner": "MCFADDEN",
+   "player": "George Pickens",
+   "nfl": "DAL",
+   "pos": "WR",
+   "gp": 13,
+   "points": 202.6,
+   "stats": {
+    "2-Pt Conv": 0.0,
+    "Pass Yds": 0.0,
+    "Pass TD": 0.0,
+    "Pass INT": 0.0,
+    "Rush Yds": 6.0,
+    "Rush TD": 0.0,
+    "Receptions": 70.0,
+    "Rec Yds": 960.0,
+    "Rec TD": 6.0,
+    "Return TD": 0.0,
+    "Fumbles Lost": 0.0
+   },
+   "pts_by_cat": {
+    "Rush Yds": 0.6,
+    "Receptions": 70.0,
+    "Rec Yds": 96.0,
+    "Rec TD": 36.0
+   }
+  },
+  {
+   "owner": "KARDIAN",
+   "player": "Kyren Williams",
+   "nfl": "LAR",
+   "pos": "RB",
+   "gp": 14,
+   "points": 200.7,
+   "stats": {
+    "2-Pt Conv": 0.0,
+    "Pass Yds": 0.0,
+    "Pass TD": 0.0,
+    "Pass INT": 0.0,
+    "Rush Yds": 745.0,
+    "Rush TD": 7.0,
+    "Receptions": 46.0,
+    "Rec Yds": 302.0,
+    "Rec TD": 2.0,
+    "Return TD": 0.0,
+    "Fumbles Lost": 2.0
+   },
+   "pts_by_cat": {
+    "Rush Yds": 74.5,
+    "Rush TD": 42.0,
+    "Receptions": 46.0,
+    "Rec Yds": 30.2,
+    "Rec TD": 12.0,
+    "Fumbles Lost": -4.0
+   }
+  },
+  {
+   "owner": "DREXELLO",
+   "player": "Malik Nabers",
+   "nfl": "NYG",
+   "pos": "WR",
+   "gp": 13,
+   "points": 199.5,
+   "stats": {
+    "2-Pt Conv": 0.0,
+    "Pass Yds": 0.0,
+    "Pass TD": 0.0,
+    "Pass INT": 0.0,
+    "Rush Yds": 0.0,
+    "Rush TD": 0.0,
+    "Receptions": 79.0,
+    "Rec Yds": 985.0,
+    "Rec TD": 4.0,
+    "Return TD": 0.0,
+    "Fumbles Lost": 1.0
+   },
+   "pts_by_cat": {
+    "Receptions": 79.0,
+    "Rec Yds": 98.5,
+    "Rec TD": 24.0,
+    "Fumbles Lost": -2.0
+   }
+  },
+  {
+   "owner": "MARZ",
+   "player": "Ashton Jeanty",
+   "nfl": "LV",
+   "pos": "RB",
+   "gp": 13,
+   "points": 198.5,
+   "stats": {
+    "2-Pt Conv": 0.0,
+    "Pass Yds": 5.0,
+    "Pass TD": 0.0,
+    "Pass INT": 0.0,
+    "Rush Yds": 515.0,
+    "Rush TD": 1.0,
+    "Receptions": 57.0,
+    "Rec Yds": 598.0,
+    "Rec TD": 4.0,
+    "Return TD": 0.0,
+    "Fumbles Lost": 0.0
+   },
+   "pts_by_cat": {
+    "Pass Yds": 0.2,
+    "Rush Yds": 51.5,
+    "Rush TD": 6.0,
+    "Receptions": 57.0,
+    "Rec Yds": 59.8,
+    "Rec TD": 24.0
+   }
+  },
+  {
+   "owner": "RUSSO",
+   "player": "Jameson Williams",
+   "nfl": "DET",
+   "pos": "WR",
+   "gp": 14,
+   "points": 196.7,
+   "stats": {
+    "2-Pt Conv": 0.0,
+    "Pass Yds": 0.0,
+    "Pass TD": 0.0,
+    "Pass INT": 0.0,
+    "Rush Yds": 20.0,
+    "Rush TD": 1.0,
+    "Receptions": 55.0,
+    "Rec Yds": 917.0,
+    "Rec TD": 7.0,
+    "Return TD": 0.0,
+    "Fumbles Lost": 0.0
+   },
+   "pts_by_cat": {
+    "Rush Yds": 2.0,
+    "Rush TD": 6.0,
+    "Receptions": 55.0,
+    "Rec Yds": 91.7,
+    "Rec TD": 42.0
    }
   },
   {
@@ -4151,6 +4348,66 @@
     "Receptions": 57.0,
     "Rec Yds": 75.0,
     "Rec TD": 66.0,
+    "Fumbles Lost": -2.0
+   }
+  },
+  {
+   "owner": "DREXELLO",
+   "player": "Bo Nix",
+   "nfl": "DEN",
+   "pos": "QB",
+   "gp": 13,
+   "points": 195.1,
+   "stats": {
+    "2-Pt Conv": 3.0,
+    "Pass Yds": 2800.0,
+    "Pass TD": 17.0,
+    "Pass INT": 10.0,
+    "Rush Yds": 131.0,
+    "Rush TD": 2.0,
+    "Receptions": 0.0,
+    "Rec Yds": 0.0,
+    "Rec TD": 0.0,
+    "Return TD": 0.0,
+    "Fumbles Lost": 3.0
+   },
+   "pts_by_cat": {
+    "Pass Yds": 112.0,
+    "Pass TD": 68.0,
+    "Pass INT": -10.0,
+    "Rush Yds": 13.1,
+    "Rush TD": 12.0,
+    "2-Pt Conv": 6.0,
+    "Fumbles Lost": -6.0
+   }
+  },
+  {
+   "owner": "KEV",
+   "player": "Jayden Daniels",
+   "nfl": "WAS",
+   "pos": "QB",
+   "gp": 12,
+   "points": 193.96,
+   "stats": {
+    "2-Pt Conv": 1.0,
+    "Pass Yds": 2219.0,
+    "Pass TD": 13.0,
+    "Pass INT": 5.0,
+    "Rush Yds": 462.0,
+    "Rush TD": 2.0,
+    "Receptions": 0.0,
+    "Rec Yds": 0.0,
+    "Rec TD": 0.0,
+    "Return TD": 0.0,
+    "Fumbles Lost": 1.0
+   },
+   "pts_by_cat": {
+    "Pass Yds": 88.76,
+    "Pass TD": 52.0,
+    "Pass INT": -5.0,
+    "Rush Yds": 46.2,
+    "Rush TD": 12.0,
+    "2-Pt Conv": 2.0,
     "Fumbles Lost": -2.0
    }
   },
@@ -4185,94 +4442,12 @@
    }
   },
   {
-   "owner": "DREXELLO",
-   "player": "Tee Higgins",
-   "nfl": "CIN",
-   "pos": "WR",
-   "gp": 11,
-   "points": 191.3,
-   "stats": {
-    "2-Pt Conv": 0.0,
-    "Pass Yds": 0.0,
-    "Pass TD": 0.0,
-    "Pass INT": 0.0,
-    "Rush Yds": 0.0,
-    "Rush TD": 0.0,
-    "Receptions": 58.0,
-    "Rec Yds": 913.0,
-    "Rec TD": 7.0,
-    "Return TD": 0.0,
-    "Fumbles Lost": 0.0
-   },
-   "pts_by_cat": {
-    "Receptions": 58.0,
-    "Rec Yds": 91.3,
-    "Rec TD": 42.0
-   }
-  },
-  {
-   "owner": "MCFADDEN",
-   "player": "George Pickens",
-   "nfl": "DAL",
-   "pos": "WR",
-   "gp": 12,
-   "points": 188.6,
-   "stats": {
-    "2-Pt Conv": 0.0,
-    "Pass Yds": 0.0,
-    "Pass TD": 0.0,
-    "Pass INT": 0.0,
-    "Rush Yds": 6.0,
-    "Rush TD": 0.0,
-    "Receptions": 65.0,
-    "Rec Yds": 870.0,
-    "Rec TD": 6.0,
-    "Return TD": 0.0,
-    "Fumbles Lost": 0.0
-   },
-   "pts_by_cat": {
-    "Rush Yds": 0.6,
-    "Receptions": 65.0,
-    "Rec Yds": 87.0,
-    "Rec TD": 36.0
-   }
-  },
-  {
-   "owner": "KARDIAN",
-   "player": "Kyren Williams",
-   "nfl": "LAR",
-   "pos": "RB",
-   "gp": 13,
-   "points": 186.8,
-   "stats": {
-    "2-Pt Conv": 0.0,
-    "Pass Yds": 0.0,
-    "Pass TD": 0.0,
-    "Pass INT": 0.0,
-    "Rush Yds": 711.0,
-    "Rush TD": 7.0,
-    "Receptions": 43.0,
-    "Rec Yds": 287.0,
-    "Rec TD": 1.0,
-    "Return TD": 0.0,
-    "Fumbles Lost": 2.0
-   },
-   "pts_by_cat": {
-    "Rush Yds": 71.1,
-    "Rush TD": 42.0,
-    "Receptions": 43.0,
-    "Rec Yds": 28.7,
-    "Rec TD": 6.0,
-    "Fumbles Lost": -4.0
-   }
-  },
-  {
    "owner": "FIG",
    "player": "Isaiah Likely",
    "nfl": "NYG",
    "pos": "TE",
-   "gp": 11,
-   "points": 186.4,
+   "gp": 12,
+   "points": 190.4,
    "stats": {
     "2-Pt Conv": 1.0,
     "Pass Yds": 0.0,
@@ -4280,73 +4455,17 @@
     "Pass INT": 0.0,
     "Rush Yds": 0.0,
     "Rush TD": 0.0,
-    "Receptions": 62.0,
-    "Rec Yds": 684.0,
+    "Receptions": 64.0,
+    "Rec Yds": 704.0,
     "Rec TD": 9.0,
     "Return TD": 0.0,
     "Fumbles Lost": 0.0
    },
    "pts_by_cat": {
-    "Receptions": 62.0,
-    "Rec Yds": 68.4,
+    "Receptions": 64.0,
+    "Rec Yds": 70.4,
     "Rec TD": 54.0,
     "2-Pt Conv": 2.0
-   }
-  },
-  {
-   "owner": "RUSSO",
-   "player": "Tony Pollard",
-   "nfl": "TEN",
-   "pos": "RB",
-   "gp": 10,
-   "points": 185.0,
-   "stats": {
-    "2-Pt Conv": 0.0,
-    "Pass Yds": 0.0,
-    "Pass TD": 0.0,
-    "Pass INT": 0.0,
-    "Rush Yds": 829.0,
-    "Rush TD": 7.0,
-    "Receptions": 31.0,
-    "Rec Yds": 171.0,
-    "Rec TD": 2.0,
-    "Return TD": 0.0,
-    "Fumbles Lost": 0.0
-   },
-   "pts_by_cat": {
-    "Rush Yds": 82.9,
-    "Rush TD": 42.0,
-    "Receptions": 31.0,
-    "Rec Yds": 17.1,
-    "Rec TD": 12.0
-   }
-  },
-  {
-   "owner": "RUSSO",
-   "player": "Jameson Williams",
-   "nfl": "DET",
-   "pos": "WR",
-   "gp": 13,
-   "points": 182.9,
-   "stats": {
-    "2-Pt Conv": 0.0,
-    "Pass Yds": 0.0,
-    "Pass TD": 0.0,
-    "Pass INT": 0.0,
-    "Rush Yds": 20.0,
-    "Rush TD": 1.0,
-    "Receptions": 49.0,
-    "Rec Yds": 839.0,
-    "Rec TD": 7.0,
-    "Return TD": 0.0,
-    "Fumbles Lost": 0.0
-   },
-   "pts_by_cat": {
-    "Rush Yds": 2.0,
-    "Rush TD": 6.0,
-    "Receptions": 49.0,
-    "Rec Yds": 83.9,
-    "Rec TD": 42.0
    }
   },
   {
@@ -4354,85 +4473,85 @@
    "player": "Jaylen Warren",
    "nfl": "PIT",
    "pos": "RB",
-   "gp": 13,
-   "points": 181.5,
+   "gp": 14,
+   "points": 186.4,
    "stats": {
     "2-Pt Conv": 0.0,
     "Pass Yds": 0.0,
     "Pass TD": 0.0,
     "Pass INT": 0.0,
-    "Rush Yds": 898.0,
+    "Rush Yds": 917.0,
     "Rush TD": 2.0,
-    "Receptions": 39.0,
-    "Rec Yds": 367.0,
+    "Receptions": 41.0,
+    "Rec Yds": 377.0,
     "Rec TD": 1.0,
     "Return TD": 0.0,
     "Fumbles Lost": 1.0
    },
    "pts_by_cat": {
-    "Rush Yds": 89.8,
+    "Rush Yds": 91.7,
     "Rush TD": 12.0,
-    "Receptions": 39.0,
-    "Rec Yds": 36.7,
+    "Receptions": 41.0,
+    "Rec Yds": 37.7,
     "Rec TD": 6.0,
     "Fumbles Lost": -2.0
    }
   },
   {
-   "owner": "KEV",
-   "player": "Jayden Daniels",
-   "nfl": "WAS",
-   "pos": "QB",
-   "gp": 11,
-   "points": 178.18,
-   "stats": {
-    "2-Pt Conv": 1.0,
-    "Pass Yds": 2027.0,
-    "Pass TD": 11.0,
-    "Pass INT": 3.0,
-    "Rush Yds": 441.0,
-    "Rush TD": 2.0,
-    "Receptions": 0.0,
-    "Rec Yds": 0.0,
-    "Rec TD": 0.0,
-    "Return TD": 0.0,
-    "Fumbles Lost": 1.0
-   },
-   "pts_by_cat": {
-    "Pass Yds": 81.08,
-    "Pass TD": 44.0,
-    "Pass INT": -3.0,
-    "Rush Yds": 44.1,
-    "Rush TD": 12.0,
-    "2-Pt Conv": 2.0,
-    "Fumbles Lost": -2.0
-   }
-  },
-  {
-   "owner": "DREXELLO",
-   "player": "Malik Nabers",
-   "nfl": "NYG",
-   "pos": "WR",
-   "gp": 12,
-   "points": 178.1,
+   "owner": "GENTILE",
+   "player": "Chase Brown",
+   "nfl": "CIN",
+   "pos": "RB",
+   "gp": 14,
+   "points": 184.7,
    "stats": {
     "2-Pt Conv": 0.0,
     "Pass Yds": 0.0,
     "Pass TD": 0.0,
     "Pass INT": 0.0,
-    "Rush Yds": 0.0,
-    "Rush TD": 0.0,
-    "Receptions": 73.0,
-    "Rec Yds": 891.0,
-    "Rec TD": 3.0,
+    "Rush Yds": 668.0,
+    "Rush TD": 2.0,
+    "Receptions": 63.0,
+    "Rec Yds": 349.0,
+    "Rec TD": 2.0,
     "Return TD": 0.0,
-    "Fumbles Lost": 1.0
+    "Fumbles Lost": 2.0
    },
    "pts_by_cat": {
-    "Receptions": 73.0,
-    "Rec Yds": 89.1,
-    "Rec TD": 18.0,
-    "Fumbles Lost": -2.0
+    "Rush Yds": 66.8,
+    "Rush TD": 12.0,
+    "Receptions": 63.0,
+    "Rec Yds": 34.9,
+    "Rec TD": 12.0,
+    "Fumbles Lost": -4.0
+   }
+  },
+  {
+   "owner": "KEV",
+   "player": "Brock Bowers",
+   "nfl": "LV",
+   "pos": "TE",
+   "gp": 10,
+   "points": 178.3,
+   "stats": {
+    "2-Pt Conv": 0.0,
+    "Pass Yds": 0.0,
+    "Pass TD": 0.0,
+    "Pass INT": 0.0,
+    "Rush Yds": 2.0,
+    "Rush TD": 0.0,
+    "Receptions": 62.0,
+    "Rec Yds": 841.0,
+    "Rec TD": 6.0,
+    "Return TD": 0.0,
+    "Fumbles Lost": 2.0
+   },
+   "pts_by_cat": {
+    "Rush Yds": 0.2,
+    "Receptions": 62.0,
+    "Rec Yds": 84.1,
+    "Rec TD": 36.0,
+    "Fumbles Lost": -4.0
    }
   },
   {
@@ -4464,32 +4583,57 @@
    }
   },
   {
-   "owner": "MARZ",
-   "player": "Ashton Jeanty",
-   "nfl": "LV",
-   "pos": "RB",
+   "owner": "FREEMAN",
+   "player": "Nico Collins",
+   "nfl": "HOU",
+   "pos": "WR",
    "gp": 12,
-   "points": 176.0,
+   "points": 175.5,
    "stats": {
     "2-Pt Conv": 0.0,
-    "Pass Yds": 5.0,
+    "Pass Yds": 0.0,
     "Pass TD": 0.0,
     "Pass INT": 0.0,
-    "Rush Yds": 476.0,
-    "Rush TD": 1.0,
-    "Receptions": 53.0,
-    "Rec Yds": 512.0,
-    "Rec TD": 3.0,
+    "Rush Yds": 12.0,
+    "Rush TD": 0.0,
+    "Receptions": 61.0,
+    "Rec Yds": 773.0,
+    "Rec TD": 6.0,
     "Return TD": 0.0,
     "Fumbles Lost": 0.0
    },
    "pts_by_cat": {
-    "Pass Yds": 0.2,
-    "Rush Yds": 47.6,
-    "Rush TD": 6.0,
-    "Receptions": 53.0,
-    "Rec Yds": 51.2,
-    "Rec TD": 18.0
+    "Rush Yds": 1.2,
+    "Receptions": 61.0,
+    "Rec Yds": 77.3,
+    "Rec TD": 36.0
+   }
+  },
+  {
+   "owner": "KARDIAN",
+   "player": "Garrett Wilson",
+   "nfl": "NYJ",
+   "pos": "WR",
+   "gp": 13,
+   "points": 174.9,
+   "stats": {
+    "2-Pt Conv": 0.0,
+    "Pass Yds": 0.0,
+    "Pass TD": 0.0,
+    "Pass INT": 0.0,
+    "Rush Yds": 0.0,
+    "Rush TD": 0.0,
+    "Receptions": 66.0,
+    "Rec Yds": 889.0,
+    "Rec TD": 4.0,
+    "Return TD": 0.0,
+    "Fumbles Lost": 2.0
+   },
+   "pts_by_cat": {
+    "Receptions": 66.0,
+    "Rec Yds": 88.9,
+    "Rec TD": 24.0,
+    "Fumbles Lost": -4.0
    }
   },
   {
@@ -4522,35 +4666,6 @@
    }
   },
   {
-   "owner": "GENTILE",
-   "player": "Chase Brown",
-   "nfl": "CIN",
-   "pos": "RB",
-   "gp": 13,
-   "points": 173.6,
-   "stats": {
-    "2-Pt Conv": 0.0,
-    "Pass Yds": 0.0,
-    "Pass TD": 0.0,
-    "Pass INT": 0.0,
-    "Rush Yds": 580.0,
-    "Rush TD": 2.0,
-    "Receptions": 61.0,
-    "Rec Yds": 346.0,
-    "Rec TD": 2.0,
-    "Return TD": 0.0,
-    "Fumbles Lost": 2.0
-   },
-   "pts_by_cat": {
-    "Rush Yds": 58.0,
-    "Rush TD": 12.0,
-    "Receptions": 61.0,
-    "Rec Yds": 34.6,
-    "Rec TD": 12.0,
-    "Fumbles Lost": -4.0
-   }
-  },
-  {
    "owner": "RUSSO",
    "player": "Matthew Stafford",
    "nfl": "LAR",
@@ -4575,36 +4690,6 @@
     "Pass TD": 76.0,
     "Pass INT": -10.0,
     "Rush Yds": 1.7
-   }
-  },
-  {
-   "owner": "DREXELLO",
-   "player": "Bo Nix",
-   "nfl": "DEN",
-   "pos": "QB",
-   "gp": 12,
-   "points": 172.06,
-   "stats": {
-    "2-Pt Conv": 3.0,
-    "Pass Yds": 2474.0,
-    "Pass TD": 14.0,
-    "Pass INT": 8.0,
-    "Rush Yds": 131.0,
-    "Rush TD": 2.0,
-    "Receptions": 0.0,
-    "Rec Yds": 0.0,
-    "Rec TD": 0.0,
-    "Return TD": 0.0,
-    "Fumbles Lost": 3.0
-   },
-   "pts_by_cat": {
-    "Pass Yds": 98.96,
-    "Pass TD": 56.0,
-    "Pass INT": -8.0,
-    "Rush Yds": 13.1,
-    "Rush TD": 12.0,
-    "2-Pt Conv": 6.0,
-    "Fumbles Lost": -6.0
    }
   },
   {
@@ -4636,94 +4721,12 @@
    }
   },
   {
-   "owner": "FREEMAN",
-   "player": "Nico Collins",
-   "nfl": "HOU",
-   "pos": "WR",
-   "gp": 11,
-   "points": 166.8,
-   "stats": {
-    "2-Pt Conv": 0.0,
-    "Pass Yds": 0.0,
-    "Pass TD": 0.0,
-    "Pass INT": 0.0,
-    "Rush Yds": 12.0,
-    "Rush TD": 0.0,
-    "Receptions": 56.0,
-    "Rec Yds": 736.0,
-    "Rec TD": 6.0,
-    "Return TD": 0.0,
-    "Fumbles Lost": 0.0
-   },
-   "pts_by_cat": {
-    "Rush Yds": 1.2,
-    "Receptions": 56.0,
-    "Rec Yds": 73.6,
-    "Rec TD": 36.0
-   }
-  },
-  {
-   "owner": "KEV",
-   "player": "Brock Bowers",
-   "nfl": "LV",
-   "pos": "TE",
-   "gp": 9,
-   "points": 158.3,
-   "stats": {
-    "2-Pt Conv": 0.0,
-    "Pass Yds": 0.0,
-    "Pass TD": 0.0,
-    "Pass INT": 0.0,
-    "Rush Yds": 2.0,
-    "Rush TD": 0.0,
-    "Receptions": 53.0,
-    "Rec Yds": 731.0,
-    "Rec TD": 6.0,
-    "Return TD": 0.0,
-    "Fumbles Lost": 2.0
-   },
-   "pts_by_cat": {
-    "Rush Yds": 0.2,
-    "Receptions": 53.0,
-    "Rec Yds": 73.1,
-    "Rec TD": 36.0,
-    "Fumbles Lost": -4.0
-   }
-  },
-  {
-   "owner": "KARDIAN",
-   "player": "Garrett Wilson",
-   "nfl": "NYJ",
-   "pos": "WR",
-   "gp": 12,
-   "points": 157.2,
-   "stats": {
-    "2-Pt Conv": 0.0,
-    "Pass Yds": 0.0,
-    "Pass TD": 0.0,
-    "Pass INT": 0.0,
-    "Rush Yds": 0.0,
-    "Rush TD": 0.0,
-    "Receptions": 62.0,
-    "Rec Yds": 812.0,
-    "Rec TD": 3.0,
-    "Return TD": 0.0,
-    "Fumbles Lost": 2.0
-   },
-   "pts_by_cat": {
-    "Receptions": 62.0,
-    "Rec Yds": 81.2,
-    "Rec TD": 18.0,
-    "Fumbles Lost": -4.0
-   }
-  },
-  {
    "owner": "MEANY",
    "player": "Parker Washington",
    "nfl": "JAX",
    "pos": "WR",
-   "gp": 10,
-   "points": 156.1,
+   "gp": 11,
+   "points": 164.4,
    "stats": {
     "2-Pt Conv": 0.0,
     "Pass Yds": 0.0,
@@ -4731,16 +4734,16 @@
     "Pass INT": 0.0,
     "Rush Yds": 13.0,
     "Rush TD": 0.0,
-    "Receptions": 44.0,
-    "Rec Yds": 748.0,
+    "Receptions": 49.0,
+    "Rec Yds": 781.0,
     "Rec TD": 6.0,
     "Return TD": 0.0,
     "Fumbles Lost": 0.0
    },
    "pts_by_cat": {
     "Rush Yds": 1.3,
-    "Receptions": 44.0,
-    "Rec Yds": 74.8,
+    "Receptions": 49.0,
+    "Rec Yds": 78.1,
     "Rec TD": 36.0
    }
   },
@@ -4770,6 +4773,32 @@
     "Receptions": 21.0,
     "Rec Yds": 22.6,
     "Rec TD": 18.0
+   }
+  },
+  {
+   "owner": "KARDIAN",
+   "player": "Cam Little",
+   "nfl": "JAX",
+   "pos": "K",
+   "gp": 14,
+   "points": 151.0,
+   "stats": {
+    "FG 0-19": 0.0,
+    "FG 20-29": 6.0,
+    "FG 30-39": 9.0,
+    "FG 40-49": 11.0,
+    "FG 50+": 5.0,
+    "FG Miss 0-19": 0.0,
+    "FG Miss 20-29": 0.0,
+    "FG Miss 30-39": 0.0,
+    "PAT": 37.0
+   },
+   "pts_by_cat": {
+    "FG 20-29": 18.0,
+    "FG 30-39": 27.0,
+    "FG 40-49": 44.0,
+    "FG 50+": 25.0,
+    "PAT": 37.0
    }
   },
   {
@@ -4856,29 +4885,58 @@
    }
   },
   {
-   "owner": "KARDIAN",
-   "player": "Cam Little",
-   "nfl": "JAX",
-   "pos": "K",
-   "gp": 13,
-   "points": 139.0,
+   "owner": "MARZ",
+   "player": "Carnell Tate",
+   "nfl": "TEN",
+   "pos": "WR",
+   "gp": 9,
+   "points": 133.2,
    "stats": {
-    "FG 0-19": 0.0,
-    "FG 20-29": 5.0,
-    "FG 30-39": 9.0,
-    "FG 40-49": 9.0,
-    "FG 50+": 5.0,
-    "FG Miss 0-19": 0.0,
-    "FG Miss 20-29": 0.0,
-    "FG Miss 30-39": 0.0,
-    "PAT": 36.0
+    "2-Pt Conv": 0.0,
+    "Pass Yds": 0.0,
+    "Pass TD": 0.0,
+    "Pass INT": 0.0,
+    "Rush Yds": 0.0,
+    "Rush TD": 0.0,
+    "Receptions": 41.0,
+    "Rec Yds": 702.0,
+    "Rec TD": 4.0,
+    "Return TD": 0.0,
+    "Fumbles Lost": 1.0
    },
    "pts_by_cat": {
-    "FG 20-29": 15.0,
-    "FG 30-39": 27.0,
-    "FG 40-49": 36.0,
-    "FG 50+": 25.0,
-    "PAT": 36.0
+    "Receptions": 41.0,
+    "Rec Yds": 70.2,
+    "Rec TD": 24.0,
+    "Fumbles Lost": -2.0
+   }
+  },
+  {
+   "owner": "KEV",
+   "player": "Jaylen Waddle",
+   "nfl": "DEN",
+   "pos": "WR",
+   "gp": 14,
+   "points": 132.1,
+   "stats": {
+    "2-Pt Conv": 2.0,
+    "Pass Yds": 0.0,
+    "Pass TD": 0.0,
+    "Pass INT": 0.0,
+    "Rush Yds": 35.0,
+    "Rush TD": 0.0,
+    "Receptions": 50.0,
+    "Rec Yds": 566.0,
+    "Rec TD": 3.0,
+    "Return TD": 0.0,
+    "Fumbles Lost": 0.0
+   },
+   "pts_by_cat": {
+    "Rush Yds": 3.5,
+    "Receptions": 50.0,
+    "Rec Yds": 56.6,
+    "Rec TD": 18.0,
+    "2-Pt Conv": 4.0
    }
   },
   {
@@ -4909,84 +4967,58 @@
    }
   },
   {
-   "owner": "MARZ",
-   "player": "Carnell Tate",
-   "nfl": "TEN",
-   "pos": "WR",
-   "gp": 8,
-   "points": 128.1,
+   "owner": "MEANY",
+   "player": "Brandon Aubrey",
+   "nfl": "DAL",
+   "pos": "K",
+   "gp": 14,
+   "points": 126.0,
+   "stats": {
+    "FG 0-19": 0.0,
+    "FG 20-29": 7.0,
+    "FG 30-39": 4.0,
+    "FG 40-49": 6.0,
+    "FG 50+": 6.0,
+    "FG Miss 0-19": 0.0,
+    "FG Miss 20-29": 0.0,
+    "FG Miss 30-39": 0.0,
+    "PAT": 39.0
+   },
+   "pts_by_cat": {
+    "FG 20-29": 21.0,
+    "FG 30-39": 12.0,
+    "FG 40-49": 24.0,
+    "FG 50+": 30.0,
+    "PAT": 39.0
+   }
+  },
+  {
+   "owner": "MEANY",
+   "player": "Tyler Warren",
+   "nfl": "IND",
+   "pos": "TE",
+   "gp": 12,
+   "points": 120.9,
    "stats": {
     "2-Pt Conv": 0.0,
     "Pass Yds": 0.0,
     "Pass TD": 0.0,
     "Pass INT": 0.0,
-    "Rush Yds": 0.0,
-    "Rush TD": 0.0,
-    "Receptions": 38.0,
-    "Rec Yds": 681.0,
-    "Rec TD": 4.0,
+    "Rush Yds": 9.0,
+    "Rush TD": 1.0,
+    "Receptions": 58.0,
+    "Rec Yds": 460.0,
+    "Rec TD": 2.0,
     "Return TD": 0.0,
     "Fumbles Lost": 1.0
    },
    "pts_by_cat": {
-    "Receptions": 38.0,
-    "Rec Yds": 68.1,
-    "Rec TD": 24.0,
-    "Fumbles Lost": -2.0
-   }
-  },
-  {
-   "owner": "KEV",
-   "player": "Jaylen Waddle",
-   "nfl": "DEN",
-   "pos": "WR",
-   "gp": 13,
-   "points": 121.7,
-   "stats": {
-    "2-Pt Conv": 2.0,
-    "Pass Yds": 0.0,
-    "Pass TD": 0.0,
-    "Pass INT": 0.0,
-    "Rush Yds": 35.0,
-    "Rush TD": 0.0,
-    "Receptions": 47.0,
-    "Rec Yds": 552.0,
-    "Rec TD": 2.0,
-    "Return TD": 0.0,
-    "Fumbles Lost": 0.0
-   },
-   "pts_by_cat": {
-    "Rush Yds": 3.5,
-    "Receptions": 47.0,
-    "Rec Yds": 55.2,
+    "Rush Yds": 0.9,
+    "Rush TD": 6.0,
+    "Receptions": 58.0,
+    "Rec Yds": 46.0,
     "Rec TD": 12.0,
-    "2-Pt Conv": 4.0
-   }
-  },
-  {
-   "owner": "MEANY",
-   "player": "Brandon Aubrey",
-   "nfl": "DAL",
-   "pos": "K",
-   "gp": 13,
-   "points": 120.0,
-   "stats": {
-    "FG 0-19": 0.0,
-    "FG 20-29": 7.0,
-    "FG 30-39": 4.0,
-    "FG 40-49": 5.0,
-    "FG 50+": 6.0,
-    "FG Miss 0-19": 0.0,
-    "FG Miss 20-29": 0.0,
-    "FG Miss 30-39": 0.0,
-    "PAT": 37.0
-   },
-   "pts_by_cat": {
-    "FG 20-29": 21.0,
-    "FG 30-39": 12.0,
-    "FG 40-49": 20.0,
-    "FG 50+": 30.0,
-    "PAT": 37.0
+    "Fumbles Lost": -2.0
    }
   },
   {
@@ -5044,6 +5076,33 @@
    }
   },
   {
+   "owner": "MCFADDEN",
+   "player": "Jonah Coleman",
+   "nfl": "DEN",
+   "pos": "RB",
+   "gp": 6,
+   "points": 114.3,
+   "stats": {
+    "2-Pt Conv": 0.0,
+    "Pass Yds": 0.0,
+    "Pass TD": 0.0,
+    "Pass INT": 0.0,
+    "Rush Yds": 371.0,
+    "Rush TD": 7.0,
+    "Receptions": 22.0,
+    "Rec Yds": 132.0,
+    "Rec TD": 0.0,
+    "Return TD": 0.0,
+    "Fumbles Lost": 0.0
+   },
+   "pts_by_cat": {
+    "Rush Yds": 37.1,
+    "Rush TD": 42.0,
+    "Receptions": 22.0,
+    "Rec Yds": 13.2
+   }
+  },
+  {
    "owner": "DREXELLO",
    "player": "Aaron Rodgers",
    "nfl": "PIT",
@@ -5069,6 +5128,61 @@
     "Pass INT": -4.0,
     "Rush Yds": 3.9,
     "2-Pt Conv": 4.0
+   }
+  },
+  {
+   "owner": "MCFADDEN",
+   "player": "Jalen Coker",
+   "nfl": "CAR",
+   "pos": "WR",
+   "gp": 12,
+   "points": 113.2,
+   "stats": {
+    "2-Pt Conv": 0.0,
+    "Pass Yds": 0.0,
+    "Pass TD": 0.0,
+    "Pass INT": 0.0,
+    "Rush Yds": 0.0,
+    "Rush TD": 0.0,
+    "Receptions": 45.0,
+    "Rec Yds": 582.0,
+    "Rec TD": 2.0,
+    "Return TD": 0.0,
+    "Fumbles Lost": 1.0
+   },
+   "pts_by_cat": {
+    "Receptions": 45.0,
+    "Rec Yds": 58.2,
+    "Rec TD": 12.0,
+    "Fumbles Lost": -2.0
+   }
+  },
+  {
+   "owner": "KARDIAN",
+   "player": "Cam Ward",
+   "nfl": "TEN",
+   "pos": "QB",
+   "gp": 5,
+   "points": 113.04,
+   "stats": {
+    "2-Pt Conv": 0.0,
+    "Pass Yds": 1291.0,
+    "Pass TD": 9.0,
+    "Pass INT": 0.0,
+    "Rush Yds": 94.0,
+    "Rush TD": 3.0,
+    "Receptions": 0.0,
+    "Rec Yds": 0.0,
+    "Rec TD": 0.0,
+    "Return TD": 0.0,
+    "Fumbles Lost": 1.0
+   },
+   "pts_by_cat": {
+    "Pass Yds": 51.64,
+    "Pass TD": 36.0,
+    "Rush Yds": 9.4,
+    "Rush TD": 18.0,
+    "Fumbles Lost": -2.0
    }
   },
   {
@@ -5102,6 +5216,30 @@
    }
   },
   {
+   "owner": "MEANY",
+   "player": "Vikings",
+   "nfl": "MIN",
+   "pos": "DEF",
+   "gp": 14,
+   "points": 110.0,
+   "stats": {
+    "Blocked Kick": 1.0,
+    "Sacks": 48.0,
+    "Safety": 0.0,
+    "Def INT": 15.0,
+    "Fum Rec": 8.0,
+    "Def TD": 0.0,
+    "Def Return TD": 2.0
+   },
+   "pts_by_cat": {
+    "Sacks": 48.0,
+    "Def INT": 30.0,
+    "Fum Rec": 16.0,
+    "Blocked Kick": 4.0,
+    "Def Return TD": 12.0
+   }
+  },
+  {
    "owner": "MARZ",
    "player": "Rashee Rice",
    "nfl": "KC",
@@ -5128,82 +5266,29 @@
    }
   },
   {
-   "owner": "MEANY",
-   "player": "Vikings",
+   "owner": "GENTILE",
+   "player": "Will Reichard",
    "nfl": "MIN",
-   "pos": "DEF",
-   "gp": 13,
-   "points": 109.0,
-   "stats": {
-    "Blocked Kick": 1.0,
-    "Sacks": 47.0,
-    "Safety": 0.0,
-    "Def INT": 15.0,
-    "Fum Rec": 8.0,
-    "Def TD": 0.0,
-    "Def Return TD": 2.0
-   },
-   "pts_by_cat": {
-    "Sacks": 47.0,
-    "Def INT": 30.0,
-    "Fum Rec": 16.0,
-    "Blocked Kick": 4.0,
-    "Def Return TD": 12.0
-   }
-  },
-  {
-   "owner": "MCFADDEN",
-   "player": "Jalen Coker",
-   "nfl": "CAR",
-   "pos": "WR",
+   "pos": "K",
    "gp": 11,
-   "points": 108.4,
+   "points": 106.0,
    "stats": {
-    "2-Pt Conv": 0.0,
-    "Pass Yds": 0.0,
-    "Pass TD": 0.0,
-    "Pass INT": 0.0,
-    "Rush Yds": 0.0,
-    "Rush TD": 0.0,
-    "Receptions": 42.0,
-    "Rec Yds": 564.0,
-    "Rec TD": 2.0,
-    "Return TD": 0.0,
-    "Fumbles Lost": 1.0
+    "FG 0-19": 0.0,
+    "FG 20-29": 3.0,
+    "FG 30-39": 4.0,
+    "FG 40-49": 9.0,
+    "FG 50+": 6.0,
+    "FG Miss 0-19": 0.0,
+    "FG Miss 20-29": 0.0,
+    "FG Miss 30-39": 0.0,
+    "PAT": 19.0
    },
    "pts_by_cat": {
-    "Receptions": 42.0,
-    "Rec Yds": 56.4,
-    "Rec TD": 12.0,
-    "Fumbles Lost": -2.0
-   }
-  },
-  {
-   "owner": "MEANY",
-   "player": "Tyler Warren",
-   "nfl": "IND",
-   "pos": "TE",
-   "gp": 11,
-   "points": 108.4,
-   "stats": {
-    "2-Pt Conv": 0.0,
-    "Pass Yds": 0.0,
-    "Pass TD": 0.0,
-    "Pass INT": 0.0,
-    "Rush Yds": 9.0,
-    "Rush TD": 1.0,
-    "Receptions": 50.0,
-    "Rec Yds": 395.0,
-    "Rec TD": 2.0,
-    "Return TD": 0.0,
-    "Fumbles Lost": 0.0
-   },
-   "pts_by_cat": {
-    "Rush Yds": 0.9,
-    "Rush TD": 6.0,
-    "Receptions": 50.0,
-    "Rec Yds": 39.5,
-    "Rec TD": 12.0
+    "FG 20-29": 9.0,
+    "FG 30-39": 12.0,
+    "FG 40-49": 36.0,
+    "FG 50+": 30.0,
+    "PAT": 19.0
    }
   },
   {
@@ -5288,56 +5373,56 @@
    }
   },
   {
-   "owner": "GENTILE",
-   "player": "Will Reichard",
-   "nfl": "MIN",
-   "pos": "K",
-   "gp": 10,
-   "points": 99.0,
-   "stats": {
-    "FG 0-19": 0.0,
-    "FG 20-29": 3.0,
-    "FG 30-39": 4.0,
-    "FG 40-49": 8.0,
-    "FG 50+": 6.0,
-    "FG Miss 0-19": 0.0,
-    "FG Miss 20-29": 0.0,
-    "FG Miss 30-39": 0.0,
-    "PAT": 16.0
-   },
-   "pts_by_cat": {
-    "FG 20-29": 9.0,
-    "FG 30-39": 12.0,
-    "FG 40-49": 32.0,
-    "FG 50+": 30.0,
-    "PAT": 16.0
-   }
-  },
-  {
-   "owner": "MCFADDEN",
-   "player": "Jonah Coleman",
-   "nfl": "DEN",
+   "owner": "KARDIAN",
+   "player": "Blake Corum",
+   "nfl": "LAR",
    "pos": "RB",
    "gp": 5,
-   "points": 96.1,
+   "points": 97.9,
    "stats": {
     "2-Pt Conv": 0.0,
     "Pass Yds": 0.0,
     "Pass TD": 0.0,
     "Pass INT": 0.0,
-    "Rush Yds": 323.0,
-    "Rush TD": 6.0,
-    "Receptions": 18.0,
-    "Rec Yds": 98.0,
+    "Rush Yds": 633.0,
+    "Rush TD": 3.0,
+    "Receptions": 10.0,
+    "Rec Yds": 66.0,
     "Rec TD": 0.0,
     "Return TD": 0.0,
     "Fumbles Lost": 0.0
    },
    "pts_by_cat": {
-    "Rush Yds": 32.3,
-    "Rush TD": 36.0,
-    "Receptions": 18.0,
-    "Rec Yds": 9.8
+    "Rush Yds": 63.3,
+    "Rush TD": 18.0,
+    "Receptions": 10.0,
+    "Rec Yds": 6.6
+   }
+  },
+  {
+   "owner": "DREXELLO",
+   "player": "Sam LaPorta",
+   "nfl": "DET",
+   "pos": "TE",
+   "gp": 10,
+   "points": 96.0,
+   "stats": {
+    "2-Pt Conv": 0.0,
+    "Pass Yds": 0.0,
+    "Pass TD": 0.0,
+    "Pass INT": 0.0,
+    "Rush Yds": 0.0,
+    "Rush TD": 0.0,
+    "Receptions": 36.0,
+    "Rec Yds": 420.0,
+    "Rec TD": 3.0,
+    "Return TD": 0.0,
+    "Fumbles Lost": 0.0
+   },
+   "pts_by_cat": {
+    "Receptions": 36.0,
+    "Rec Yds": 42.0,
+    "Rec TD": 18.0
    }
   },
   {
@@ -5369,31 +5454,31 @@
    }
   },
   {
-   "owner": "KARDIAN",
-   "player": "Cam Ward",
-   "nfl": "TEN",
-   "pos": "QB",
-   "gp": 4,
-   "points": 94.28,
+   "owner": "FREEMAN",
+   "player": "Breece Hall",
+   "nfl": "NYJ",
+   "pos": "RB",
+   "gp": 8,
+   "points": 93.1,
    "stats": {
     "2-Pt Conv": 0.0,
-    "Pass Yds": 1042.0,
-    "Pass TD": 7.0,
+    "Pass Yds": 0.0,
+    "Pass TD": 0.0,
     "Pass INT": 0.0,
-    "Rush Yds": 86.0,
-    "Rush TD": 3.0,
-    "Receptions": 0.0,
-    "Rec Yds": 0.0,
-    "Rec TD": 0.0,
+    "Rush Yds": 394.0,
+    "Rush TD": 1.0,
+    "Receptions": 21.0,
+    "Rec Yds": 207.0,
+    "Rec TD": 1.0,
     "Return TD": 0.0,
-    "Fumbles Lost": 1.0
+    "Fumbles Lost": 0.0
    },
    "pts_by_cat": {
-    "Pass Yds": 41.68,
-    "Pass TD": 28.0,
-    "Rush Yds": 8.6,
-    "Rush TD": 18.0,
-    "Fumbles Lost": -2.0
+    "Rush Yds": 39.4,
+    "Rush TD": 6.0,
+    "Receptions": 21.0,
+    "Rec Yds": 20.7,
+    "Rec TD": 6.0
    }
   },
   {
@@ -5508,12 +5593,12 @@
    }
   },
   {
-   "owner": "DREXELLO",
-   "player": "Sam LaPorta",
-   "nfl": "DET",
-   "pos": "TE",
-   "gp": 9,
-   "points": 89.7,
+   "owner": "GENTILE",
+   "player": "Stefon Diggs",
+   "nfl": "WAS",
+   "pos": "WR",
+   "gp": 8,
+   "points": 90.5,
    "stats": {
     "2-Pt Conv": 0.0,
     "Pass Yds": 0.0,
@@ -5521,44 +5606,73 @@
     "Pass INT": 0.0,
     "Rush Yds": 0.0,
     "Rush TD": 0.0,
-    "Receptions": 31.0,
-    "Rec Yds": 407.0,
-    "Rec TD": 3.0,
+    "Receptions": 35.0,
+    "Rec Yds": 435.0,
+    "Rec TD": 2.0,
     "Return TD": 0.0,
     "Fumbles Lost": 0.0
    },
    "pts_by_cat": {
-    "Receptions": 31.0,
-    "Rec Yds": 40.7,
-    "Rec TD": 18.0
+    "Receptions": 35.0,
+    "Rec Yds": 43.5,
+    "Rec TD": 12.0
    }
   },
   {
-   "owner": "FREEMAN",
-   "player": "Breece Hall",
-   "nfl": "NYJ",
+   "owner": "RUSSO",
+   "player": "Baker Mayfield",
+   "nfl": "TB",
+   "pos": "QB",
+   "gp": 5,
+   "points": 90.48,
+   "stats": {
+    "2-Pt Conv": 0.0,
+    "Pass Yds": 1217.0,
+    "Pass TD": 8.0,
+    "Pass INT": 5.0,
+    "Rush Yds": 108.0,
+    "Rush TD": 1.0,
+    "Receptions": 0.0,
+    "Rec Yds": 0.0,
+    "Rec TD": 0.0,
+    "Return TD": 0.0,
+    "Fumbles Lost": 1.0
+   },
+   "pts_by_cat": {
+    "Pass Yds": 48.68,
+    "Pass TD": 32.0,
+    "Pass INT": -5.0,
+    "Rush Yds": 10.8,
+    "Rush TD": 6.0,
+    "Fumbles Lost": -2.0
+   }
+  },
+  {
+   "owner": "KEV",
+   "player": "Josh Jacobs",
+   "nfl": "GB",
    "pos": "RB",
-   "gp": 7,
-   "points": 87.2,
+   "gp": 6,
+   "points": 90.1,
    "stats": {
     "2-Pt Conv": 0.0,
     "Pass Yds": 0.0,
     "Pass TD": 0.0,
     "Pass INT": 0.0,
-    "Rush Yds": 354.0,
-    "Rush TD": 1.0,
-    "Receptions": 20.0,
-    "Rec Yds": 198.0,
-    "Rec TD": 1.0,
+    "Rush Yds": 307.0,
+    "Rush TD": 3.0,
+    "Receptions": 18.0,
+    "Rec Yds": 114.0,
+    "Rec TD": 2.0,
     "Return TD": 0.0,
     "Fumbles Lost": 0.0
    },
    "pts_by_cat": {
-    "Rush Yds": 35.4,
-    "Rush TD": 6.0,
-    "Receptions": 20.0,
-    "Rec Yds": 19.8,
-    "Rec TD": 6.0
+    "Rush Yds": 30.7,
+    "Rush TD": 18.0,
+    "Receptions": 18.0,
+    "Rec Yds": 11.4,
+    "Rec TD": 12.0
    }
   },
   {
@@ -5615,6 +5729,33 @@
    }
   },
   {
+   "owner": "KARDIAN",
+   "player": "Harold Fannin Jr.",
+   "nfl": "CLE",
+   "pos": "TE",
+   "gp": 6,
+   "points": 85.2,
+   "stats": {
+    "2-Pt Conv": 0.0,
+    "Pass Yds": 0.0,
+    "Pass TD": 0.0,
+    "Pass INT": 0.0,
+    "Rush Yds": -3.0,
+    "Rush TD": 0.0,
+    "Receptions": 33.0,
+    "Rec Yds": 405.0,
+    "Rec TD": 2.0,
+    "Return TD": 0.0,
+    "Fumbles Lost": 0.0
+   },
+   "pts_by_cat": {
+    "Rush Yds": -0.3,
+    "Receptions": 33.0,
+    "Rec Yds": 40.5,
+    "Rec TD": 12.0
+   }
+  },
+  {
    "owner": "MCFADDEN",
    "player": "Braelon Allen",
    "nfl": "NYJ",
@@ -5643,31 +5784,29 @@
    }
   },
   {
-   "owner": "RUSSO",
-   "player": "Baker Mayfield",
-   "nfl": "TB",
-   "pos": "QB",
-   "gp": 4,
-   "points": 84.6,
+   "owner": "FREEMAN",
+   "player": "Jake Bates",
+   "nfl": "DET",
+   "pos": "K",
+   "gp": 9,
+   "points": 84.0,
    "stats": {
-    "2-Pt Conv": 0.0,
-    "Pass Yds": 1050.0,
-    "Pass TD": 8.0,
-    "Pass INT": 3.0,
-    "Rush Yds": 76.0,
-    "Rush TD": 1.0,
-    "Receptions": 0.0,
-    "Rec Yds": 0.0,
-    "Rec TD": 0.0,
-    "Return TD": 0.0,
-    "Fumbles Lost": 0.0
+    "FG 0-19": 0.0,
+    "FG 20-29": 4.0,
+    "FG 30-39": 4.0,
+    "FG 40-49": 4.0,
+    "FG 50+": 3.0,
+    "FG Miss 0-19": 0.0,
+    "FG Miss 20-29": 0.0,
+    "FG Miss 30-39": 0.0,
+    "PAT": 29.0
    },
    "pts_by_cat": {
-    "Pass Yds": 42.0,
-    "Pass TD": 32.0,
-    "Pass INT": -3.0,
-    "Rush Yds": 7.6,
-    "Rush TD": 6.0
+    "FG 20-29": 12.0,
+    "FG 30-39": 12.0,
+    "FG 40-49": 16.0,
+    "FG 50+": 15.0,
+    "PAT": 29.0
    }
   },
   {
@@ -5780,32 +5919,6 @@
     "Rush TD": 12.0,
     "Receptions": 14.0,
     "Rec Yds": 13.2,
-    "Rec TD": 12.0
-   }
-  },
-  {
-   "owner": "GENTILE",
-   "player": "Stefon Diggs",
-   "nfl": "WAS",
-   "pos": "WR",
-   "gp": 7,
-   "points": 78.1,
-   "stats": {
-    "2-Pt Conv": 0.0,
-    "Pass Yds": 0.0,
-    "Pass TD": 0.0,
-    "Pass INT": 0.0,
-    "Rush Yds": 0.0,
-    "Rush TD": 0.0,
-    "Receptions": 30.0,
-    "Rec Yds": 361.0,
-    "Rec TD": 2.0,
-    "Return TD": 0.0,
-    "Fumbles Lost": 0.0
-   },
-   "pts_by_cat": {
-    "Receptions": 30.0,
-    "Rec Yds": 36.1,
     "Rec TD": 12.0
    }
   },
@@ -6030,33 +6143,6 @@
    }
   },
   {
-   "owner": "KARDIAN",
-   "player": "Blake Corum",
-   "nfl": "LAR",
-   "pos": "RB",
-   "gp": 4,
-   "points": 74.5,
-   "stats": {
-    "2-Pt Conv": 0.0,
-    "Pass Yds": 0.0,
-    "Pass TD": 0.0,
-    "Pass INT": 0.0,
-    "Rush Yds": 484.0,
-    "Rush TD": 2.0,
-    "Receptions": 8.0,
-    "Rec Yds": 61.0,
-    "Rec TD": 0.0,
-    "Return TD": 0.0,
-    "Fumbles Lost": 0.0
-   },
-   "pts_by_cat": {
-    "Rush Yds": 48.4,
-    "Rush TD": 12.0,
-    "Receptions": 8.0,
-    "Rec Yds": 6.1
-   }
-  },
-  {
    "owner": "DREXELLO",
    "player": "Dallas Goedert",
    "nfl": "PHI",
@@ -6084,29 +6170,29 @@
    }
   },
   {
-   "owner": "FREEMAN",
-   "player": "Jake Bates",
-   "nfl": "DET",
+   "owner": "MARZ",
+   "player": "Ka'imi Fairbairn",
+   "nfl": "HOU",
    "pos": "K",
-   "gp": 8,
+   "gp": 7,
    "points": 73.0,
    "stats": {
     "FG 0-19": 0.0,
-    "FG 20-29": 4.0,
-    "FG 30-39": 3.0,
+    "FG 20-29": 3.0,
+    "FG 30-39": 4.0,
     "FG 40-49": 4.0,
-    "FG 50+": 2.0,
+    "FG 50+": 4.0,
     "FG Miss 0-19": 0.0,
     "FG Miss 20-29": 0.0,
     "FG Miss 30-39": 0.0,
-    "PAT": 26.0
+    "PAT": 16.0
    },
    "pts_by_cat": {
-    "FG 20-29": 12.0,
-    "FG 30-39": 9.0,
+    "FG 20-29": 9.0,
+    "FG 30-39": 12.0,
     "FG 40-49": 16.0,
-    "FG 50+": 10.0,
-    "PAT": 26.0
+    "FG 50+": 20.0,
+    "PAT": 16.0
    }
   },
   {
@@ -6130,34 +6216,6 @@
     "Def INT": 22.0,
     "Fum Rec": 10.0,
     "Blocked Kick": 4.0
-   }
-  },
-  {
-   "owner": "KEV",
-   "player": "Josh Jacobs",
-   "nfl": "GB",
-   "pos": "RB",
-   "gp": 5,
-   "points": 72.6,
-   "stats": {
-    "2-Pt Conv": 0.0,
-    "Pass Yds": 0.0,
-    "Pass TD": 0.0,
-    "Pass INT": 0.0,
-    "Rush Yds": 225.0,
-    "Rush TD": 2.0,
-    "Receptions": 17.0,
-    "Rec Yds": 91.0,
-    "Rec TD": 2.0,
-    "Return TD": 0.0,
-    "Fumbles Lost": 0.0
-   },
-   "pts_by_cat": {
-    "Rush Yds": 22.5,
-    "Rush TD": 12.0,
-    "Receptions": 17.0,
-    "Rec Yds": 9.1,
-    "Rec TD": 12.0
    }
   },
   {
@@ -6269,6 +6327,33 @@
    }
   },
   {
+   "owner": "MCFADDEN",
+   "player": "Evan McPherson",
+   "nfl": "CIN",
+   "pos": "K",
+   "gp": 7,
+   "points": 70.0,
+   "stats": {
+    "FG 0-19": 1.0,
+    "FG 20-29": 1.0,
+    "FG 30-39": 2.0,
+    "FG 40-49": 5.0,
+    "FG 50+": 4.0,
+    "FG Miss 0-19": 0.0,
+    "FG Miss 20-29": 0.0,
+    "FG Miss 30-39": 0.0,
+    "PAT": 18.0
+   },
+   "pts_by_cat": {
+    "FG 0-19": 3.0,
+    "FG 20-29": 3.0,
+    "FG 30-39": 6.0,
+    "FG 40-49": 20.0,
+    "FG 50+": 20.0,
+    "PAT": 18.0
+   }
+  },
+  {
    "owner": "GENTILE",
    "player": "Colston Loveland",
    "nfl": "CHI",
@@ -6323,59 +6408,6 @@
    }
   },
   {
-   "owner": "MARZ",
-   "player": "Ka'imi Fairbairn",
-   "nfl": "HOU",
-   "pos": "K",
-   "gp": 6,
-   "points": 67.0,
-   "stats": {
-    "FG 0-19": 0.0,
-    "FG 20-29": 3.0,
-    "FG 30-39": 4.0,
-    "FG 40-49": 4.0,
-    "FG 50+": 3.0,
-    "FG Miss 0-19": 0.0,
-    "FG Miss 20-29": 0.0,
-    "FG Miss 30-39": 0.0,
-    "PAT": 15.0
-   },
-   "pts_by_cat": {
-    "FG 20-29": 9.0,
-    "FG 30-39": 12.0,
-    "FG 40-49": 16.0,
-    "FG 50+": 15.0,
-    "PAT": 15.0
-   }
-  },
-  {
-   "owner": "KARDIAN",
-   "player": "Harold Fannin Jr.",
-   "nfl": "CLE",
-   "pos": "TE",
-   "gp": 5,
-   "points": 66.8,
-   "stats": {
-    "2-Pt Conv": 0.0,
-    "Pass Yds": 0.0,
-    "Pass TD": 0.0,
-    "Pass INT": 0.0,
-    "Rush Yds": -3.0,
-    "Rush TD": 0.0,
-    "Receptions": 26.0,
-    "Rec Yds": 291.0,
-    "Rec TD": 2.0,
-    "Return TD": 0.0,
-    "Fumbles Lost": 0.0
-   },
-   "pts_by_cat": {
-    "Rush Yds": -0.3,
-    "Receptions": 26.0,
-    "Rec Yds": 29.1,
-    "Rec TD": 12.0
-   }
-  },
-  {
    "owner": "FREEMAN",
    "player": "Kyle Pitts Sr.",
    "nfl": "ATL",
@@ -6399,6 +6431,35 @@
     "Receptions": 24.0,
     "Rec Yds": 23.5,
     "Rec TD": 18.0
+   }
+  },
+  {
+   "owner": "FREEMAN",
+   "player": "Aaron Jones Sr.",
+   "nfl": "MIN",
+   "pos": "RB",
+   "gp": 6,
+   "points": 64.1,
+   "stats": {
+    "2-Pt Conv": 0.0,
+    "Pass Yds": 0.0,
+    "Pass TD": 0.0,
+    "Pass INT": 0.0,
+    "Rush Yds": 283.0,
+    "Rush TD": 1.0,
+    "Receptions": 15.0,
+    "Rec Yds": 108.0,
+    "Rec TD": 1.0,
+    "Return TD": 0.0,
+    "Fumbles Lost": 1.0
+   },
+   "pts_by_cat": {
+    "Rush Yds": 28.3,
+    "Rush TD": 6.0,
+    "Receptions": 15.0,
+    "Rec Yds": 10.8,
+    "Rec TD": 6.0,
+    "Fumbles Lost": -2.0
    }
   },
   {
@@ -6455,29 +6516,28 @@
   },
   {
    "owner": "MCFADDEN",
-   "player": "Evan McPherson",
-   "nfl": "CIN",
-   "pos": "K",
-   "gp": 6,
-   "points": 60.0,
+   "player": "T.J. Hockenson",
+   "nfl": "MIN",
+   "pos": "TE",
+   "gp": 5,
+   "points": 58.9,
    "stats": {
-    "FG 0-19": 1.0,
-    "FG 20-29": 1.0,
-    "FG 30-39": 2.0,
-    "FG 40-49": 3.0,
-    "FG 50+": 4.0,
-    "FG Miss 0-19": 0.0,
-    "FG Miss 20-29": 0.0,
-    "FG Miss 30-39": 0.0,
-    "PAT": 16.0
+    "2-Pt Conv": 0.0,
+    "Pass Yds": 0.0,
+    "Pass TD": 0.0,
+    "Pass INT": 0.0,
+    "Rush Yds": 0.0,
+    "Rush TD": 0.0,
+    "Receptions": 23.0,
+    "Rec Yds": 239.0,
+    "Rec TD": 2.0,
+    "Return TD": 0.0,
+    "Fumbles Lost": 0.0
    },
    "pts_by_cat": {
-    "FG 0-19": 3.0,
-    "FG 20-29": 3.0,
-    "FG 30-39": 6.0,
-    "FG 40-49": 12.0,
-    "FG 50+": 20.0,
-    "PAT": 16.0
+    "Receptions": 23.0,
+    "Rec Yds": 23.9,
+    "Rec TD": 12.0
    }
   },
   {
@@ -6557,35 +6617,6 @@
     "FG 40-49": 16.0,
     "FG 50+": 15.0,
     "PAT": 16.0
-   }
-  },
-  {
-   "owner": "FREEMAN",
-   "player": "Aaron Jones Sr.",
-   "nfl": "MIN",
-   "pos": "RB",
-   "gp": 5,
-   "points": 54.8,
-   "stats": {
-    "2-Pt Conv": 0.0,
-    "Pass Yds": 0.0,
-    "Pass TD": 0.0,
-    "Pass INT": 0.0,
-    "Rush Yds": 251.0,
-    "Rush TD": 1.0,
-    "Receptions": 11.0,
-    "Rec Yds": 87.0,
-    "Rec TD": 1.0,
-    "Return TD": 0.0,
-    "Fumbles Lost": 1.0
-   },
-   "pts_by_cat": {
-    "Rush Yds": 25.1,
-    "Rush TD": 6.0,
-    "Receptions": 11.0,
-    "Rec Yds": 8.7,
-    "Rec TD": 6.0,
-    "Fumbles Lost": -2.0
    }
   },
   {
@@ -6670,6 +6701,33 @@
     "Receptions": 24.0,
     "Rec Yds": 23.1,
     "Rec TD": 6.0
+   }
+  },
+  {
+   "owner": "FIG",
+   "player": "KC Concepcion Jr.",
+   "nfl": "CLE",
+   "pos": "WR",
+   "gp": 5,
+   "points": 52.2,
+   "stats": {
+    "2-Pt Conv": 0.0,
+    "Pass Yds": 0.0,
+    "Pass TD": 0.0,
+    "Pass INT": 0.0,
+    "Rush Yds": 7.0,
+    "Rush TD": 1.0,
+    "Receptions": 22.0,
+    "Rec Yds": 235.0,
+    "Rec TD": 0.0,
+    "Return TD": 0.0,
+    "Fumbles Lost": 0.0
+   },
+   "pts_by_cat": {
+    "Rush Yds": 0.7,
+    "Rush TD": 6.0,
+    "Receptions": 22.0,
+    "Rec Yds": 23.5
    }
   },
   {
@@ -6829,33 +6887,6 @@
    }
   },
   {
-   "owner": "FIG",
-   "player": "KC Concepcion Jr.",
-   "nfl": "CLE",
-   "pos": "WR",
-   "gp": 4,
-   "points": 46.6,
-   "stats": {
-    "2-Pt Conv": 0.0,
-    "Pass Yds": 0.0,
-    "Pass TD": 0.0,
-    "Pass INT": 0.0,
-    "Rush Yds": 7.0,
-    "Rush TD": 1.0,
-    "Receptions": 20.0,
-    "Rec Yds": 199.0,
-    "Rec TD": 0.0,
-    "Return TD": 0.0,
-    "Fumbles Lost": 0.0
-   },
-   "pts_by_cat": {
-    "Rush Yds": 0.7,
-    "Rush TD": 6.0,
-    "Receptions": 20.0,
-    "Rec Yds": 19.9
-   }
-  },
-  {
    "owner": "MCFADDEN",
    "player": "Terry McLaurin",
    "nfl": "WAS",
@@ -6962,32 +6993,6 @@
    }
   },
   {
-   "owner": "MCFADDEN",
-   "player": "T.J. Hockenson",
-   "nfl": "MIN",
-   "pos": "TE",
-   "gp": 4,
-   "points": 43.7,
-   "stats": {
-    "2-Pt Conv": 0.0,
-    "Pass Yds": 0.0,
-    "Pass TD": 0.0,
-    "Pass INT": 0.0,
-    "Rush Yds": 0.0,
-    "Rush TD": 0.0,
-    "Receptions": 17.0,
-    "Rec Yds": 207.0,
-    "Rec TD": 1.0,
-    "Return TD": 0.0,
-    "Fumbles Lost": 0.0
-   },
-   "pts_by_cat": {
-    "Receptions": 17.0,
-    "Rec Yds": 20.7,
-    "Rec TD": 6.0
-   }
-  },
-  {
    "owner": "FIG",
    "player": "Woody Marks",
    "nfl": "HOU",
@@ -7011,6 +7016,33 @@
     "Rush Yds": 28.2,
     "Receptions": 8.0,
     "Rec Yds": 7.4
+   }
+  },
+  {
+   "owner": "FIG",
+   "player": "Anthony Richardson Sr.",
+   "nfl": "IND",
+   "pos": "QB",
+   "gp": 2,
+   "points": 42.9,
+   "stats": {
+    "2-Pt Conv": 0.0,
+    "Pass Yds": 355.0,
+    "Pass TD": 3.0,
+    "Pass INT": 0.0,
+    "Rush Yds": 107.0,
+    "Rush TD": 1.0,
+    "Receptions": 0.0,
+    "Rec Yds": 0.0,
+    "Rec TD": 0.0,
+    "Return TD": 0.0,
+    "Fumbles Lost": 0.0
+   },
+   "pts_by_cat": {
+    "Pass Yds": 14.2,
+    "Pass TD": 12.0,
+    "Rush Yds": 10.7,
+    "Rush TD": 6.0
    }
   },
   {
@@ -7061,6 +7093,33 @@
     "Pass TD": 16.0,
     "Pass INT": -1.0,
     "Rush Yds": 0.6
+   }
+  },
+  {
+   "owner": "KEV",
+   "player": "Jordan Addison",
+   "nfl": "MIN",
+   "pos": "WR",
+   "gp": 3,
+   "points": 39.7,
+   "stats": {
+    "2-Pt Conv": 0.0,
+    "Pass Yds": 0.0,
+    "Pass TD": 0.0,
+    "Pass INT": 0.0,
+    "Rush Yds": 15.0,
+    "Rush TD": 0.0,
+    "Receptions": 15.0,
+    "Rec Yds": 172.0,
+    "Rec TD": 1.0,
+    "Return TD": 0.0,
+    "Fumbles Lost": 0.0
+   },
+   "pts_by_cat": {
+    "Rush Yds": 1.5,
+    "Receptions": 15.0,
+    "Rec Yds": 17.2,
+    "Rec TD": 6.0
    }
   },
   {
@@ -7117,7 +7176,7 @@
   },
   {
    "owner": "MARZ",
-   "player": "Ollie Gordon IIQ",
+   "player": "Ollie Gordon IIO",
    "nfl": "MIA",
    "pos": "RB",
    "gp": 4,
@@ -7198,8 +7257,8 @@
    "player": "Drew Stevens",
    "nfl": "WAS",
    "pos": "K",
-   "gp": 3,
-   "points": 32.0,
+   "gp": 4,
+   "points": 35.0,
    "stats": {
     "FG 0-19": 0.0,
     "FG 20-29": 2.0,
@@ -7209,7 +7268,7 @@
     "FG Miss 0-19": 0.0,
     "FG Miss 20-29": 0.0,
     "FG Miss 30-39": 1.0,
-    "PAT": 6.0
+    "PAT": 9.0
    },
    "pts_by_cat": {
     "FG 20-29": 6.0,
@@ -7217,7 +7276,34 @@
     "FG 40-49": 8.0,
     "FG 50+": 10.0,
     "FG Miss 30-39": -1.0,
-    "PAT": 6.0
+    "PAT": 9.0
+   }
+  },
+  {
+   "owner": "KEV",
+   "player": "Dylan Sampson",
+   "nfl": "CLE",
+   "pos": "RB",
+   "gp": 3,
+   "points": 34.4,
+   "stats": {
+    "2-Pt Conv": 0.0,
+    "Pass Yds": 0.0,
+    "Pass TD": 0.0,
+    "Pass INT": 0.0,
+    "Rush Yds": 118.0,
+    "Rush TD": 1.0,
+    "Receptions": 9.0,
+    "Rec Yds": 76.0,
+    "Rec TD": 0.0,
+    "Return TD": 0.0,
+    "Fumbles Lost": 0.0
+   },
+   "pts_by_cat": {
+    "Rush Yds": 11.8,
+    "Rush TD": 6.0,
+    "Receptions": 9.0,
+    "Rec Yds": 7.6
    }
   },
   {
@@ -7241,6 +7327,29 @@
     "Def INT": 10.0,
     "Fum Rec": 6.0,
     "Def TD": 6.0
+   }
+  },
+  {
+   "owner": "FREEMAN",
+   "player": "Ravens",
+   "nfl": "BAL",
+   "pos": "DEF",
+   "gp": 5,
+   "points": 31.0,
+   "stats": {
+    "Blocked Kick": 1.0,
+    "Sacks": 17.0,
+    "Safety": 0.0,
+    "Def INT": 1.0,
+    "Fum Rec": 4.0,
+    "Def TD": 0.0,
+    "Def Return TD": 0.0
+   },
+   "pts_by_cat": {
+    "Sacks": 17.0,
+    "Def INT": 2.0,
+    "Fum Rec": 8.0,
+    "Blocked Kick": 4.0
    }
   },
   {
@@ -7379,6 +7488,89 @@
    }
   },
   {
+   "owner": "DREXELLO",
+   "player": "Trey Smack",
+   "nfl": "GB",
+   "pos": "K",
+   "gp": 3,
+   "points": 29.0,
+   "stats": {
+    "FG 0-19": 0.0,
+    "FG 20-29": 2.0,
+    "FG 30-39": 1.0,
+    "FG 40-49": 1.0,
+    "FG 50+": 1.0,
+    "FG Miss 0-19": 0.0,
+    "FG Miss 20-29": 0.0,
+    "FG Miss 30-39": 0.0,
+    "PAT": 11.0
+   },
+   "pts_by_cat": {
+    "FG 20-29": 6.0,
+    "FG 30-39": 3.0,
+    "FG 40-49": 4.0,
+    "FG 50+": 5.0,
+    "PAT": 11.0
+   }
+  },
+  {
+   "owner": "MCFADDEN",
+   "player": "Spencer Rattler",
+   "nfl": "NO",
+   "pos": "QB",
+   "gp": 2,
+   "points": 28.9,
+   "stats": {
+    "2-Pt Conv": 0.0,
+    "Pass Yds": 355.0,
+    "Pass TD": 3.0,
+    "Pass INT": 2.0,
+    "Rush Yds": 39.0,
+    "Rush TD": 0.0,
+    "Receptions": 1.0,
+    "Rec Yds": -2.0,
+    "Rec TD": 0.0,
+    "Return TD": 0.0,
+    "Fumbles Lost": 0.0
+   },
+   "pts_by_cat": {
+    "Pass Yds": 14.2,
+    "Pass TD": 12.0,
+    "Pass INT": -2.0,
+    "Rush Yds": 3.9,
+    "Receptions": 1.0,
+    "Rec Yds": -0.2
+   }
+  },
+  {
+   "owner": "MARZ",
+   "player": "Shedeur Sanders",
+   "nfl": "CLE",
+   "pos": "QB",
+   "gp": 2,
+   "points": 28.38,
+   "stats": {
+    "2-Pt Conv": 0.0,
+    "Pass Yds": 417.0,
+    "Pass TD": 2.0,
+    "Pass INT": 2.0,
+    "Rush Yds": 97.0,
+    "Rush TD": 0.0,
+    "Receptions": 0.0,
+    "Rec Yds": 0.0,
+    "Rec TD": 0.0,
+    "Return TD": 0.0,
+    "Fumbles Lost": 2.0
+   },
+   "pts_by_cat": {
+    "Pass Yds": 16.68,
+    "Pass TD": 8.0,
+    "Pass INT": -2.0,
+    "Rush Yds": 9.7,
+    "Fumbles Lost": -4.0
+   }
+  },
+  {
    "owner": "MEANY",
    "player": "Marvin Harrison Jr.",
    "nfl": "HOU",
@@ -7506,79 +7698,25 @@
    }
   },
   {
-   "owner": "FIG",
-   "player": "Anthony Richardson Sr.",
-   "nfl": "IND",
-   "pos": "QB",
-   "gp": 1,
-   "points": 26.5,
-   "stats": {
-    "2-Pt Conv": 0.0,
-    "Pass Yds": 210.0,
-    "Pass TD": 3.0,
-    "Pass INT": 0.0,
-    "Rush Yds": 61.0,
-    "Rush TD": 0.0,
-    "Receptions": 0.0,
-    "Rec Yds": 0.0,
-    "Rec TD": 0.0,
-    "Return TD": 0.0,
-    "Fumbles Lost": 0.0
-   },
-   "pts_by_cat": {
-    "Pass Yds": 8.4,
-    "Pass TD": 12.0,
-    "Rush Yds": 6.1
-   }
-  },
-  {
-   "owner": "KEV",
-   "player": "Dylan Sampson",
-   "nfl": "CLE",
-   "pos": "RB",
-   "gp": 2,
-   "points": 26.2,
-   "stats": {
-    "2-Pt Conv": 0.0,
-    "Pass Yds": 0.0,
-    "Pass TD": 0.0,
-    "Pass INT": 0.0,
-    "Rush Yds": 70.0,
-    "Rush TD": 1.0,
-    "Receptions": 7.0,
-    "Rec Yds": 62.0,
-    "Rec TD": 0.0,
-    "Return TD": 0.0,
-    "Fumbles Lost": 0.0
-   },
-   "pts_by_cat": {
-    "Rush Yds": 7.0,
-    "Rush TD": 6.0,
-    "Receptions": 7.0,
-    "Rec Yds": 6.2
-   }
-  },
-  {
-   "owner": "FREEMAN",
-   "player": "Ravens",
-   "nfl": "BAL",
+   "owner": "KARDIAN",
+   "player": "Jaguars",
+   "nfl": "JAX",
    "pos": "DEF",
-   "gp": 4,
+   "gp": 8,
    "points": 26.0,
    "stats": {
-    "Blocked Kick": 1.0,
-    "Sacks": 16.0,
+    "Blocked Kick": 0.0,
+    "Sacks": 12.0,
     "Safety": 0.0,
-    "Def INT": 1.0,
+    "Def INT": 5.0,
     "Fum Rec": 2.0,
     "Def TD": 0.0,
     "Def Return TD": 0.0
    },
    "pts_by_cat": {
-    "Sacks": 16.0,
-    "Def INT": 2.0,
-    "Fum Rec": 4.0,
-    "Blocked Kick": 4.0
+    "Sacks": 12.0,
+    "Def INT": 10.0,
+    "Fum Rec": 4.0
    }
   },
   {
@@ -7601,6 +7739,33 @@
     "Sacks": 14.0,
     "Def INT": 8.0,
     "Fum Rec": 4.0
+   }
+  },
+  {
+   "owner": "MEANY",
+   "player": "Jordan Mason",
+   "nfl": "MIN",
+   "pos": "RB",
+   "gp": 4,
+   "points": 25.9,
+   "stats": {
+    "2-Pt Conv": 0.0,
+    "Pass Yds": 0.0,
+    "Pass TD": 0.0,
+    "Pass INT": 0.0,
+    "Rush Yds": 178.0,
+    "Rush TD": 1.0,
+    "Receptions": 2.0,
+    "Rec Yds": 1.0,
+    "Rec TD": 0.0,
+    "Return TD": 0.0,
+    "Fumbles Lost": 0.0
+   },
+   "pts_by_cat": {
+    "Rush Yds": 17.8,
+    "Rush TD": 6.0,
+    "Receptions": 2.0,
+    "Rec Yds": 0.1
    }
   },
   {
@@ -7654,32 +7819,6 @@
     "Rush TD": 18.0,
     "Receptions": 1.0,
     "Rec Yds": 0.5
-   }
-  },
-  {
-   "owner": "DREXELLO",
-   "player": "Trey Smack",
-   "nfl": "GB",
-   "pos": "K",
-   "gp": 2,
-   "points": 25.0,
-   "stats": {
-    "FG 0-19": 0.0,
-    "FG 20-29": 2.0,
-    "FG 30-39": 1.0,
-    "FG 40-49": 1.0,
-    "FG 50+": 1.0,
-    "FG Miss 0-19": 0.0,
-    "FG Miss 20-29": 0.0,
-    "FG Miss 30-39": 0.0,
-    "PAT": 7.0
-   },
-   "pts_by_cat": {
-    "FG 20-29": 6.0,
-    "FG 30-39": 3.0,
-    "FG 40-49": 4.0,
-    "FG 50+": 5.0,
-    "PAT": 7.0
    }
   },
   {
@@ -7837,6 +7976,31 @@
    }
   },
   {
+   "owner": "KEV",
+   "player": "Chase McLaughlin",
+   "nfl": "TB",
+   "pos": "K",
+   "gp": 3,
+   "points": 23.0,
+   "stats": {
+    "FG 0-19": 0.0,
+    "FG 20-29": 0.0,
+    "FG 30-39": 1.0,
+    "FG 40-49": 2.0,
+    "FG 50+": 1.0,
+    "FG Miss 0-19": 0.0,
+    "FG Miss 20-29": 0.0,
+    "FG Miss 30-39": 0.0,
+    "PAT": 7.0
+   },
+   "pts_by_cat": {
+    "FG 30-39": 3.0,
+    "FG 40-49": 8.0,
+    "FG 50+": 5.0,
+    "PAT": 7.0
+   }
+  },
+  {
    "owner": "MCFADDEN",
    "player": "David Montgomery",
    "nfl": "HOU",
@@ -7887,33 +8051,6 @@
     "Pass TD": 8.0,
     "Pass INT": -1.0,
     "Rush Yds": 2.3
-   }
-  },
-  {
-   "owner": "MEANY",
-   "player": "Jordan Mason",
-   "nfl": "MIN",
-   "pos": "RB",
-   "gp": 3,
-   "points": 22.1,
-   "stats": {
-    "2-Pt Conv": 0.0,
-    "Pass Yds": 0.0,
-    "Pass TD": 0.0,
-    "Pass INT": 0.0,
-    "Rush Yds": 152.0,
-    "Rush TD": 1.0,
-    "Receptions": 1.0,
-    "Rec Yds": -1.0,
-    "Rec TD": 0.0,
-    "Return TD": 0.0,
-    "Fumbles Lost": 0.0
-   },
-   "pts_by_cat": {
-    "Rush Yds": 15.2,
-    "Rush TD": 6.0,
-    "Receptions": 1.0,
-    "Rec Yds": -0.1
    }
   },
   {
@@ -8018,33 +8155,6 @@
    }
   },
   {
-   "owner": "MARZ",
-   "player": "Shedeur Sanders",
-   "nfl": "CLE",
-   "pos": "QB",
-   "gp": 1,
-   "points": 21.86,
-   "stats": {
-    "2-Pt Conv": 0.0,
-    "Pass Yds": 209.0,
-    "Pass TD": 2.0,
-    "Pass INT": 0.0,
-    "Rush Yds": 75.0,
-    "Rush TD": 0.0,
-    "Receptions": 0.0,
-    "Rec Yds": 0.0,
-    "Rec TD": 0.0,
-    "Return TD": 0.0,
-    "Fumbles Lost": 1.0
-   },
-   "pts_by_cat": {
-    "Pass Yds": 8.36,
-    "Pass TD": 8.0,
-    "Rush Yds": 7.5,
-    "Fumbles Lost": -2.0
-   }
-  },
-  {
    "owner": "KEV",
    "player": "Rashod Bateman",
    "nfl": "BAL",
@@ -8094,6 +8204,31 @@
     "Receptions": 5.0,
     "Rec Yds": 4.7,
     "Rec TD": 12.0
+   }
+  },
+  {
+   "owner": "MARZ",
+   "player": "Omar Cooper Jr.",
+   "nfl": "NYJ",
+   "pos": "WR",
+   "gp": 3,
+   "points": 21.1,
+   "stats": {
+    "2-Pt Conv": 0.0,
+    "Pass Yds": 0.0,
+    "Pass TD": 0.0,
+    "Pass INT": 0.0,
+    "Rush Yds": 0.0,
+    "Rush TD": 0.0,
+    "Receptions": 12.0,
+    "Rec Yds": 91.0,
+    "Rec TD": 0.0,
+    "Return TD": 0.0,
+    "Fumbles Lost": 0.0
+   },
+   "pts_by_cat": {
+    "Receptions": 12.0,
+    "Rec Yds": 9.1
    }
   },
   {
@@ -8240,31 +8375,6 @@
    }
   },
   {
-   "owner": "MARZ",
-   "player": "Omar Cooper Jr.",
-   "nfl": "NYJ",
-   "pos": "WR",
-   "gp": 2,
-   "points": 18.7,
-   "stats": {
-    "2-Pt Conv": 0.0,
-    "Pass Yds": 0.0,
-    "Pass TD": 0.0,
-    "Pass INT": 0.0,
-    "Rush Yds": 0.0,
-    "Rush TD": 0.0,
-    "Receptions": 11.0,
-    "Rec Yds": 77.0,
-    "Rec TD": 0.0,
-    "Return TD": 0.0,
-    "Fumbles Lost": 0.0
-   },
-   "pts_by_cat": {
-    "Receptions": 11.0,
-    "Rec Yds": 7.7
-   }
-  },
-  {
    "owner": "GENTILE",
    "player": "Brenton Strange",
    "nfl": "JAX",
@@ -8288,28 +8398,6 @@
     "Receptions": 7.0,
     "Rec Yds": 5.3,
     "Rec TD": 6.0
-   }
-  },
-  {
-   "owner": "KARDIAN",
-   "player": "Jaguars",
-   "nfl": "JAX",
-   "pos": "DEF",
-   "gp": 7,
-   "points": 18.0,
-   "stats": {
-    "Blocked Kick": 0.0,
-    "Sacks": 10.0,
-    "Safety": 0.0,
-    "Def INT": 3.0,
-    "Fum Rec": 1.0,
-    "Def TD": 0.0,
-    "Def Return TD": 0.0
-   },
-   "pts_by_cat": {
-    "Sacks": 10.0,
-    "Def INT": 6.0,
-    "Fum Rec": 2.0
    }
   },
   {
@@ -8436,6 +8524,33 @@
    }
   },
   {
+   "owner": "MCFADDEN",
+   "player": "Konata Mumpfield",
+   "nfl": "LAR",
+   "pos": "WR",
+   "gp": 1,
+   "points": 16.9,
+   "stats": {
+    "2-Pt Conv": 0.0,
+    "Pass Yds": 0.0,
+    "Pass TD": 0.0,
+    "Pass INT": 0.0,
+    "Rush Yds": 4.0,
+    "Rush TD": 0.0,
+    "Receptions": 6.0,
+    "Rec Yds": 45.0,
+    "Rec TD": 1.0,
+    "Return TD": 0.0,
+    "Fumbles Lost": 0.0
+   },
+   "pts_by_cat": {
+    "Rush Yds": 0.4,
+    "Receptions": 6.0,
+    "Rec Yds": 4.5,
+    "Rec TD": 6.0
+   }
+  },
+  {
    "owner": "MEANY",
    "player": "AJ Barner",
    "nfl": "SEA",
@@ -8460,31 +8575,6 @@
     "Rush TD": 12.0,
     "Receptions": 1.0,
     "Rec Yds": 3.4
-   }
-  },
-  {
-   "owner": "KEV",
-   "player": "Jordan Addison",
-   "nfl": "MIN",
-   "pos": "WR",
-   "gp": 2,
-   "points": 16.1,
-   "stats": {
-    "2-Pt Conv": 0.0,
-    "Pass Yds": 0.0,
-    "Pass TD": 0.0,
-    "Pass INT": 0.0,
-    "Rush Yds": 0.0,
-    "Rush TD": 0.0,
-    "Receptions": 8.0,
-    "Rec Yds": 81.0,
-    "Rec TD": 0.0,
-    "Return TD": 0.0,
-    "Fumbles Lost": 0.0
-   },
-   "pts_by_cat": {
-    "Receptions": 8.0,
-    "Rec Yds": 8.1
    }
   },
   {
@@ -8713,6 +8803,29 @@
    }
   },
   {
+   "owner": "MARZ",
+   "player": "Browns",
+   "nfl": "CLE",
+   "pos": "DEF",
+   "gp": 3,
+   "points": 15.0,
+   "stats": {
+    "Blocked Kick": 2.0,
+    "Sacks": 3.0,
+    "Safety": 0.0,
+    "Def INT": 1.0,
+    "Fum Rec": 1.0,
+    "Def TD": 0.0,
+    "Def Return TD": 0.0
+   },
+   "pts_by_cat": {
+    "Sacks": 3.0,
+    "Def INT": 2.0,
+    "Fum Rec": 2.0,
+    "Blocked Kick": 8.0
+   }
+  },
+  {
    "owner": "FREEMAN",
    "player": "Kendre Miller",
    "nfl": "DAL",
@@ -8765,33 +8878,6 @@
    }
   },
   {
-   "owner": "MCFADDEN",
-   "player": "Spencer Rattler",
-   "nfl": "NO",
-   "pos": "QB",
-   "gp": 1,
-   "points": 14.06,
-   "stats": {
-    "2-Pt Conv": 0.0,
-    "Pass Yds": 114.0,
-    "Pass TD": 2.0,
-    "Pass INT": 1.0,
-    "Rush Yds": 25.0,
-    "Rush TD": 0.0,
-    "Receptions": 0.0,
-    "Rec Yds": 0.0,
-    "Rec TD": 0.0,
-    "Return TD": 0.0,
-    "Fumbles Lost": 0.0
-   },
-   "pts_by_cat": {
-    "Pass Yds": 4.56,
-    "Pass TD": 8.0,
-    "Pass INT": -1.0,
-    "Rush Yds": 2.5
-   }
-  },
-  {
    "owner": "FREEMAN",
    "player": "Kenny Gainwell",
    "nfl": "TB",
@@ -8840,6 +8926,28 @@
    }
   },
   {
+   "owner": "FIG",
+   "player": "Steelers",
+   "nfl": "PIT",
+   "pos": "DEF",
+   "gp": 3,
+   "points": 14.0,
+   "stats": {
+    "Blocked Kick": 0.0,
+    "Sacks": 6.0,
+    "Safety": 0.0,
+    "Def INT": 2.0,
+    "Fum Rec": 2.0,
+    "Def TD": 0.0,
+    "Def Return TD": 0.0
+   },
+   "pts_by_cat": {
+    "Sacks": 6.0,
+    "Def INT": 4.0,
+    "Fum Rec": 4.0
+   }
+  },
+  {
    "owner": "KARDIAN",
    "player": "Samaje Perine",
    "nfl": "CIN",
@@ -8867,6 +8975,34 @@
   },
   {
    "owner": "FIG",
+   "player": "Jacory Croskey-Merritt",
+   "nfl": "WAS",
+   "pos": "RB",
+   "gp": 2,
+   "points": 13.3,
+   "stats": {
+    "2-Pt Conv": 0.0,
+    "Pass Yds": 0.0,
+    "Pass TD": 0.0,
+    "Pass INT": 0.0,
+    "Rush Yds": 79.0,
+    "Rush TD": 1.0,
+    "Receptions": 1.0,
+    "Rec Yds": 4.0,
+    "Rec TD": 0.0,
+    "Return TD": 0.0,
+    "Fumbles Lost": 1.0
+   },
+   "pts_by_cat": {
+    "Rush Yds": 7.9,
+    "Rush TD": 6.0,
+    "Receptions": 1.0,
+    "Rec Yds": 0.4,
+    "Fumbles Lost": -2.0
+   }
+  },
+  {
+   "owner": "FIG",
    "player": "Eddy Pineiro",
    "nfl": "SF",
    "pos": "K",
@@ -8886,29 +9022,6 @@
    "pts_by_cat": {
     "FG 20-29": 3.0,
     "PAT": 10.0
-   }
-  },
-  {
-   "owner": "KEV",
-   "player": "Chase McLaughlin",
-   "nfl": "TB",
-   "pos": "K",
-   "gp": 2,
-   "points": 13.0,
-   "stats": {
-    "FG 0-19": 0.0,
-    "FG 20-29": 0.0,
-    "FG 30-39": 0.0,
-    "FG 40-49": 2.0,
-    "FG 50+": 0.0,
-    "FG Miss 0-19": 0.0,
-    "FG Miss 20-29": 0.0,
-    "FG Miss 30-39": 0.0,
-    "PAT": 5.0
-   },
-   "pts_by_cat": {
-    "FG 40-49": 8.0,
-    "PAT": 5.0
    }
   },
   {
@@ -9081,6 +9194,29 @@
    }
   },
   {
+   "owner": "MCFADDEN",
+   "player": "Jets",
+   "nfl": "NYJ",
+   "pos": "DEF",
+   "gp": 1,
+   "points": 12.0,
+   "stats": {
+    "Blocked Kick": 1.0,
+    "Sacks": 2.0,
+    "Safety": 0.0,
+    "Def INT": 2.0,
+    "Fum Rec": 1.0,
+    "Def TD": 0.0,
+    "Def Return TD": 0.0
+   },
+   "pts_by_cat": {
+    "Sacks": 2.0,
+    "Def INT": 4.0,
+    "Fum Rec": 2.0,
+    "Blocked Kick": 4.0
+   }
+  },
+  {
    "owner": "GENTILE",
    "player": "Jets",
    "nfl": "NYJ",
@@ -9099,33 +9235,6 @@
    "pts_by_cat": {
     "Sacks": 8.0,
     "Fum Rec": 4.0
-   }
-  },
-  {
-   "owner": "FIG",
-   "player": "Jacory Croskey-Merritt",
-   "nfl": "WAS",
-   "pos": "RB",
-   "gp": 1,
-   "points": 11.9,
-   "stats": {
-    "2-Pt Conv": 0.0,
-    "Pass Yds": 0.0,
-    "Pass TD": 0.0,
-    "Pass INT": 0.0,
-    "Rush Yds": 45.0,
-    "Rush TD": 1.0,
-    "Receptions": 1.0,
-    "Rec Yds": 4.0,
-    "Rec TD": 0.0,
-    "Return TD": 0.0,
-    "Fumbles Lost": 0.0
-   },
-   "pts_by_cat": {
-    "Rush Yds": 4.5,
-    "Rush TD": 6.0,
-    "Receptions": 1.0,
-    "Rec Yds": 0.4
    }
   },
   {
@@ -9330,29 +9439,6 @@
    }
   },
   {
-   "owner": "MARZ",
-   "player": "Browns",
-   "nfl": "CLE",
-   "pos": "DEF",
-   "gp": 2,
-   "points": 10.0,
-   "stats": {
-    "Blocked Kick": 1.0,
-    "Sacks": 2.0,
-    "Safety": 0.0,
-    "Def INT": 1.0,
-    "Fum Rec": 1.0,
-    "Def TD": 0.0,
-    "Def Return TD": 0.0
-   },
-   "pts_by_cat": {
-    "Sacks": 2.0,
-    "Def INT": 2.0,
-    "Fum Rec": 2.0,
-    "Blocked Kick": 4.0
-   }
-  },
-  {
    "owner": "KEV",
    "player": "Patriots",
    "nfl": "NE",
@@ -9535,28 +9621,6 @@
    "pts_by_cat": {
     "Sacks": 5.0,
     "Def INT": 4.0
-   }
-  },
-  {
-   "owner": "FIG",
-   "player": "Steelers",
-   "nfl": "PIT",
-   "pos": "DEF",
-   "gp": 2,
-   "points": 9.0,
-   "stats": {
-    "Blocked Kick": 0.0,
-    "Sacks": 3.0,
-    "Safety": 0.0,
-    "Def INT": 1.0,
-    "Fum Rec": 2.0,
-    "Def TD": 0.0,
-    "Def Return TD": 0.0
-   },
-   "pts_by_cat": {
-    "Sacks": 3.0,
-    "Def INT": 2.0,
-    "Fum Rec": 4.0
    }
   },
   {
@@ -10253,6 +10317,31 @@
    }
   },
   {
+   "owner": "GENTILE",
+   "player": "Cade Otton",
+   "nfl": "TB",
+   "pos": "TE",
+   "gp": 1,
+   "points": 5.2,
+   "stats": {
+    "2-Pt Conv": 0.0,
+    "Pass Yds": 0.0,
+    "Pass TD": 0.0,
+    "Pass INT": 0.0,
+    "Rush Yds": 0.0,
+    "Rush TD": 0.0,
+    "Receptions": 2.0,
+    "Rec Yds": 32.0,
+    "Rec TD": 0.0,
+    "Return TD": 0.0,
+    "Fumbles Lost": 0.0
+   },
+   "pts_by_cat": {
+    "Receptions": 2.0,
+    "Rec Yds": 3.2
+   }
+  },
+  {
    "owner": "MARZ",
    "player": "Tank Dell",
    "nfl": "HOU",
@@ -10826,6 +10915,31 @@
    "pts_by_cat": {
     "Receptions": 1.0,
     "Rec Yds": 0.6
+   }
+  },
+  {
+   "owner": "MARZ",
+   "player": "Tyler Higbee",
+   "nfl": "LAR",
+   "pos": "TE",
+   "gp": 1,
+   "points": 1.4,
+   "stats": {
+    "2-Pt Conv": 0.0,
+    "Pass Yds": 0.0,
+    "Pass TD": 0.0,
+    "Pass INT": 0.0,
+    "Rush Yds": 0.0,
+    "Rush TD": 0.0,
+    "Receptions": 1.0,
+    "Rec Yds": 4.0,
+    "Rec TD": 0.0,
+    "Return TD": 0.0,
+    "Fumbles Lost": 0.0
+   },
+   "pts_by_cat": {
+    "Receptions": 1.0,
+    "Rec Yds": 0.4
    }
   },
   {
@@ -16777,14 +16891,14 @@
     "pos": "RB",
     "owner": "GENTILE",
     "overall": 1,
-    "points": 352.9,
-    "gp": 12.0,
+    "points": 383.1,
+    "gp": 13.0,
     "rostered_by": [
      "GENTILE"
     ],
     "kept": true,
-    "points_rank": 2,
-    "value": -1,
+    "points_rank": 1,
+    "value": 0,
     "pos_points_rank": 1,
     "pos_draft_rank": 1,
     "pos_value": 0
@@ -16797,17 +16911,17 @@
     "pos": "RB",
     "owner": "MEANY",
     "overall": 2,
-    "points": 253.6,
-    "gp": 13.0,
+    "points": 265.1,
+    "gp": 14.0,
     "rostered_by": [
      "MEANY"
     ],
     "kept": true,
-    "points_rank": 13,
-    "value": -11,
-    "pos_points_rank": 5,
+    "points_rank": 12,
+    "value": -10,
+    "pos_points_rank": 4,
     "pos_draft_rank": 2,
-    "pos_value": -3
+    "pos_value": -2
    },
    {
     "round": 1,
@@ -16817,17 +16931,17 @@
     "pos": "WR",
     "owner": "FIG",
     "overall": 3,
-    "points": 248.6,
-    "gp": 13.0,
+    "points": 275.7,
+    "gp": 14.0,
     "rostered_by": [
      "FIG"
     ],
     "kept": true,
-    "points_rank": 15,
-    "value": -12,
-    "pos_points_rank": 4,
+    "points_rank": 11,
+    "value": -8,
+    "pos_points_rank": 3,
     "pos_draft_rank": 1,
-    "pos_value": -3
+    "pos_value": -2
    },
    {
     "round": 1,
@@ -16843,11 +16957,11 @@
      "MCFADDEN"
     ],
     "kept": true,
-    "points_rank": 46,
-    "value": -42,
-    "pos_points_rank": 16,
+    "points_rank": 51,
+    "value": -47,
+    "pos_points_rank": 18,
     "pos_draft_rank": 2,
-    "pos_value": -14
+    "pos_value": -16
    },
    {
     "round": 1,
@@ -16863,8 +16977,8 @@
      "RUSSO"
     ],
     "kept": true,
-    "points_rank": 1,
-    "value": 4,
+    "points_rank": 2,
+    "value": 3,
     "pos_points_rank": 1,
     "pos_draft_rank": 3,
     "pos_value": 2
@@ -16903,8 +17017,8 @@
      "MARZ"
     ],
     "kept": true,
-    "points_rank": 4,
-    "value": 3,
+    "points_rank": 5,
+    "value": 2,
     "pos_points_rank": 2,
     "pos_draft_rank": 3,
     "pos_value": 1
@@ -16917,17 +17031,17 @@
     "pos": "RB",
     "owner": "KEV",
     "overall": 8,
-    "points": 229.0,
-    "gp": 13.0,
+    "points": 238.6,
+    "gp": 14.0,
     "rostered_by": [
      "KEV"
     ],
     "kept": true,
-    "points_rank": 21,
-    "value": -13,
-    "pos_points_rank": 8,
+    "points_rank": 19,
+    "value": -11,
+    "pos_points_rank": 7,
     "pos_draft_rank": 4,
-    "pos_value": -4
+    "pos_value": -3
    },
    {
     "round": 1,
@@ -16943,8 +17057,8 @@
      "DREXELLO"
     ],
     "kept": true,
-    "points_rank": 76,
-    "value": -67,
+    "points_rank": 77,
+    "value": -68,
     "pos_points_rank": 18,
     "pos_draft_rank": 5,
     "pos_value": -13
@@ -16957,17 +17071,17 @@
     "pos": "WR",
     "owner": "FREEMAN",
     "overall": 10,
-    "points": 257.0,
-    "gp": 13.0,
+    "points": 263.4,
+    "gp": 14.0,
     "rostered_by": [
      "FREEMAN"
     ],
     "kept": true,
-    "points_rank": 11,
-    "value": -1,
-    "pos_points_rank": 3,
+    "points_rank": 13,
+    "value": -3,
+    "pos_points_rank": 4,
     "pos_draft_rank": 4,
-    "pos_value": 1
+    "pos_value": 0
    },
    {
     "round": 2,
@@ -16983,8 +17097,8 @@
      "FREEMAN"
     ],
     "kept": true,
-    "points_rank": 7,
-    "value": 4,
+    "points_rank": 8,
+    "value": 3,
     "pos_points_rank": 2,
     "pos_draft_rank": 5,
     "pos_value": 3
@@ -17003,11 +17117,11 @@
      "DREXELLO"
     ],
     "kept": true,
-    "points_rank": 10,
-    "value": 2,
-    "pos_points_rank": 4,
+    "points_rank": 14,
+    "value": -2,
+    "pos_points_rank": 5,
     "pos_draft_rank": 6,
-    "pos_value": 2
+    "pos_value": 1
    },
    {
     "round": 2,
@@ -17023,8 +17137,8 @@
      "KEV"
     ],
     "kept": true,
-    "points_rank": 92,
-    "value": -79,
+    "points_rank": 94,
+    "value": -81,
     "pos_points_rank": 22,
     "pos_draft_rank": 2,
     "pos_value": -20
@@ -17037,14 +17151,14 @@
     "pos": "QB",
     "owner": "MARZ",
     "overall": 14,
-    "points": 303.26,
-    "gp": 13.0,
+    "points": 320.44,
+    "gp": 14.0,
     "rostered_by": [
      "MARZ"
     ],
     "kept": true,
-    "points_rank": 5,
-    "value": 9,
+    "points_rank": 4,
+    "value": 10,
     "pos_points_rank": 2,
     "pos_draft_rank": 3,
     "pos_value": 1
@@ -17057,17 +17171,17 @@
     "pos": "WR",
     "owner": "KARDIAN",
     "overall": 15,
-    "points": 196.9,
-    "gp": 12.0,
+    "points": 216.3,
+    "gp": 13.0,
     "rostered_by": [
      "KARDIAN"
     ],
     "kept": true,
-    "points_rank": 31,
-    "value": -16,
-    "pos_points_rank": 9,
+    "points_rank": 27,
+    "value": -12,
+    "pos_points_rank": 8,
     "pos_draft_rank": 6,
-    "pos_value": -3
+    "pos_value": -2
    },
    {
     "round": 2,
@@ -17077,14 +17191,14 @@
     "pos": "RB",
     "owner": "RUSSO",
     "overall": 16,
-    "points": 198.58,
-    "gp": 13.0,
+    "points": 211.98,
+    "gp": 14.0,
     "rostered_by": [
      "RUSSO"
     ],
     "kept": true,
-    "points_rank": 30,
-    "value": -14,
+    "points_rank": 32,
+    "value": -16,
     "pos_points_rank": 11,
     "pos_draft_rank": 7,
     "pos_value": -4
@@ -17103,11 +17217,11 @@
      "MCFADDEN"
     ],
     "kept": true,
-    "points_rank": 135,
-    "value": -118,
-    "pos_points_rank": 36,
+    "points_rank": 136,
+    "value": -119,
+    "pos_points_rank": 37,
     "pos_draft_rank": 8,
-    "pos_value": -28
+    "pos_value": -29
    },
    {
     "round": 2,
@@ -17123,8 +17237,8 @@
      "FIG"
     ],
     "kept": true,
-    "points_rank": 77,
-    "value": -59,
+    "points_rank": 78,
+    "value": -60,
     "pos_points_rank": 19,
     "pos_draft_rank": 9,
     "pos_value": -10
@@ -17143,8 +17257,8 @@
      "MEANY"
     ],
     "kept": true,
-    "points_rank": 90,
-    "value": -71,
+    "points_rank": 93,
+    "value": -74,
     "pos_points_rank": 21,
     "pos_draft_rank": 4,
     "pos_value": -17
@@ -17157,8 +17271,8 @@
     "pos": "RB",
     "owner": "GENTILE",
     "overall": 20,
-    "points": 173.6,
-    "gp": 13.0,
+    "points": 184.7,
+    "gp": 14.0,
     "rostered_by": [
      "GENTILE"
     ],
@@ -17183,8 +17297,8 @@
      "GENTILE"
     ],
     "kept": true,
-    "points_rank": 23,
-    "value": -2,
+    "points_rank": 26,
+    "value": -5,
     "pos_points_rank": 9,
     "pos_draft_rank": 11,
     "pos_value": 2
@@ -17203,8 +17317,8 @@
      "MEANY"
     ],
     "kept": true,
-    "points_rank": 68,
-    "value": -46,
+    "points_rank": 70,
+    "value": -48,
     "pos_points_rank": 26,
     "pos_draft_rank": 7,
     "pos_value": -19
@@ -17217,17 +17331,17 @@
     "pos": "QB",
     "owner": "FIG",
     "overall": 23,
-    "points": 280.12,
-    "gp": 13.0,
+    "points": 308.16,
+    "gp": 14.0,
     "rostered_by": [
      "FIG"
     ],
     "kept": true,
-    "points_rank": 8,
-    "value": 15,
-    "pos_points_rank": 4,
+    "points_rank": 6,
+    "value": 17,
+    "pos_points_rank": 3,
     "pos_draft_rank": 5,
-    "pos_value": 1
+    "pos_value": 2
    },
    {
     "round": 3,
@@ -17243,11 +17357,11 @@
      "MCFADDEN"
     ],
     "kept": true,
-    "points_rank": 34,
-    "value": -10,
-    "pos_points_rank": 11,
+    "points_rank": 43,
+    "value": -19,
+    "pos_points_rank": 13,
     "pos_draft_rank": 6,
-    "pos_value": -5
+    "pos_value": -7
    },
    {
     "round": 3,
@@ -17257,8 +17371,8 @@
     "pos": "TE",
     "owner": "RUSSO",
     "overall": 25,
-    "points": 218.4,
-    "gp": 13.0,
+    "points": 231.5,
+    "gp": 14.0,
     "rostered_by": [
      "RUSSO"
     ],
@@ -17277,17 +17391,17 @@
     "pos": "RB",
     "owner": "KARDIAN",
     "overall": 26,
-    "points": 186.8,
-    "gp": 13.0,
+    "points": 200.7,
+    "gp": 14.0,
     "rostered_by": [
      "KARDIAN"
     ],
     "kept": true,
-    "points_rank": 37,
-    "value": -11,
-    "pos_points_rank": 12,
+    "points_rank": 36,
+    "value": -10,
+    "pos_points_rank": 13,
     "pos_draft_rank": 12,
-    "pos_value": 0
+    "pos_value": -1
    },
    {
     "round": 3,
@@ -17317,14 +17431,14 @@
     "pos": "TE",
     "owner": "KEV",
     "overall": 28,
-    "points": 158.3,
-    "gp": 9.0,
+    "points": 178.3,
+    "gp": 10.0,
     "rostered_by": [
      "KEV"
     ],
     "kept": true,
-    "points_rank": 52,
-    "value": -24,
+    "points_rank": 47,
+    "value": -19,
     "pos_points_rank": 4,
     "pos_draft_rank": 2,
     "pos_value": -2
@@ -17337,17 +17451,17 @@
     "pos": "WR",
     "owner": "DREXELLO",
     "overall": 29,
-    "points": 178.1,
-    "gp": 12.0,
+    "points": 199.5,
+    "gp": 13.0,
     "rostered_by": [
      "DREXELLO"
     ],
     "kept": true,
-    "points_rank": 43,
-    "value": -14,
-    "pos_points_rank": 14,
+    "points_rank": 37,
+    "value": -8,
+    "pos_points_rank": 13,
     "pos_draft_rank": 9,
-    "pos_value": -5
+    "pos_value": -4
    },
    {
     "round": 3,
@@ -17357,17 +17471,17 @@
     "pos": "RB",
     "owner": "FREEMAN",
     "overall": 30,
-    "points": 87.2,
-    "gp": 7.0,
+    "points": 93.1,
+    "gp": 8.0,
     "rostered_by": [
      "FREEMAN"
     ],
     "kept": true,
-    "points_rank": 86,
-    "value": -56,
-    "pos_points_rank": 23,
+    "points_rank": 85,
+    "value": -55,
+    "pos_points_rank": 22,
     "pos_draft_rank": 13,
-    "pos_value": -10
+    "pos_value": -9
    },
    {
     "round": 4,
@@ -17377,17 +17491,17 @@
     "pos": "WR",
     "owner": "FREEMAN",
     "overall": 31,
-    "points": 166.8,
-    "gp": 11.0,
+    "points": 175.5,
+    "gp": 12.0,
     "rostered_by": [
      "FREEMAN"
     ],
     "kept": true,
-    "points_rank": 51,
-    "value": -20,
-    "pos_points_rank": 18,
+    "points_rank": 49,
+    "value": -18,
+    "pos_points_rank": 16,
     "pos_draft_rank": 10,
-    "pos_value": -8
+    "pos_value": -6
    },
    {
     "round": 4,
@@ -17403,8 +17517,8 @@
      "DREXELLO"
     ],
     "kept": true,
-    "points_rank": 57,
-    "value": -25,
+    "points_rank": 59,
+    "value": -27,
     "pos_points_rank": 22,
     "pos_draft_rank": 11,
     "pos_value": -11
@@ -17417,8 +17531,8 @@
     "pos": "QB",
     "owner": "KEV",
     "overall": 33,
-    "points": 178.18,
-    "gp": 11.0,
+    "points": 193.96,
+    "gp": 12.0,
     "rostered_by": [
      "KEV"
     ],
@@ -17437,17 +17551,17 @@
     "pos": "RB",
     "owner": "MARZ",
     "overall": 34,
-    "points": 176.0,
-    "gp": 12.0,
+    "points": 198.5,
+    "gp": 13.0,
     "rostered_by": [
      "MARZ"
     ],
     "kept": true,
-    "points_rank": 45,
-    "value": -11,
-    "pos_points_rank": 15,
+    "points_rank": 38,
+    "value": -4,
+    "pos_points_rank": 14,
     "pos_draft_rank": 14,
-    "pos_value": -1
+    "pos_value": 0
    },
    {
     "round": 4,
@@ -17463,11 +17577,11 @@
      "KARDIAN"
     ],
     "kept": true,
-    "points_rank": 43,
-    "value": -8,
-    "pos_points_rank": 14,
+    "points_rank": 48,
+    "value": -13,
+    "pos_points_rank": 15,
     "pos_draft_rank": 12,
-    "pos_value": -2
+    "pos_value": -3
    },
    {
     "round": 4,
@@ -17483,8 +17597,8 @@
      "RUSSO"
     ],
     "kept": true,
-    "points_rank": 71,
-    "value": -35,
+    "points_rank": 73,
+    "value": -37,
     "pos_points_rank": 19,
     "pos_draft_rank": 8,
     "pos_value": -11
@@ -17497,14 +17611,14 @@
     "pos": "WR",
     "owner": "MCFADDEN",
     "overall": 37,
-    "points": 188.6,
-    "gp": 12.0,
+    "points": 202.6,
+    "gp": 13.0,
     "rostered_by": [
      "MCFADDEN"
     ],
     "kept": true,
-    "points_rank": 36,
-    "value": 1,
+    "points_rank": 35,
+    "value": 2,
     "pos_points_rank": 12,
     "pos_draft_rank": 13,
     "pos_value": 1
@@ -17517,17 +17631,17 @@
     "pos": "WR",
     "owner": "FIG",
     "overall": 38,
-    "points": 216.0,
-    "gp": 13.0,
+    "points": 235.4,
+    "gp": 14.0,
     "rostered_by": [
      "FIG"
     ],
     "kept": true,
-    "points_rank": 25,
-    "value": 13,
-    "pos_points_rank": 6,
+    "points_rank": 22,
+    "value": 16,
+    "pos_points_rank": 7,
     "pos_draft_rank": 14,
-    "pos_value": 8
+    "pos_value": 7
    },
    {
     "round": 4,
@@ -17537,17 +17651,17 @@
     "pos": "WR",
     "owner": "MEANY",
     "overall": 39,
-    "points": 204.3,
-    "gp": 13.0,
+    "points": 238.4,
+    "gp": 14.0,
     "rostered_by": [
      "MEANY"
     ],
     "kept": true,
-    "points_rank": 28,
-    "value": 11,
-    "pos_points_rank": 8,
+    "points_rank": 20,
+    "value": 19,
+    "pos_points_rank": 6,
     "pos_draft_rank": 15,
-    "pos_value": 7
+    "pos_value": 9
    },
    {
     "round": 4,
@@ -17563,8 +17677,8 @@
      "GENTILE"
     ],
     "kept": true,
-    "points_rank": 22,
-    "value": 18,
+    "points_rank": 25,
+    "value": 15,
     "pos_points_rank": 9,
     "pos_draft_rank": 9,
     "pos_value": 0
@@ -17583,8 +17697,8 @@
      "GENTILE"
     ],
     "kept": true,
-    "points_rank": 20,
-    "value": 21,
+    "points_rank": 23,
+    "value": 18,
     "pos_points_rank": 8,
     "pos_draft_rank": 10,
     "pos_value": 2
@@ -17603,8 +17717,8 @@
      "MEANY"
     ],
     "kept": true,
-    "points_rank": 16,
-    "value": 26,
+    "points_rank": 17,
+    "value": 25,
     "pos_points_rank": 7,
     "pos_draft_rank": 11,
     "pos_value": 4
@@ -17617,17 +17731,17 @@
     "pos": "RB",
     "owner": "FIG",
     "overall": 43,
-    "points": 232.3,
-    "gp": 13.0,
+    "points": 242.1,
+    "gp": 14.0,
     "rostered_by": [
      "FIG"
     ],
     "kept": true,
-    "points_rank": 19,
-    "value": 24,
-    "pos_points_rank": 7,
+    "points_rank": 18,
+    "value": 25,
+    "pos_points_rank": 6,
     "pos_draft_rank": 15,
-    "pos_value": 8
+    "pos_value": 9
    },
    {
     "round": 5,
@@ -17643,11 +17757,11 @@
      "MCFADDEN"
     ],
     "kept": true,
-    "points_rank": 6,
-    "value": 38,
-    "pos_points_rank": 3,
+    "points_rank": 7,
+    "value": 37,
+    "pos_points_rank": 4,
     "pos_draft_rank": 12,
-    "pos_value": 9
+    "pos_value": 8
    },
    {
     "round": 5,
@@ -17663,11 +17777,11 @@
      "RUSSO"
     ],
     "kept": true,
-    "points_rank": 48,
-    "value": -3,
-    "pos_points_rank": 13,
+    "points_rank": 52,
+    "value": -7,
+    "pos_points_rank": 14,
     "pos_draft_rank": 13,
-    "pos_value": 0
+    "pos_value": -1
    },
    {
     "round": 5,
@@ -17677,17 +17791,17 @@
     "pos": "WR",
     "owner": "KARDIAN",
     "overall": 46,
-    "points": 157.2,
-    "gp": 12.0,
+    "points": 174.9,
+    "gp": 13.0,
     "rostered_by": [
      "KARDIAN"
     ],
     "kept": true,
-    "points_rank": 53,
-    "value": -7,
-    "pos_points_rank": 19,
+    "points_rank": 50,
+    "value": -4,
+    "pos_points_rank": 17,
     "pos_draft_rank": 16,
-    "pos_value": -3
+    "pos_value": -1
    },
    {
     "round": 5,
@@ -17717,17 +17831,17 @@
     "pos": "WR",
     "owner": "KEV",
     "overall": 48,
-    "points": 196.1,
-    "gp": 12.0,
+    "points": 206.5,
+    "gp": 13.0,
     "rostered_by": [
      "KEV"
     ],
     "kept": true,
-    "points_rank": 32,
-    "value": 16,
-    "pos_points_rank": 10,
+    "points_rank": 33,
+    "value": 15,
+    "pos_points_rank": 11,
     "pos_draft_rank": 17,
-    "pos_value": 7
+    "pos_value": 6
    },
    {
     "round": 5,
@@ -17737,17 +17851,17 @@
     "pos": "QB",
     "owner": "DREXELLO",
     "overall": 49,
-    "points": 172.06,
-    "gp": 12.0,
+    "points": 195.1,
+    "gp": 13.0,
     "rostered_by": [
      "DREXELLO"
     ],
     "kept": true,
-    "points_rank": 49,
-    "value": 0,
-    "pos_points_rank": 14,
+    "points_rank": 41,
+    "value": 8,
+    "pos_points_rank": 11,
     "pos_draft_rank": 15,
-    "pos_value": 1
+    "pos_value": 4
    },
    {
     "round": 5,
@@ -17757,14 +17871,14 @@
     "pos": "QB",
     "owner": "FREEMAN",
     "overall": 50,
-    "points": 250.12,
-    "gp": 13.0,
+    "points": 256.7,
+    "gp": 14.0,
     "rostered_by": [
      "FREEMAN"
     ],
     "kept": true,
-    "points_rank": 14,
-    "value": 36,
+    "points_rank": 15,
+    "value": 35,
     "pos_points_rank": 6,
     "pos_draft_rank": 16,
     "pos_value": 10
@@ -17777,14 +17891,14 @@
     "pos": "QB",
     "owner": "FREEMAN",
     "overall": 51,
-    "points": 256.86,
-    "gp": 12.0,
+    "points": 284.16,
+    "gp": 13.0,
     "rostered_by": [
      "FREEMAN"
     ],
     "kept": true,
-    "points_rank": 12,
-    "value": 39,
+    "points_rank": 10,
+    "value": 41,
     "pos_points_rank": 5,
     "pos_draft_rank": 17,
     "pos_value": 12
@@ -17797,17 +17911,17 @@
     "pos": "WR",
     "owner": "DREXELLO",
     "overall": 52,
-    "points": 191.3,
-    "gp": 11.0,
+    "points": 212.9,
+    "gp": 12.0,
     "rostered_by": [
      "DREXELLO"
     ],
     "kept": true,
-    "points_rank": 35,
-    "value": 17,
-    "pos_points_rank": 11,
+    "points_rank": 31,
+    "value": 21,
+    "pos_points_rank": 10,
     "pos_draft_rank": 18,
-    "pos_value": 7
+    "pos_value": 8
    },
    {
     "round": 6,
@@ -17817,17 +17931,17 @@
     "pos": "WR",
     "owner": "KEV",
     "overall": 53,
-    "points": 121.7,
-    "gp": 13.0,
+    "points": 132.1,
+    "gp": 14.0,
     "rostered_by": [
      "KEV"
     ],
     "kept": true,
     "points_rank": 64,
     "value": -11,
-    "pos_points_rank": 25,
+    "pos_points_rank": 24,
     "pos_draft_rank": 19,
-    "pos_value": -6
+    "pos_value": -5
    },
    {
     "round": 6,
@@ -17843,11 +17957,11 @@
      "MARZ"
     ],
     "kept": true,
-    "points_rank": 72,
-    "value": -18,
-    "pos_points_rank": 27,
+    "points_rank": 75,
+    "value": -21,
+    "pos_points_rank": 28,
     "pos_draft_rank": 20,
-    "pos_value": -7
+    "pos_value": -8
    },
    {
     "round": 6,
@@ -17863,8 +17977,8 @@
      "KARDIAN"
     ],
     "kept": true,
-    "points_rank": 96,
-    "value": -41,
+    "points_rank": 98,
+    "value": -43,
     "pos_points_rank": 24,
     "pos_draft_rank": 18,
     "pos_value": -6
@@ -17883,8 +17997,8 @@
      "RUSSO"
     ],
     "kept": true,
-    "points_rank": 125,
-    "value": -69,
+    "points_rank": 126,
+    "value": -70,
     "pos_points_rank": 33,
     "pos_draft_rank": 16,
     "pos_value": -17
@@ -17903,8 +18017,8 @@
      "MCFADDEN"
     ],
     "kept": true,
-    "points_rank": 112,
-    "value": -55,
+    "points_rank": 114,
+    "value": -57,
     "pos_points_rank": 30,
     "pos_draft_rank": 17,
     "pos_value": -13
@@ -17923,8 +18037,8 @@
      "FIG"
     ],
     "kept": true,
-    "points_rank": 98,
-    "value": -40,
+    "points_rank": 100,
+    "value": -42,
     "pos_points_rank": 35,
     "pos_draft_rank": 21,
     "pos_value": -14
@@ -17943,11 +18057,11 @@
      "MEANY"
     ],
     "kept": true,
-    "points_rank": 17,
-    "value": 42,
-    "pos_points_rank": 6,
+    "points_rank": 20,
+    "value": 39,
+    "pos_points_rank": 8,
     "pos_draft_rank": 18,
-    "pos_value": 12
+    "pos_value": 10
    },
    {
     "round": 6,
@@ -17963,8 +18077,8 @@
      "GENTILE"
     ],
     "kept": true,
-    "points_rank": 105,
-    "value": -45,
+    "points_rank": 106,
+    "value": -46,
     "pos_points_rank": 11,
     "pos_draft_rank": 3,
     "pos_value": -8
@@ -17983,11 +18097,11 @@
      "GENTILE"
     ],
     "kept": true,
-    "points_rank": 78,
-    "value": -17,
-    "pos_points_rank": 28,
+    "points_rank": 79,
+    "value": -18,
+    "pos_points_rank": 29,
     "pos_draft_rank": 22,
-    "pos_value": -6
+    "pos_value": -7
    },
    {
     "round": 7,
@@ -17997,17 +18111,17 @@
     "pos": "TE",
     "owner": "MEANY",
     "overall": 62,
-    "points": 108.4,
-    "gp": 11.0,
+    "points": 120.9,
+    "gp": 12.0,
     "rostered_by": [
      "MEANY"
     ],
     "kept": true,
-    "points_rank": 74,
-    "value": -12,
-    "pos_points_rank": 6,
+    "points_rank": 68,
+    "value": -6,
+    "pos_points_rank": 5,
     "pos_draft_rank": 4,
-    "pos_value": -2
+    "pos_value": -1
    },
    {
     "round": 7,
@@ -18023,8 +18137,8 @@
      "FIG"
     ],
     "kept": true,
-    "points_rank": 56,
-    "value": 7,
+    "points_rank": 57,
+    "value": 6,
     "pos_points_rank": 21,
     "pos_draft_rank": 23,
     "pos_value": 2
@@ -18043,11 +18157,11 @@
      "MCFADDEN"
     ],
     "kept": true,
-    "points_rank": 119,
-    "value": -55,
-    "pos_points_rank": 39,
+    "points_rank": 120,
+    "value": -56,
+    "pos_points_rank": 40,
     "pos_draft_rank": 24,
-    "pos_value": -15
+    "pos_value": -16
    },
    {
     "round": 7,
@@ -18063,11 +18177,11 @@
      "RUSSO"
     ],
     "kept": true,
-    "points_rank": 50,
-    "value": 15,
-    "pos_points_rank": 17,
+    "points_rank": 53,
+    "value": 12,
+    "pos_points_rank": 19,
     "pos_draft_rank": 25,
-    "pos_value": 8
+    "pos_value": 6
    },
    {
     "round": 7,
@@ -18083,11 +18197,11 @@
      "KARDIAN"
     ],
     "kept": true,
-    "points_rank": 82,
-    "value": -16,
-    "pos_points_rank": 21,
+    "points_rank": 86,
+    "value": -20,
+    "pos_points_rank": 23,
     "pos_draft_rank": 19,
-    "pos_value": -2
+    "pos_value": -4
    },
    {
     "round": 7,
@@ -18103,8 +18217,8 @@
      "MARZ"
     ],
     "kept": true,
-    "points_rank": 26,
-    "value": 41,
+    "points_rank": 28,
+    "value": 39,
     "pos_points_rank": 10,
     "pos_draft_rank": 20,
     "pos_value": 10
@@ -18117,17 +18231,17 @@
     "pos": "RB",
     "owner": "KEV",
     "overall": 68,
-    "points": 72.6,
-    "gp": 5.0,
+    "points": 90.1,
+    "gp": 6.0,
     "rostered_by": [
      "KEV"
     ],
     "kept": true,
-    "points_rank": 102,
-    "value": -34,
-    "pos_points_rank": 26,
+    "points_rank": 89,
+    "value": -21,
+    "pos_points_rank": 25,
     "pos_draft_rank": 21,
-    "pos_value": -5
+    "pos_value": -4
    },
    {
     "round": 7,
@@ -18137,17 +18251,17 @@
     "pos": "TE",
     "owner": "DREXELLO",
     "overall": 69,
-    "points": 89.7,
-    "gp": 9.0,
+    "points": 96.0,
+    "gp": 10.0,
     "rostered_by": [
      "DREXELLO"
     ],
     "kept": true,
-    "points_rank": 85,
-    "value": -16,
-    "pos_points_rank": 7,
+    "points_rank": 82,
+    "value": -13,
+    "pos_points_rank": 8,
     "pos_draft_rank": 5,
-    "pos_value": -2
+    "pos_value": -3
    },
    {
     "round": 7,
@@ -18164,8 +18278,8 @@
      "MCFADDEN"
     ],
     "kept": true,
-    "points_rank": 106,
-    "value": -36,
+    "points_rank": 107,
+    "value": -37,
     "pos_points_rank": 28,
     "pos_draft_rank": 22,
     "pos_value": -6
@@ -18184,11 +18298,11 @@
      "FREEMAN"
     ],
     "kept": true,
-    "points_rank": 83,
-    "value": -12,
-    "pos_points_rank": 22,
+    "points_rank": 87,
+    "value": -16,
+    "pos_points_rank": 24,
     "pos_draft_rank": 23,
-    "pos_value": 1
+    "pos_value": -1
    },
    {
     "round": 8,
@@ -18198,18 +18312,18 @@
     "pos": "QB",
     "owner": "DREXELLO",
     "overall": 72,
-    "points": 121.7,
-    "gp": 4.0,
+    "points": 127.58,
+    "gp": 5.0,
     "rostered_by": [
      "DREXELLO",
      "RUSSO"
     ],
     "kept": true,
-    "points_rank": 64,
-    "value": 8,
-    "pos_points_rank": 16,
+    "points_rank": 66,
+    "value": 6,
+    "pos_points_rank": 17,
     "pos_draft_rank": 19,
-    "pos_value": 3
+    "pos_value": 2
    },
    {
     "round": 8,
@@ -18245,8 +18359,8 @@
      "MARZ"
     ],
     "kept": true,
-    "points_rank": 94,
-    "value": -20,
+    "points_rank": 96,
+    "value": -22,
     "pos_points_rank": 9,
     "pos_draft_rank": 6,
     "pos_value": -3
@@ -18265,11 +18379,11 @@
      "KARDIAN"
     ],
     "kept": true,
-    "points_rank": 149,
-    "value": -74,
-    "pos_points_rank": 41,
+    "points_rank": 150,
+    "value": -75,
+    "pos_points_rank": 42,
     "pos_draft_rank": 25,
-    "pos_value": -16
+    "pos_value": -17
    },
    {
     "round": 8,
@@ -18279,17 +18393,17 @@
     "pos": "WR",
     "owner": "RUSSO",
     "overall": 76,
-    "points": 182.9,
-    "gp": 13.0,
+    "points": 196.7,
+    "gp": 14.0,
     "rostered_by": [
      "RUSSO"
     ],
     "kept": true,
-    "points_rank": 40,
-    "value": 36,
-    "pos_points_rank": 13,
+    "points_rank": 39,
+    "value": 37,
+    "pos_points_rank": 14,
     "pos_draft_rank": 26,
-    "pos_value": 13
+    "pos_value": 12
    },
    {
     "round": 8,
@@ -18299,18 +18413,18 @@
     "pos": "TE",
     "owner": "MCFADDEN",
     "overall": 77,
-    "points": 82.6,
-    "gp": 5.0,
+    "points": 101.0,
+    "gp": 6.0,
     "rostered_by": [
      "KARDIAN",
      "MCFADDEN"
     ],
     "kept": true,
-    "points_rank": 91,
-    "value": -14,
-    "pos_points_rank": 8,
+    "points_rank": 80,
+    "value": -3,
+    "pos_points_rank": 7,
     "pos_draft_rank": 7,
-    "pos_value": -1
+    "pos_value": 0
    },
    {
     "round": 8,
@@ -18340,8 +18454,8 @@
     "pos": "WR",
     "owner": "MEANY",
     "overall": 79,
-    "points": 156.1,
-    "gp": 10.0,
+    "points": 164.4,
+    "gp": 11.0,
     "rostered_by": [
      "MEANY"
     ],
@@ -18360,14 +18474,14 @@
     "pos": "WR",
     "owner": "GENTILE",
     "overall": 80,
-    "points": 237.2,
-    "gp": 13.0,
+    "points": 254.8,
+    "gp": 14.0,
     "rostered_by": [
      "GENTILE"
     ],
     "kept": true,
-    "points_rank": 18,
-    "value": 62,
+    "points_rank": 16,
+    "value": 64,
     "pos_points_rank": 5,
     "pos_draft_rank": 28,
     "pos_value": 23
@@ -18386,11 +18500,11 @@
      "GENTILE"
     ],
     "kept": true,
-    "points_rank": 61,
-    "value": 20,
-    "pos_points_rank": 23,
+    "points_rank": 65,
+    "value": 16,
+    "pos_points_rank": 25,
     "pos_draft_rank": 29,
-    "pos_value": 6
+    "pos_value": 4
    },
    {
     "round": 9,
@@ -18426,11 +18540,11 @@
      "FIG"
     ],
     "kept": true,
-    "points_rank": 114,
-    "value": -31,
-    "pos_points_rank": 4,
+    "points_rank": 117,
+    "value": -34,
+    "pos_points_rank": 5,
     "pos_draft_rank": 1,
-    "pos_value": -3
+    "pos_value": -4
    },
    {
     "round": 9,
@@ -18440,17 +18554,17 @@
     "pos": "RB",
     "owner": "MCFADDEN",
     "overall": 84,
-    "points": 181.5,
-    "gp": 13.0,
+    "points": 186.4,
+    "gp": 14.0,
     "rostered_by": [
      "MCFADDEN"
     ],
     "kept": true,
-    "points_rank": 41,
-    "value": 43,
-    "pos_points_rank": 14,
+    "points_rank": 45,
+    "value": 39,
+    "pos_points_rank": 15,
     "pos_draft_rank": 27,
-    "pos_value": 13
+    "pos_value": 12
    },
    {
     "round": 9,
@@ -18460,17 +18574,17 @@
     "pos": "RB",
     "owner": "RUSSO",
     "overall": 85,
-    "points": 185.0,
-    "gp": 10.0,
+    "points": 202.8,
+    "gp": 11.0,
     "rostered_by": [
      "RUSSO"
     ],
     "kept": true,
-    "points_rank": 39,
-    "value": 46,
-    "pos_points_rank": 13,
+    "points_rank": 34,
+    "value": 51,
+    "pos_points_rank": 12,
     "pos_draft_rank": 28,
-    "pos_value": 15
+    "pos_value": 16
    },
    {
     "round": 9,
@@ -18486,8 +18600,8 @@
      "KARDIAN"
     ],
     "kept": true,
-    "points_rank": 87,
-    "value": -1,
+    "points_rank": 90,
+    "value": -4,
     "pos_points_rank": 32,
     "pos_draft_rank": 31,
     "pos_value": -1
@@ -18500,17 +18614,17 @@
     "pos": "WR",
     "owner": "MARZ",
     "overall": 87,
-    "points": 128.1,
-    "gp": 8.0,
+    "points": 133.2,
+    "gp": 9.0,
     "rostered_by": [
      "MARZ"
     ],
     "kept": true,
-    "points_rank": 62,
-    "value": 25,
-    "pos_points_rank": 24,
+    "points_rank": 63,
+    "value": 24,
+    "pos_points_rank": 23,
     "pos_draft_rank": 32,
-    "pos_value": 8
+    "pos_value": 9
    },
    {
     "round": 9,
@@ -18526,8 +18640,8 @@
      "KEV"
     ],
     "kept": true,
-    "points_rank": 150,
-    "value": -62,
+    "points_rank": 151,
+    "value": -63,
     "pos_points_rank": 46,
     "pos_draft_rank": 33,
     "pos_value": -13
@@ -18566,8 +18680,8 @@
      "FREEMAN"
     ],
     "kept": true,
-    "points_rank": 107,
-    "value": -17,
+    "points_rank": 108,
+    "value": -18,
     "pos_points_rank": 12,
     "pos_draft_rank": 8,
     "pos_value": -4
@@ -18624,8 +18738,8 @@
      "KEV"
     ],
     "kept": true,
-    "points_rank": 133,
-    "value": -40,
+    "points_rank": 134,
+    "value": -41,
     "pos_points_rank": 42,
     "pos_draft_rank": 36,
     "pos_value": -6
@@ -18658,17 +18772,17 @@
     "pos": "RB",
     "owner": "KARDIAN",
     "overall": 95,
-    "points": 74.5,
-    "gp": 4.0,
+    "points": 97.9,
+    "gp": 5.0,
     "rostered_by": [
      "KARDIAN"
     ],
     "kept": true,
-    "points_rank": 99,
-    "value": -4,
-    "pos_points_rank": 25,
+    "points_rank": 81,
+    "value": 14,
+    "pos_points_rank": 20,
     "pos_draft_rank": 31,
-    "pos_value": 6
+    "pos_value": 11
    },
    {
     "round": 10,
@@ -18684,8 +18798,8 @@
      "RUSSO"
     ],
     "kept": true,
-    "points_rank": 80,
-    "value": 16,
+    "points_rank": 83,
+    "value": 13,
     "pos_points_rank": 30,
     "pos_draft_rank": 37,
     "pos_value": 7
@@ -18704,8 +18818,8 @@
      "MCFADDEN"
     ],
     "kept": true,
-    "points_rank": 33,
-    "value": 64,
+    "points_rank": 40,
+    "value": 57,
     "pos_points_rank": 2,
     "pos_draft_rank": 9,
     "pos_value": 7
@@ -18724,8 +18838,8 @@
      "FIG"
     ],
     "kept": true,
-    "points_rank": 137,
-    "value": -39,
+    "points_rank": 138,
+    "value": -40,
     "pos_points_rank": 15,
     "pos_draft_rank": 10,
     "pos_value": -5
@@ -18765,11 +18879,11 @@
      "GENTILE"
     ],
     "kept": true,
-    "points_rank": 81,
-    "value": 19,
-    "pos_points_rank": 20,
+    "points_rank": 84,
+    "value": 16,
+    "pos_points_rank": 21,
     "pos_draft_rank": 33,
-    "pos_value": 13
+    "pos_value": 12
    },
    {
     "round": 11,
@@ -18805,8 +18919,8 @@
      "MEANY"
     ],
     "kept": true,
-    "points_rank": 93,
-    "value": 9,
+    "points_rank": 95,
+    "value": 7,
     "pos_points_rank": 23,
     "pos_draft_rank": 20,
     "pos_value": -3
@@ -18819,18 +18933,18 @@
     "pos": "QB",
     "owner": "FIG",
     "overall": 103,
-    "points": 116.42,
-    "gp": 4.0,
+    "points": 135.18,
+    "gp": 5.0,
     "rostered_by": [
      "FIG",
      "KARDIAN"
     ],
     "kept": true,
-    "points_rank": 69,
-    "value": 34,
-    "pos_points_rank": 17,
+    "points_rank": 61,
+    "value": 42,
+    "pos_points_rank": 16,
     "pos_draft_rank": 21,
-    "pos_value": 4
+    "pos_value": 5
    },
    {
     "round": 11,
@@ -18864,8 +18978,8 @@
      "RUSSO"
     ],
     "kept": true,
-    "points_rank": 95,
-    "value": 10,
+    "points_rank": 97,
+    "value": 8,
     "pos_points_rank": 34,
     "pos_draft_rank": 40,
     "pos_value": 6
@@ -18904,8 +19018,8 @@
      "MARZ"
     ],
     "kept": true,
-    "points_rank": 58,
-    "value": 49,
+    "points_rank": 60,
+    "value": 47,
     "pos_points_rank": 15,
     "pos_draft_rank": 22,
     "pos_value": 7
@@ -18918,14 +19032,14 @@
     "pos": "QB",
     "owner": "KEV",
     "overall": 108,
-    "points": 203.1,
-    "gp": 10.0,
+    "points": 214.0,
+    "gp": 11.0,
     "rostered_by": [
      "KEV"
     ],
     "kept": true,
-    "points_rank": 29,
-    "value": 79,
+    "points_rank": 30,
+    "value": 78,
     "pos_points_rank": 10,
     "pos_draft_rank": 23,
     "pos_value": 13
@@ -18944,8 +19058,8 @@
      "DREXELLO"
     ],
     "kept": true,
-    "points_rank": 100,
-    "value": 9,
+    "points_rank": 101,
+    "value": 8,
     "pos_points_rank": 10,
     "pos_draft_rank": 12,
     "pos_value": 2
@@ -18964,8 +19078,8 @@
      "FREEMAN"
     ],
     "kept": true,
-    "points_rank": 84,
-    "value": 26,
+    "points_rank": 88,
+    "value": 22,
     "pos_points_rank": 31,
     "pos_draft_rank": 41,
     "pos_value": 10
@@ -18978,14 +19092,14 @@
     "pos": "RB",
     "owner": "FREEMAN",
     "overall": 111,
-    "points": 54.8,
-    "gp": 5.0,
+    "points": 64.1,
+    "gp": 6.0,
     "rostered_by": [
      "FREEMAN"
     ],
     "kept": true,
-    "points_rank": 111,
-    "value": 0,
+    "points_rank": 109,
+    "value": 2,
     "pos_points_rank": 29,
     "pos_draft_rank": 34,
     "pos_value": 5
@@ -18998,8 +19112,8 @@
     "pos": "RB",
     "owner": "DREXELLO",
     "overall": 112,
-    "points": 265.4,
-    "gp": 11.0,
+    "points": 291.4,
+    "gp": 12.0,
     "rostered_by": [
      "DREXELLO"
     ],
@@ -19024,11 +19138,11 @@
      "KEV"
     ],
     "kept": true,
-    "points_rank": 67,
-    "value": 46,
-    "pos_points_rank": 5,
+    "points_rank": 69,
+    "value": 44,
+    "pos_points_rank": 6,
     "pos_draft_rank": 13,
-    "pos_value": 8
+    "pos_value": 7
    },
    {
     "round": 12,
@@ -19133,14 +19247,14 @@
     "pos": "K",
     "owner": "MEANY",
     "overall": 119,
-    "points": 120.0,
-    "gp": 13.0,
+    "points": 126.0,
+    "gp": 14.0,
     "rostered_by": [
      "MEANY"
     ],
     "kept": true,
-    "points_rank": 66,
-    "value": 53,
+    "points_rank": 67,
+    "value": 52,
     "pos_points_rank": 4,
     "pos_draft_rank": 1,
     "pos_value": -3
@@ -19192,17 +19306,17 @@
     "pos": "RB",
     "owner": "MEANY",
     "overall": 122,
-    "points": 22.1,
-    "gp": 3.0,
+    "points": 25.9,
+    "gp": 4.0,
     "rostered_by": [
      "MEANY"
     ],
     "kept": true,
-    "points_rank": 139,
-    "value": -17,
-    "pos_points_rank": 37,
+    "points_rank": 133,
+    "value": -11,
+    "pos_points_rank": 35,
     "pos_draft_rank": 37,
-    "pos_value": 0
+    "pos_value": 2
    },
    {
     "round": 13,
@@ -19212,14 +19326,14 @@
     "pos": "TE",
     "owner": "FIG",
     "overall": 123,
-    "points": 186.4,
-    "gp": 11.0,
+    "points": 190.4,
+    "gp": 12.0,
     "rostered_by": [
      "FIG"
     ],
     "kept": true,
-    "points_rank": 38,
-    "value": 85,
+    "points_rank": 44,
+    "value": 79,
     "pos_points_rank": 3,
     "pos_draft_rank": 14,
     "pos_value": 11
@@ -19240,8 +19354,8 @@
      "MCFADDEN"
     ],
     "kept": true,
-    "points_rank": 109,
-    "value": 15,
+    "points_rank": 111,
+    "value": 13,
     "pos_points_rank": 3,
     "pos_draft_rank": 3,
     "pos_value": 0
@@ -19260,8 +19374,8 @@
      "RUSSO"
     ],
     "kept": true,
-    "points_rank": 101,
-    "value": 24,
+    "points_rank": 102,
+    "value": 23,
     "pos_points_rank": 2,
     "pos_draft_rank": 4,
     "pos_value": 2
@@ -19338,8 +19452,8 @@
      "DREXELLO"
     ],
     "kept": true,
-    "points_rank": 88,
-    "value": 41,
+    "points_rank": 91,
+    "value": 38,
     "pos_points_rank": 33,
     "pos_draft_rank": 45,
     "pos_value": 12
@@ -19352,18 +19466,18 @@
     "pos": "WR",
     "owner": "FREEMAN",
     "overall": 130,
-    "points": 45.9,
+    "points": 69.5,
     "gp": 4.0,
     "rostered_by": [
      "FREEMAN",
      "KEV"
     ],
     "kept": true,
-    "points_rank": 120,
-    "value": 10,
-    "pos_points_rank": 40,
+    "points_rank": 105,
+    "value": 25,
+    "pos_points_rank": 37,
     "pos_draft_rank": 46,
-    "pos_value": 6
+    "pos_value": 9
    },
    {
     "round": 14,
@@ -19379,8 +19493,8 @@
      "FREEMAN"
     ],
     "kept": true,
-    "points_rank": 110,
-    "value": 21,
+    "points_rank": 113,
+    "value": 18,
     "pos_points_rank": 25,
     "pos_draft_rank": 26,
     "pos_value": 1
@@ -19393,18 +19507,18 @@
     "pos": "WR",
     "owner": "DREXELLO",
     "overall": 132,
-    "points": 99.8,
-    "gp": 7.0,
+    "points": 112.2,
+    "gp": 8.0,
     "rostered_by": [
      "DREXELLO",
      "GENTILE"
     ],
     "kept": true,
-    "points_rank": 79,
-    "value": 53,
-    "pos_points_rank": 29,
+    "points_rank": 72,
+    "value": 60,
+    "pos_points_rank": 27,
     "pos_draft_rank": 47,
-    "pos_value": 18
+    "pos_value": 20
    },
    {
     "round": 14,
@@ -19454,17 +19568,17 @@
     "pos": "WR",
     "owner": "KARDIAN",
     "overall": 135,
-    "points": 206.5,
-    "gp": 11.0,
+    "points": 214.9,
+    "gp": 12.0,
     "rostered_by": [
      "KARDIAN"
     ],
     "kept": true,
-    "points_rank": 27,
-    "value": 108,
-    "pos_points_rank": 7,
+    "points_rank": 28,
+    "value": 107,
+    "pos_points_rank": 9,
     "pos_draft_rank": 48,
-    "pos_value": 41
+    "pos_value": 39
    },
    {
     "round": 14,
@@ -19521,8 +19635,8 @@
      "MCFADDEN"
     ],
     "kept": true,
-    "points_rank": 75,
-    "value": 63,
+    "points_rank": 76,
+    "value": 62,
     "pos_points_rank": 20,
     "pos_draft_rank": 27,
     "pos_value": 7
@@ -19577,8 +19691,8 @@
      "KEV"
     ],
     "kept": false,
-    "points_rank": 136,
-    "value": 5,
+    "points_rank": 137,
+    "value": 4,
     "pos_points_rank": 43,
     "pos_draft_rank": 51,
     "pos_value": 8
@@ -19629,17 +19743,17 @@
     "pos": "RB",
     "owner": "MCFADDEN",
     "overall": 144,
-    "points": 11.9,
-    "gp": 1.0,
+    "points": 13.3,
+    "gp": 2.0,
     "rostered_by": [
      "FIG"
     ],
     "kept": false,
-    "points_rank": 151,
-    "value": -7,
-    "pos_points_rank": 42,
+    "points_rank": 149,
+    "value": -5,
+    "pos_points_rank": 41,
     "pos_draft_rank": 42,
-    "pos_value": 0
+    "pos_value": 1
    },
    {
     "round": 15,
@@ -19676,8 +19790,8 @@
      "KARDIAN"
     ],
     "kept": true,
-    "points_rank": 116,
-    "value": 30,
+    "points_rank": 119,
+    "value": 27,
     "pos_points_rank": 13,
     "pos_draft_rank": 17,
     "pos_value": 4
@@ -19714,8 +19828,8 @@
      "KEV"
     ],
     "kept": true,
-    "points_rank": 97,
-    "value": 51,
+    "points_rank": 99,
+    "value": 49,
     "pos_points_rank": 5,
     "pos_draft_rank": 2,
     "pos_value": -3
@@ -19828,18 +19942,18 @@
     "pos": "DEF",
     "owner": "MARZ",
     "overall": 154,
-    "points": 50.0,
-    "gp": 7.0,
+    "points": 58.0,
+    "gp": 8.0,
     "rostered_by": [
      "KARDIAN",
      "MARZ"
     ],
     "kept": true,
-    "points_rank": 117,
-    "value": 37,
-    "pos_points_rank": 5,
+    "points_rank": 112,
+    "value": 42,
+    "pos_points_rank": 4,
     "pos_draft_rank": 7,
-    "pos_value": 2
+    "pos_value": 3
    },
    {
     "round": 16,
@@ -19911,18 +20025,18 @@
     "pos": "K",
     "owner": "FIG",
     "overall": 158,
-    "points": 143.0,
+    "points": 149.0,
     "gp": 7.0,
     "rostered_by": [
      "FIG",
      "MARZ"
     ],
     "kept": true,
-    "points_rank": 59,
-    "value": 99,
-    "pos_points_rank": 1,
+    "points_rank": 58,
+    "value": 100,
+    "pos_points_rank": 2,
     "pos_draft_rank": 4,
-    "pos_value": 3
+    "pos_value": 2
    },
    {
     "round": 16,
@@ -19939,8 +20053,8 @@
      "GENTILE"
     ],
     "kept": false,
-    "points_rank": 124,
-    "value": 35,
+    "points_rank": 125,
+    "value": 34,
     "pos_points_rank": 32,
     "pos_draft_rank": 45,
     "pos_value": 13
@@ -19953,17 +20067,17 @@
     "pos": "WR",
     "owner": "GENTILE",
     "overall": 160,
-    "points": 46.6,
-    "gp": 4.0,
+    "points": 52.2,
+    "gp": 5.0,
     "rostered_by": [
      "FIG"
     ],
     "kept": false,
-    "points_rank": 118,
-    "value": 42,
-    "pos_points_rank": 38,
+    "points_rank": 116,
+    "value": 44,
+    "pos_points_rank": 39,
     "pos_draft_rank": 58,
-    "pos_value": 20
+    "pos_value": 19
    },
    {
     "round": 17,
@@ -19999,11 +20113,11 @@
      "MEANY"
     ],
     "kept": true,
-    "points_rank": 113,
-    "value": 49,
-    "pos_points_rank": 37,
+    "points_rank": 115,
+    "value": 47,
+    "pos_points_rank": 38,
     "pos_draft_rank": 59,
-    "pos_value": 22
+    "pos_value": 21
    },
    {
     "round": 17,
@@ -20069,17 +20183,17 @@
     "pos": "K",
     "owner": "KARDIAN",
     "overall": 166,
-    "points": 139.0,
-    "gp": 13.0,
+    "points": 151.0,
+    "gp": 14.0,
     "rostered_by": [
      "KARDIAN"
     ],
     "kept": true,
-    "points_rank": 60,
-    "value": 106,
-    "pos_points_rank": 2,
+    "points_rank": 56,
+    "value": 110,
+    "pos_points_rank": 1,
     "pos_draft_rank": 5,
-    "pos_value": 3
+    "pos_value": 4
    },
    {
     "round": 17,
@@ -20095,8 +20209,8 @@
      "MARZ"
     ],
     "kept": true,
-    "points_rank": 138,
-    "value": 29,
+    "points_rank": 139,
+    "value": 28,
     "pos_points_rank": 44,
     "pos_draft_rank": 61,
     "pos_value": 17
@@ -20133,8 +20247,8 @@
      "DREXELLO"
     ],
     "kept": true,
-    "points_rank": 108,
-    "value": 61,
+    "points_rank": 110,
+    "value": 59,
     "pos_points_rank": 6,
     "pos_draft_rank": 6,
     "pos_value": 0
@@ -20147,15 +20261,15 @@
     "pos": "DEF",
     "owner": "FREEMAN",
     "overall": 170,
-    "points": 33.0,
-    "gp": 4.0,
+    "points": 38.0,
+    "gp": 5.0,
     "rostered_by": [
      "FREEMAN",
      "GENTILE"
     ],
     "kept": true,
-    "points_rank": 126,
-    "value": 44,
+    "points_rank": 124,
+    "value": 46,
     "pos_points_rank": 7,
     "pos_draft_rank": 10,
     "pos_value": 3
@@ -20175,8 +20289,8 @@
      "FREEMAN"
     ],
     "kept": true,
-    "points_rank": 114,
-    "value": 57,
+    "points_rank": 117,
+    "value": 54,
     "pos_points_rank": 7,
     "pos_draft_rank": 7,
     "pos_value": 0
@@ -20195,8 +20309,8 @@
      "DREXELLO"
     ],
     "kept": true,
-    "points_rank": 70,
-    "value": 102,
+    "points_rank": 71,
+    "value": 101,
     "pos_points_rank": 18,
     "pos_draft_rank": 29,
     "pos_value": 11
@@ -20215,11 +20329,11 @@
      "KEV"
     ],
     "kept": true,
-    "points_rank": 134,
-    "value": 39,
-    "pos_points_rank": 35,
+    "points_rank": 135,
+    "value": 38,
+    "pos_points_rank": 36,
     "pos_draft_rank": 47,
-    "pos_value": 12
+    "pos_value": 11
    },
    {
     "round": 18,
@@ -20229,15 +20343,15 @@
     "pos": "K",
     "owner": "MARZ",
     "overall": 174,
-    "points": 124.0,
+    "points": 134.0,
     "gp": 7.0,
     "rostered_by": [
      "MARZ",
      "MCFADDEN"
     ],
     "kept": true,
-    "points_rank": 63,
-    "value": 111,
+    "points_rank": 62,
+    "value": 112,
     "pos_points_rank": 3,
     "pos_draft_rank": 8,
     "pos_value": 5
@@ -20294,11 +20408,11 @@
      "MCFADDEN"
     ],
     "kept": true,
-    "points_rank": 89,
-    "value": 88,
-    "pos_points_rank": 24,
+    "points_rank": 92,
+    "value": 85,
+    "pos_points_rank": 26,
     "pos_draft_rank": 49,
-    "pos_value": 25
+    "pos_value": 23
    },
    {
     "round": 18,
@@ -20328,14 +20442,14 @@
     "pos": "DEF",
     "owner": "MEANY",
     "overall": 179,
-    "points": 109.0,
-    "gp": 13.0,
+    "points": 110.0,
+    "gp": 14.0,
     "rostered_by": [
      "MEANY"
     ],
     "kept": true,
-    "points_rank": 73,
-    "value": 106,
+    "points_rank": 74,
+    "value": 105,
     "pos_points_rank": 1,
     "pos_draft_rank": 11,
     "pos_value": 10
@@ -20363,112 +20477,112 @@
    {
     "team": "DREXELLO",
     "picks": 18,
-    "draft_points": 2048.3,
-    "points_from_own_picks": 2048.3,
-    "points_from_adds": 42.7,
+    "draft_points": 2164.92,
+    "points_from_own_picks": 2164.92,
+    "points_from_adds": 28.42,
     "hits": 11,
-    "misses": 6,
-    "still_rostered": 18,
-    "avg_value": 10.7
-   },
-   {
-    "team": "RUSSO",
-    "picks": 18,
-    "draft_points": 2018.98,
-    "points_from_own_picks": 1969.48,
-    "points_from_adds": 317.12,
-    "hits": 10,
     "misses": 7,
-    "still_rostered": 15,
-    "avg_value": 3.6
+    "still_rostered": 18,
+    "avg_value": 11.3
    },
    {
     "team": "FREEMAN",
     "picks": 18,
-    "draft_points": 1986.04,
-    "points_from_own_picks": 1986.04,
-    "points_from_adds": 151.5,
-    "hits": 10,
+    "draft_points": 2078.82,
+    "points_from_own_picks": 2078.82,
+    "points_from_adds": 138.9,
+    "hits": 11,
     "misses": 7,
     "still_rostered": 17,
-    "avg_value": 4.6
+    "avg_value": 4.8
    },
    {
-    "team": "GENTILE",
+    "team": "RUSSO",
     "picks": 18,
-    "draft_points": 1961.88,
-    "points_from_own_picks": 1889.28,
-    "points_from_adds": 381.06,
-    "hits": 8,
-    "misses": 9,
-    "still_rostered": 12,
-    "avg_value": -3.2
+    "draft_points": 2077.08,
+    "points_from_own_picks": 2027.58,
+    "points_from_adds": 323.0,
+    "hits": 10,
+    "misses": 7,
+    "still_rostered": 15,
+    "avg_value": 2.9
    },
    {
     "team": "FIG",
     "picks": 18,
-    "draft_points": 1949.1,
-    "points_from_own_picks": 1939.7,
-    "points_from_adds": 163.06,
+    "draft_points": 2062.2,
+    "points_from_own_picks": 2052.8,
+    "points_from_adds": 169.7,
     "hits": 9,
     "misses": 9,
     "still_rostered": 14,
-    "avg_value": -0.5
+    "avg_value": -0.3
+   },
+   {
+    "team": "GENTILE",
+    "picks": 18,
+    "draft_points": 2026.38,
+    "points_from_own_picks": 1948.18,
+    "points_from_adds": 405.66,
+    "hits": 8,
+    "misses": 8,
+    "still_rostered": 12,
+    "avg_value": -4.0
    },
    {
     "team": "MEANY",
     "picks": 18,
-    "draft_points": 1888.9,
-    "points_from_own_picks": 1853.3,
+    "draft_points": 1966.1,
+    "points_from_own_picks": 1930.5,
     "points_from_adds": 174.2,
     "hits": 9,
     "misses": 9,
     "still_rostered": 16,
-    "avg_value": 3.8
+    "avg_value": 4.1
    },
    {
     "team": "KARDIAN",
     "picks": 18,
-    "draft_points": 1850.22,
-    "points_from_own_picks": 1827.92,
-    "points_from_adds": 314.14,
-    "hits": 5,
-    "misses": 13,
+    "draft_points": 1945.02,
+    "points_from_own_picks": 1922.72,
+    "points_from_adds": 359.3,
+    "hits": 6,
+    "misses": 12,
     "still_rostered": 14,
-    "avg_value": -2.5
+    "avg_value": -1.9
    },
    {
     "team": "MARZ",
     "picks": 18,
-    "draft_points": 1728.7,
-    "points_from_own_picks": 1727.7,
-    "points_from_adds": 313.26,
+    "draft_points": 1791.48,
+    "points_from_own_picks": 1790.48,
+    "points_from_adds": 316.58,
     "hits": 8,
     "misses": 10,
     "still_rostered": 14,
-    "avg_value": -9.5
+    "avg_value": -9.4
    },
    {
     "team": "KEV",
     "picks": 18,
-    "draft_points": 1679.46,
-    "points_from_own_picks": 1679.46,
-    "points_from_adds": 280.22,
+    "draft_points": 1774.04,
+    "points_from_own_picks": 1774.04,
+    "points_from_adds": 322.02,
     "hits": 6,
     "misses": 12,
     "still_rostered": 16,
-    "avg_value": -5.2
+    "avg_value": -4.7
    },
    {
     "team": "MCFADDEN",
     "picks": 18,
-    "draft_points": 1635.98,
-    "points_from_own_picks": 1599.74,
-    "points_from_adds": 476.34,
+    "draft_points": 1674.68,
+    "points_from_own_picks": 1637.04,
+    "points_from_adds": 549.88,
     "hits": 8,
     "misses": 10,
     "still_rostered": 13,
-    "avg_value": -9.9
+    "avg_value": -11.1
    }
   ],
   "pos_counts": {
