@@ -1,5 +1,5 @@
 # NR Crew Reconciliation: FAIL
-Updated 2026-12-22 18:06 UTC | Weeks entered: 14
+Updated 2026-12-23 18:01 UTC | Weeks entered: 14
 
 | Team | Weekly Total | Calculated | DST Pts Allowed | DST Games | Check |
 |---|---|---|---|---|---|
