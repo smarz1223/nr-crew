@@ -1,5 +1,5 @@
 # NR Crew Reconciliation: LIVE
-Updated 2026-12-29 18:58 UTC | Weeks entered: 14
+Updated 2026-12-30 23:11 UTC | Weeks entered: 14
 
 | Team | Weekly Total | Calculated | DST Pts Allowed | DST Games | Check |
 |---|---|---|---|---|---|
